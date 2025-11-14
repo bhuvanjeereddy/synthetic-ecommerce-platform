@@ -1,0 +1,2001 @@
+review_id,product_id,customer_id,rating,review_text,review_date
+1,PROD-9784,83de9f1c-cf27-49ec-bb60-d8e3782390e3,4,"Not what I expected, but okay.",2025-01-31
+2,PROD-5659,04f1eea4-bb6c-4cd7-9270-1fb18abc4bd9,2,,2022-05-02
+3,PROD-4115,4fbf36e3-4bf6-4e4b-908b-d32fadda90a1,2,Love it! Will buy again.,2025-02-13
+4,PROD-8409,078654a0-e152-4947-9e51-93843939e273,1,,2024-05-06
+5,PROD-4079,da8d17da-dbed-4c66-a3cf-ad053114b190,4,,2024-08-21
+6,PROD-9051,2e5badff-d095-42e4-8388-e8f442c1c976,1,"Great product, highly recommend!",2025-10-08
+7,PROD-3144,a96033b4-6faf-4951-8f01-b3b2afc1c89c,1,"Fast delivery, good packaging.",2021-06-24
+8,PROD-6605,5e983a96-6407-4daa-9ff2-dd8c39d44b86,4,"Great product, highly recommend!",2025-11-09
+9,PROD-4504,ead112d0-d43b-435d-aaa8-18668d95ec77,5,"Not what I expected, but okay.",2021-10-25
+10,PROD-7150,96c9a106-4abc-44aa-a064-530ec9d57779,4,"Fast delivery, good packaging.",2025-03-14
+11,PROD-1420,b6d316b3-2d46-4db9-a6da-099a7a64a11f,4,,2021-04-21
+12,PROD-7962,1e9ca494-fac1-444f-bea7-37e4a51c3127,5,Product arrived damaged.,2022-10-26
+13,PROD-8004,21be6c0f-43c8-4301-b48b-f1178781c065,5,Product arrived damaged.,2023-07-01
+14,PROD-7138,85faffd5-53ce-4351-a3e3-a582c5408f27,5,"Not what I expected, but okay.",2021-05-08
+15,PROD-3753,8fe8d8be-76ca-4e20-b327-1ab833a08dc6,2,"Not what I expected, but okay.",2024-11-20
+16,PROD-3639,474e0379-f682-476b-8ba0-2eb889af5441,1,Good value for money.,2021-12-09
+17,PROD-7291,d2c1a139-3c74-4f29-869f-0c0f116b813b,5,Product arrived damaged.,2021-04-19
+18,PROD-9832,0d1428a8-439a-4cbe-b432-007782ee7b7f,3,Decent product for the price.,2024-12-12
+19,PROD-3955,e52f6c4d-4151-4384-b48e-fd10041870a9,5,Love it! Will buy again.,2022-10-26
+20,PROD-1632,50f58c96-0eb2-4ccf-878a-6137b78bbf81,3,"Fast delivery, good packaging.",2023-04-17
+21,PROD-3149,e16657f2-63e1-4829-8d64-97fbe10981f7,5,Decent product for the price.,2025-08-04
+22,PROD-9031,6d180cc3-3088-4de5-b80d-1a10182e41a5,1,,2023-05-24
+23,PROD-5396,b89a6647-b3d1-4fab-8ddc-c9db079480fb,3,"Fast delivery, good packaging.",2021-11-15
+24,PROD-8078,53502dac-2dbb-4b2f-8163-11c39588244e,3,"Amazing product, exceeded expectations!",2021-12-29
+25,PROD-1886,c645f7d6-a792-4373-94f0-e58d6bbc2d24,2,"Fast delivery, good packaging.",2024-02-01
+26,PROD-2225,1fcb5e39-e6c8-4be6-b03d-e1b4dcd26d86,3,"Fast delivery, good packaging.",2023-10-11
+27,PROD-5157,2bb5f54c-13c6-4807-bff6-b93d18eee9d9,5,"Poor quality, would not buy again.",2021-01-29
+28,PROD-8140,5181079c-05b7-4849-8764-0a9f2dac0571,5,"Poor quality, would not buy again.",2023-05-04
+29,PROD-7066,89224624-4859-41b7-bb27-7f4612386adb,4,"Fast delivery, good packaging.",2025-05-08
+30,PROD-4728,6ca69258-cf68-4db7-88a5-c5125325ff63,4,Good value for money.,2021-10-19
+31,PROD-9927,053f3cc6-cf9e-4939-be74-39b7c59256c7,5,Product arrived damaged.,2024-05-27
+32,PROD-8515,ad869918-d3d7-41de-a978-80c9c0c0985a,2,Product arrived damaged.,2022-09-20
+33,PROD-4853,d9a81196-066b-45ad-a1e4-3547864450df,5,"Great product, highly recommend!",2025-06-18
+34,PROD-5012,f3664b04-fad5-4e4a-bc6f-066688bd8ef7,5,,2021-10-28
+35,PROD-2804,4b9b972c-8c26-4b0d-8afc-fcc7711ef955,1,,2024-08-11
+36,PROD-1347,3c986676-8ef3-4946-a9c9-c81b4ea2f9bb,3,Good value for money.,2023-06-16
+37,PROD-8887,85416226-800b-4348-9131-8c7c6acced81,3,Excellent quality and fast shipping.,2025-11-08
+38,PROD-4369,2ee34da3-0970-477f-96f8-a47acd139cb9,5,Decent product for the price.,2021-03-10
+39,PROD-5702,20f7354d-e4ee-4c76-896e-83b7195d6c04,4,Product arrived damaged.,2023-11-22
+40,PROD-7990,23fdad37-e137-47b1-8a4b-d9ad32e46c96,2,Good value for money.,2024-11-14
+41,PROD-7452,b737282d-1f89-4a3d-9d56-71f50ee68a07,4,Decent product for the price.,2022-09-18
+42,PROD-7292,4402c8d1-d584-4dd5-87a8-bec907b7bdea,5,"Amazing product, exceeded expectations!",2024-07-26
+43,PROD-8596,437dff1a-baa9-4df6-ad7f-c0a0b8691797,4,Love it! Will buy again.,2023-12-09
+44,PROD-4504,3ac17f5e-203f-4c65-9bd8-798fbf2a4bfb,1,"Not what I expected, but okay.",2025-04-08
+45,PROD-5055,e3abde46-b993-4e3b-88f4-312b6e6ce468,2,Product arrived damaged.,2024-11-03
+46,PROD-4685,b4d9de39-be05-423e-a82e-88a7d4701815,3,,2024-11-05
+47,PROD-8079,23ea0efe-70b2-45af-9435-21d8eca9f620,4,,2021-02-06
+48,PROD-4079,85cfb88a-835a-4a4d-8314-cc62e89cf4c5,5,Good value for money.,2024-06-17
+49,PROD-5136,ab156484-ed7d-42a2-a515-ae01379aa5da,3,Product arrived damaged.,2021-02-10
+50,PROD-2595,666be604-f225-42ce-9d87-50797e56ea0a,1,,2021-08-31
+51,PROD-8887,8904e1a0-4acf-47b0-8b8e-e92db144f27c,5,,2025-01-22
+52,PROD-4853,d9287be8-e48a-4f0f-8316-169e786cae10,4,Good value for money.,2023-01-22
+53,PROD-9500,6008d5d1-0b15-4951-8554-7b30c456fe76,4,"Fast delivery, good packaging.",2024-08-21
+54,PROD-2285,97e418bd-5245-42eb-ab3c-be927b691dba,1,"Fast delivery, good packaging.",2025-08-21
+55,PROD-4433,d9350327-cddb-4ebd-bde2-8b9c49d6c0dd,3,Excellent quality and fast shipping.,2022-04-06
+56,PROD-7291,8f67ba59-c8de-4125-be0f-14ee0ec9f675,5,Love it! Will buy again.,2023-02-03
+57,PROD-9174,c62d3cd1-0f31-43b8-8285-c74823b9f012,5,Decent product for the price.,2023-07-17
+58,PROD-8148,8db701ee-58ea-4984-8489-04253e0ad745,3,Decent product for the price.,2021-06-20
+59,PROD-4728,596b4394-63ac-49e0-a9a7-03e743d9fea7,3,Good value for money.,2021-07-07
+60,PROD-6042,b3a9485f-2efd-4808-834d-06035c9b0e18,5,"Great product, highly recommend!",2021-04-15
+61,PROD-8156,f9f5a9b1-56ed-4b96-a154-79ab1158c3e9,1,Good value for money.,2023-10-14
+62,PROD-7944,c3c64429-328f-4293-974b-09ee527a05a6,3,"Great product, highly recommend!",2025-01-27
+63,PROD-9125,2801528e-be2e-4735-a093-908ed7628cd7,3,"Great product, highly recommend!",2021-11-01
+64,PROD-6764,e97c5ab1-f9d8-4438-9ad3-a94a07fa5efd,3,Love it! Will buy again.,2023-08-28
+65,PROD-4115,61f0b948-f5d8-4bee-912b-099251e23ab2,2,,2024-10-30
+66,PROD-5359,83864970-13df-4225-ad53-36408d900b79,1,Good value for money.,2021-01-25
+67,PROD-6605,9745f03d-f43b-4e2f-a24e-c2144cba9f01,5,"Fast delivery, good packaging.",2023-01-17
+68,PROD-6010,053f3cc6-cf9e-4939-be74-39b7c59256c7,5,"Fast delivery, good packaging.",2022-07-05
+69,PROD-1513,b3e3c781-0d32-4a41-add2-b86d6d303926,3,,2022-04-17
+70,PROD-1208,6ca69258-cf68-4db7-88a5-c5125325ff63,4,"Amazing product, exceeded expectations!",2024-05-03
+71,PROD-3084,8fa45341-d603-418b-9d71-72a96030144c,4,,2022-09-26
+72,PROD-5396,3daa8c67-422e-4bb9-95b6-0b52d16fd520,2,"Amazing product, exceeded expectations!",2021-11-06
+73,PROD-9202,8c71c0d2-c5bf-4863-8984-0c440f2c8612,5,,2025-02-28
+74,PROD-9608,31f7d987-14d0-42dc-89df-313ad640b1d0,2,"Great product, highly recommend!",2022-07-31
+75,PROD-2920,3227d7ec-3025-45d3-a753-7537be42ffff,3,Good value for money.,2022-12-17
+76,PROD-8266,d518a2d9-79e1-4d47-b58a-f5d9deb2019b,2,"Fast delivery, good packaging.",2022-08-21
+77,PROD-6281,517b7bf8-d6a2-4008-9e56-19a2f0d4bcda,3,Good value for money.,2022-01-20
+78,PROD-2873,375f4354-7539-4d22-9b63-921a7ca390d8,5,,2022-04-16
+79,PROD-6789,469bd400-296a-44ac-991b-c8caf12bb6a0,4,,2025-03-20
+80,PROD-1632,b4029963-3d7d-4257-9ea2-13772c741627,5,,2025-05-24
+81,PROD-8935,11982360-6841-4b58-84d1-3ed71037fa45,4,Decent product for the price.,2023-12-29
+82,PROD-3036,5fc170b6-a81d-4fe6-aa8f-2777f2a5b105,4,,2021-01-10
+83,PROD-5605,cb7e5d07-bbee-40a0-beb6-0eb5603814ab,3,"Amazing product, exceeded expectations!",2023-10-14
+84,PROD-7719,da1780de-6546-4cfe-a3c8-46454fd51fbf,4,"Poor quality, would not buy again.",2024-05-11
+85,PROD-9401,137870e3-0f1c-4c46-aec9-334fe0c6916c,3,Product arrived damaged.,2022-09-03
+86,PROD-2285,d19e495f-4622-4861-af0d-de959c9ce5bc,4,Product arrived damaged.,2023-11-09
+87,PROD-7206,e7fbe752-05d5-436b-91f5-3d961a0552d3,3,Love it! Will buy again.,2024-06-07
+88,PROD-9097,b3a9485f-2efd-4808-834d-06035c9b0e18,1,Excellent quality and fast shipping.,2025-08-06
+89,PROD-1672,b1f5f465-7fa7-4cd9-a99d-f0ab7f369b04,5,Decent product for the price.,2021-12-17
+90,PROD-8004,5b6b8637-f053-48e5-be43-3613acbdfc3b,1,,2022-12-30
+91,PROD-3198,659e83e1-552a-41b1-8fc5-819e686be6d4,3,"Amazing product, exceeded expectations!",2021-02-24
+92,PROD-8101,50de3ddf-2a7d-4276-905f-d83b9511a791,5,Product arrived damaged.,2023-06-14
+93,PROD-1420,ba3c3a72-6e07-470b-92df-2b64af749e4d,3,"Amazing product, exceeded expectations!",2025-04-16
+94,PROD-2884,e20a204e-3e64-4a77-a073-c39a233dc3c9,2,"Fast delivery, good packaging.",2025-02-17
+95,PROD-4393,7be02d8b-bb2d-4909-b02f-9a9bd0a2dd0b,1,Good value for money.,2021-07-05
+96,PROD-3105,0f7c9438-fcbb-4d80-8376-6f12ad596987,1,,2023-11-28
+97,PROD-4795,35b17331-dd79-41f2-979f-94ca4d14c5f6,1,Product arrived damaged.,2022-05-28
+98,PROD-1613,1766de43-92b7-476f-86bb-ff849db97420,4,Product arrived damaged.,2024-06-02
+99,PROD-9608,605fe553-aef2-48aa-8a89-3f2214c7c2fa,3,Love it! Will buy again.,2022-04-01
+100,PROD-2587,bc3021ac-11cc-4a8a-8497-fe60c5475e69,1,Excellent quality and fast shipping.,2023-01-02
+101,PROD-4079,52da141f-3e61-458b-89d7-6753a3d35207,4,Good value for money.,2023-10-22
+102,PROD-4639,687a038b-b4c6-4dcd-9caa-932c9e79e0ad,1,,2023-07-19
+103,PROD-2225,a36dc4a9-bcb8-4c69-aea5-917faf6343bb,2,,2022-07-18
+104,PROD-2486,6d180cc3-3088-4de5-b80d-1a10182e41a5,5,"Great product, highly recommend!",2025-04-05
+105,PROD-5498,517b7bf8-d6a2-4008-9e56-19a2f0d4bcda,2,"Not what I expected, but okay.",2024-09-06
+106,PROD-8674,c14a5417-4db5-4c08-9e5f-afbfc642e178,3,"Not what I expected, but okay.",2022-12-10
+107,PROD-2265,d19e495f-4622-4861-af0d-de959c9ce5bc,4,,2021-10-02
+108,PROD-4903,8434311a-74ec-4c44-bcfc-9fa55d9fe551,3,"Poor quality, would not buy again.",2024-01-25
+109,PROD-5407,52da141f-3e61-458b-89d7-6753a3d35207,5,Product arrived damaged.,2023-09-19
+110,PROD-4805,1e3bf94d-487e-44ac-a9cf-89b35583856b,5,Good value for money.,2025-01-10
+111,PROD-8002,2e5badff-d095-42e4-8388-e8f442c1c976,1,,2025-07-06
+112,PROD-8156,ce3cfc07-4db4-4b54-978a-538fa58e2a55,3,Love it! Will buy again.,2025-02-01
+113,PROD-2476,54812e0d-1572-4759-a1a1-88145f39cab6,4,"Poor quality, would not buy again.",2023-03-03
+114,PROD-4562,421ee87c-b016-47ad-840b-cbfdf07e0ced,2,Love it! Will buy again.,2022-05-23
+115,PROD-4268,43cd6760-1165-4ea6-b12f-e6b5610e79c1,1,"Fast delivery, good packaging.",2025-01-16
+116,PROD-9216,2bb5f54c-13c6-4807-bff6-b93d18eee9d9,3,,2023-08-30
+117,PROD-6109,3fb83d0f-b3ca-4c71-8efe-d514fda31f3c,2,Good value for money.,2022-06-22
+118,PROD-5044,8c462727-e3e5-4e41-bb32-0668780ab880,4,"Not what I expected, but okay.",2023-10-20
+119,PROD-3740,a3470c74-395c-4258-b187-b053f3e2c8f0,1,,2022-07-10
+120,PROD-4795,999dc566-04c0-41c2-94aa-b1a1a309dcac,2,Love it! Will buy again.,2025-09-01
+121,PROD-6410,c757837a-0e7b-49a9-a76e-a627b48ea896,4,"Fast delivery, good packaging.",2025-11-06
+122,PROD-5754,bab4e39f-4d27-4b42-8d31-4b22e5aaf57a,4,Love it! Will buy again.,2023-10-29
+123,PROD-2983,1d63a520-8bc0-4d87-adb5-ce32bb35b19f,5,"Fast delivery, good packaging.",2024-04-22
+124,PROD-4543,2c8be362-6a4c-4745-9f70-9182cab7940b,4,"Fast delivery, good packaging.",2022-11-09
+125,PROD-8008,ff90b083-845b-4e60-a69d-7b3242d82daa,3,Product arrived damaged.,2022-06-13
+126,PROD-2195,b280f6d8-e069-4e3c-94e6-025dff661b31,3,Good value for money.,2022-04-28
+127,PROD-6057,bccaaaac-e4c8-4077-b253-e221621633ca,1,Love it! Will buy again.,2021-10-06
+128,PROD-2486,7fd9318f-ae3a-410e-8d74-139eaee0673f,5,,2022-03-13
+129,PROD-4429,793e7cdd-2b13-4612-b64a-420d9a3ad1b3,1,,2022-11-04
+130,PROD-1284,6e67ced5-02ae-4bc6-b8a9-e1c18018f707,4,"Not what I expected, but okay.",2024-11-25
+131,PROD-1223,ad869918-d3d7-41de-a978-80c9c0c0985a,1,,2024-04-05
+132,PROD-9750,158d9403-fc2e-4d4a-acdb-b1d3759ee8f9,4,Excellent quality and fast shipping.,2023-11-23
+133,PROD-4140,d97879aa-cb80-463a-9b51-b25def4b8177,1,"Not what I expected, but okay.",2025-09-17
+134,PROD-1591,fddd43d6-8014-42a6-ab30-d80103a36cf7,5,"Poor quality, would not buy again.",2025-06-02
+135,PROD-7066,b8ee53e7-7b38-485b-876e-859ec8eb9c1f,5,Excellent quality and fast shipping.,2023-05-15
+136,PROD-3205,561271b5-8f11-469e-b33f-4a052311a019,3,Decent product for the price.,2021-09-01
+137,PROD-2676,1e3bf94d-487e-44ac-a9cf-89b35583856b,1,"Amazing product, exceeded expectations!",2023-04-19
+138,PROD-8288,605fe553-aef2-48aa-8a89-3f2214c7c2fa,4,"Not what I expected, but okay.",2024-12-15
+139,PROD-8844,1d3784bd-edb6-4b17-82bd-6ed257cf93cf,2,"Great product, highly recommend!",2025-07-20
+140,PROD-4098,1fcb5e39-e6c8-4be6-b03d-e1b4dcd26d86,4,"Amazing product, exceeded expectations!",2024-06-10
+141,PROD-3639,106dc787-be98-47ae-a57a-80b3c9255e3c,1,"Amazing product, exceeded expectations!",2022-04-21
+142,PROD-1347,f94331ae-0fd4-4023-a59f-c6934f677944,1,"Not what I expected, but okay.",2024-12-18
+143,PROD-1934,db36d08f-a55c-4795-bf6b-f38db8e42b71,3,Excellent quality and fast shipping.,2022-05-24
+144,PROD-6245,55db3064-078d-4e24-bc51-adb1a49cdc2e,4,,2021-12-27
+145,PROD-9864,6505081c-90af-4627-9f33-f716f7020493,4,Good value for money.,2024-01-05
+146,PROD-6132,51548ba2-5530-4570-9aab-d41e019a3d57,2,"Poor quality, would not buy again.",2022-09-03
+147,PROD-8134,7c2aa352-1b18-49c8-a64e-a1afec2929cd,3,Decent product for the price.,2022-01-21
+148,PROD-3518,34f04aaf-92a7-44ff-b218-311762f529f0,1,"Not what I expected, but okay.",2024-07-05
+149,PROD-4639,ce99599c-8291-4d19-a3b6-84b59f1bca30,5,,2021-01-30
+150,PROD-7317,6cf75d60-a29b-48e0-9460-38d580b52dca,2,Product arrived damaged.,2023-09-27
+151,PROD-7139,54812e0d-1572-4759-a1a1-88145f39cab6,1,Decent product for the price.,2023-05-03
+152,PROD-9230,1b831e3c-4a71-4505-82fa-8f8e5506590c,3,"Amazing product, exceeded expectations!",2024-06-29
+153,PROD-5267,34f04aaf-92a7-44ff-b218-311762f529f0,3,Product arrived damaged.,2023-04-02
+154,PROD-8107,92b318fe-231b-4f01-bc10-b6915d151c06,3,Decent product for the price.,2022-10-30
+155,PROD-3728,f7a7bfcf-5bc1-405a-beb0-6fc92a613018,3,Good value for money.,2023-12-07
+156,PROD-4098,7392a661-7138-481d-8c61-4a7d9fcf62cc,2,,2025-10-17
+157,PROD-5136,ac7dfa6d-3d61-46f5-9279-5b6b96219feb,5,"Not what I expected, but okay.",2022-11-25
+158,PROD-4369,b37555cd-0022-4a5b-ad3a-5376e5df584e,2,,2023-12-08
+159,PROD-2190,e14a2422-1fc7-4e79-bc20-6ae84d312187,4,Decent product for the price.,2024-04-11
+160,PROD-7054,1487836d-5e8a-4292-83bc-e0c3a18f1015,3,Love it! Will buy again.,2022-07-13
+161,PROD-5078,cb901d61-f28c-4d46-91c9-f3b56a41e0f5,5,Product arrived damaged.,2025-04-08
+162,PROD-5359,a9814f7e-ff9d-49ea-a703-8de03b2d9f4b,5,Product arrived damaged.,2021-11-17
+163,PROD-1591,6d180cc3-3088-4de5-b80d-1a10182e41a5,5,"Poor quality, would not buy again.",2023-07-09
+164,PROD-4394,b280f6d8-e069-4e3c-94e6-025dff661b31,3,"Not what I expected, but okay.",2021-04-02
+165,PROD-5044,923601b0-1dd1-4691-8f21-fe067ba621d7,2,,2021-12-10
+166,PROD-5526,0e7926f1-a9b9-489e-ba7b-66848886d55f,5,Product arrived damaged.,2025-11-11
+167,PROD-1513,053f3cc6-cf9e-4939-be74-39b7c59256c7,1,,2025-02-11
+168,PROD-6128,ee2d851f-8296-4a39-81a5-e716d66bda9e,2,Excellent quality and fast shipping.,2025-03-08
+169,PROD-7000,5e983a96-6407-4daa-9ff2-dd8c39d44b86,1,Excellent quality and fast shipping.,2025-11-12
+170,PROD-8478,ea671a1c-892a-4003-927e-f5d693a59e80,4,Product arrived damaged.,2023-06-13
+171,PROD-3199,ff90b083-845b-4e60-a69d-7b3242d82daa,4,,2023-09-12
+172,PROD-1035,2f55fe89-b084-4ca1-90f1-4c72130cbddd,2,Decent product for the price.,2024-01-15
+173,PROD-9202,f8465529-770c-430a-b477-0e1e782c3be4,3,"Not what I expected, but okay.",2023-08-24
+174,PROD-8652,b82327b3-c333-4aa9-8dab-db4931f54590,4,,2023-02-15
+175,PROD-6224,1ce075a5-d647-4eff-915f-adda98bd36c2,2,"Not what I expected, but okay.",2021-01-13
+176,PROD-2956,d81d0032-1ac7-417d-999c-616a21c27fa6,4,"Fast delivery, good packaging.",2024-02-24
+177,PROD-5396,1c786f00-d969-4dde-a78e-b1ed89b28987,3,"Fast delivery, good packaging.",2021-06-13
+178,PROD-3036,1348c2b4-31d0-44c6-921c-52416818cba0,1,Decent product for the price.,2022-01-08
+179,PROD-3740,687a038b-b4c6-4dcd-9caa-932c9e79e0ad,2,Excellent quality and fast shipping.,2022-06-29
+180,PROD-5871,b2fb958c-7e0d-45c4-9967-68133aa32ace,3,,2025-03-30
+181,PROD-6132,17863f21-11ba-4016-ae64-b18e8d7ca145,3,"Fast delivery, good packaging.",2022-05-13
+182,PROD-3348,b6dfa799-ff33-4d30-84bf-095f7d95d119,4,"Not what I expected, but okay.",2022-01-31
+183,PROD-2983,edbbe1a8-707f-413c-8d8f-6507f49b90d3,2,,2025-10-10
+184,PROD-2195,b737282d-1f89-4a3d-9d56-71f50ee68a07,4,,2025-01-01
+185,PROD-4394,da1780de-6546-4cfe-a3c8-46454fd51fbf,1,"Poor quality, would not buy again.",2022-11-09
+186,PROD-5939,63d15374-1f8c-4ee3-b1f2-7c88cc763716,5,"Amazing product, exceeded expectations!",2024-12-16
+187,PROD-8156,e97b9e5b-d85b-461c-9965-d813c2eec13a,2,"Great product, highly recommend!",2021-09-15
+188,PROD-1886,b679fc22-0785-48fc-b8e6-55fcd2ee6eb9,2,,2024-07-26
+189,PROD-2860,596b4394-63ac-49e0-a9a7-03e743d9fea7,2,"Not what I expected, but okay.",2024-02-02
+190,PROD-3159,999dc566-04c0-41c2-94aa-b1a1a309dcac,4,"Great product, highly recommend!",2022-10-02
+191,PROD-5407,0a85e896-bc24-4d05-ade9-0acc93eaf0ac,3,"Great product, highly recommend!",2025-04-13
+192,PROD-5276,add6f0c2-dd94-412e-a032-78db7e4cd23c,2,"Amazing product, exceeded expectations!",2022-12-02
+193,PROD-1834,a96033b4-6faf-4951-8f01-b3b2afc1c89c,4,Product arrived damaged.,2024-05-21
+194,PROD-7215,16b7d570-f3f9-42c0-92f6-7b9b846a2146,2,Love it! Will buy again.,2025-06-18
+195,PROD-3348,01ecb7b6-0df3-4207-b814-d880f83fffb4,4,,2021-03-21
+196,PROD-7908,ff90b083-845b-4e60-a69d-7b3242d82daa,1,Decent product for the price.,2023-09-04
+197,PROD-7126,de2fcfc9-1c5e-41b2-88af-b66c0bf7a0a5,5,Good value for money.,2023-01-07
+198,PROD-4474,5b9caf02-cd47-4a37-804a-a661503c58a2,4,,2025-05-26
+199,PROD-7962,3237752b-dd45-4e4e-9665-7a40154cb11b,4,,2023-08-01
+200,PROD-8652,d5b832e2-8ae6-4017-8067-f9ff1f007d96,4,,2022-12-05
+201,PROD-8935,250b8684-9d8d-4566-9926-3254cef73b39,1,"Poor quality, would not buy again.",2022-07-25
+202,PROD-2107,0e397d9f-92e0-417e-87b0-f2e723f6fdb6,3,,2024-10-06
+203,PROD-4156,78aea106-064a-43f8-a915-0176564180d9,2,Excellent quality and fast shipping.,2022-01-19
+204,PROD-6164,ee2b078e-cf2c-4305-b75d-c2b70b693876,5,Good value for money.,2024-11-13
+205,PROD-8858,1c51f1f3-a3d3-4d33-a925-d545f7aa8c35,5,Love it! Will buy again.,2022-11-08
+206,PROD-7275,a9d99d5f-70ff-4994-9182-3b048fe2a9ef,4,,2023-06-16
+207,PROD-6499,1ce075a5-d647-4eff-915f-adda98bd36c2,4,"Not what I expected, but okay.",2022-05-05
+208,PROD-9927,8179eaf4-fa22-48c8-81ef-419ca1839c26,3,"Amazing product, exceeded expectations!",2024-04-08
+209,PROD-2659,da6b2961-1297-413c-954c-1daa4d4bfd32,3,"Not what I expected, but okay.",2023-05-14
+210,PROD-3743,073db6de-33cc-4642-9429-0db735a2e0d9,4,Decent product for the price.,2021-02-19
+211,PROD-6131,c57e0313-0d12-4f29-86f0-236af8a8b5c6,5,"Amazing product, exceeded expectations!",2022-02-27
+212,PROD-4927,0781bc51-6bce-4fcb-985d-53851f908378,2,,2021-04-07
+213,PROD-1965,914cace2-cf3d-46d9-af7e-75dfc22b28fe,2,Love it! Will buy again.,2023-11-14
+214,PROD-2225,1ce075a5-d647-4eff-915f-adda98bd36c2,1,Excellent quality and fast shipping.,2025-01-17
+215,PROD-6282,5aac0151-27e0-468c-bdd4-129fa69f87f4,4,Good value for money.,2025-11-11
+216,PROD-3672,c1a2435d-1296-46a1-869d-0a98ebc03860,2,Product arrived damaged.,2022-04-04
+217,PROD-7690,479f11dc-adf4-4d53-ae95-91f1c6f41d4b,4,Product arrived damaged.,2024-07-03
+218,PROD-3167,55db3064-078d-4e24-bc51-adb1a49cdc2e,5,,2021-06-05
+219,PROD-2190,46c2695c-3deb-4c0d-9c25-a934aa5b2bb7,1,Good value for money.,2023-01-20
+220,PROD-4687,bc3021ac-11cc-4a8a-8497-fe60c5475e69,2,"Fast delivery, good packaging.",2022-07-28
+221,PROD-6795,cb7e5d07-bbee-40a0-beb6-0eb5603814ab,2,"Amazing product, exceeded expectations!",2023-04-07
+222,PROD-6567,0038985a-5a68-4d6f-b1de-37a8740810f9,2,,2024-09-05
+223,PROD-2875,01ecb7b6-0df3-4207-b814-d880f83fffb4,2,Product arrived damaged.,2025-04-20
+224,PROD-7039,01e78fc3-4e4a-4043-8dff-86151b9fc215,3,Decent product for the price.,2023-01-20
+225,PROD-6428,54766539-dade-4950-811d-8ffc62bca77d,5,"Amazing product, exceeded expectations!",2023-08-06
+226,PROD-7000,9a4e9275-3d68-4eff-92ff-3102bdaa7945,5,,2022-08-29
+227,PROD-4481,4df7d615-35d3-4bbc-aa5e-86aee341a85a,4,"Amazing product, exceeded expectations!",2024-03-09
+228,PROD-6888,54256ed9-7e73-4093-9b42-f99820910686,5,"Amazing product, exceeded expectations!",2023-01-24
+229,PROD-3348,216fd99e-156f-4e89-bf0f-86cd838f6b50,3,"Amazing product, exceeded expectations!",2024-08-21
+230,PROD-2100,e0b8664f-9267-4189-a145-1ec1e944772f,4,"Not what I expected, but okay.",2024-02-28
+231,PROD-6283,af72ed54-bbdb-4171-a85c-97b756b52c33,1,"Fast delivery, good packaging.",2021-08-23
+232,PROD-9097,3ef2f8f6-8a67-4212-ac12-6bf6cfe588bf,3,"Poor quality, would not buy again.",2021-06-02
+233,PROD-3144,091a4313-71b6-404f-966a-a96bc31b4c49,5,"Amazing product, exceeded expectations!",2021-11-25
+234,PROD-1852,0d9a2c31-4af7-425e-8a06-a5bdca0e04c0,2,,2025-10-14
+235,PROD-4504,b5f39c3f-8e84-4729-b3a4-b2d5d6adc99a,3,"Not what I expected, but okay.",2025-07-15
+236,PROD-7608,d816f98f-241f-4d07-bea4-91fdb4a59424,4,,2025-05-04
+237,PROD-4359,a34c9ad7-7996-4f15-b060-b16b9af871a3,5,"Not what I expected, but okay.",2025-05-06
+238,PROD-4369,c1a2435d-1296-46a1-869d-0a98ebc03860,4,,2022-10-04
+239,PROD-3318,c8a18e34-8aab-4b4c-b867-3bbcb9882f00,1,Love it! Will buy again.,2024-07-12
+240,PROD-9436,0a85e896-bc24-4d05-ade9-0acc93eaf0ac,1,"Poor quality, would not buy again.",2025-09-01
+241,PROD-1153,141a0944-02de-47bd-adc8-0d08b8c71199,4,"Poor quality, would not buy again.",2024-12-26
+242,PROD-9230,6a0e8227-9f42-4d5d-8600-c344b95b377b,2,"Great product, highly recommend!",2025-07-05
+243,PROD-9500,8bb414af-99b4-4fd1-aeb5-4efadd04b83c,2,"Fast delivery, good packaging.",2024-07-15
+244,PROD-2266,e19fbbc8-e4e3-4a34-9515-2e7136129a35,5,"Poor quality, would not buy again.",2023-08-07
+245,PROD-4140,00ae0393-4ef7-40bb-8ba9-0134915a788a,5,,2025-05-06
+246,PROD-8002,2bb5f54c-13c6-4807-bff6-b93d18eee9d9,3,"Great product, highly recommend!",2022-01-22
+247,PROD-1978,09db9e7e-3c15-4fc0-8b2f-aaf8c9762462,3,,2025-10-24
+248,PROD-6605,332cebc7-41e2-4668-8522-06d308f0a916,1,,2021-12-12
+249,PROD-8858,6efe9959-999d-42a4-9f54-27ea6438ac2d,3,"Great product, highly recommend!",2025-02-17
+250,PROD-6605,f8465529-770c-430a-b477-0e1e782c3be4,5,Excellent quality and fast shipping.,2025-05-02
+251,PROD-7150,65500cb4-e245-44ed-aee5-77e5ad708fa2,3,,2025-09-08
+252,PROD-6815,3fb83d0f-b3ca-4c71-8efe-d514fda31f3c,1,Love it! Will buy again.,2022-05-29
+253,PROD-5355,c5f75995-01f2-464a-b545-fcb84df8c913,1,Product arrived damaged.,2021-03-21
+254,PROD-9907,c645f7d6-a792-4373-94f0-e58d6bbc2d24,2,"Amazing product, exceeded expectations!",2023-09-07
+255,PROD-2884,d1892471-bc1c-491c-a79d-c841092ce3ea,5,Love it! Will buy again.,2021-05-06
+256,PROD-4140,fe8f94e1-97e0-49bf-8a77-086300dbe6c5,3,"Fast delivery, good packaging.",2024-05-29
+257,PROD-4438,31131a1e-1537-48f3-b902-ede9197bc405,1,"Not what I expected, but okay.",2025-06-28
+258,PROD-3797,e4f31b87-305b-477c-8363-3807e0c059f6,2,"Not what I expected, but okay.",2022-10-28
+259,PROD-3591,c3d56502-6fd6-489c-897a-5e51d4b03e8e,1,Good value for money.,2024-02-08
+260,PROD-5718,a9c19457-bf1c-497a-b1d9-b9783d42fe39,1,,2021-08-22
+261,PROD-4795,bdcc40ec-48a5-4c47-a379-723cd2f344a0,3,,2025-02-03
+262,PROD-5055,d5b832e2-8ae6-4017-8067-f9ff1f007d96,5,,2023-01-22
+263,PROD-2138,6e05dcf1-cfbf-4aec-962a-88e5f6c05238,2,Excellent quality and fast shipping.,2024-05-15
+264,PROD-4115,da1780de-6546-4cfe-a3c8-46454fd51fbf,5,Decent product for the price.,2024-11-18
+265,PROD-3348,2801528e-be2e-4735-a093-908ed7628cd7,4,Decent product for the price.,2024-01-25
+266,PROD-9085,793e7cdd-2b13-4612-b64a-420d9a3ad1b3,2,"Fast delivery, good packaging.",2022-05-05
+267,PROD-6713,4b991e18-8fe7-4910-acec-48655d52ad81,2,Good value for money.,2025-04-22
+268,PROD-8148,e383f025-b62d-42a0-9340-03f37cf7888f,1,,2021-12-05
+269,PROD-9085,073e6275-3c31-4105-ab13-bddecc92a562,2,Product arrived damaged.,2021-06-21
+270,PROD-9500,58fe06c6-5361-45e4-86a4-94a5c362dc1e,1,"Poor quality, would not buy again.",2024-04-27
+271,PROD-2813,c14a5417-4db5-4c08-9e5f-afbfc642e178,5,"Great product, highly recommend!",2021-11-30
+272,PROD-3073,83864970-13df-4225-ad53-36408d900b79,5,"Great product, highly recommend!",2024-02-13
+273,PROD-4359,2f55fe89-b084-4ca1-90f1-4c72130cbddd,5,,2021-05-24
+274,PROD-1019,7f1fd213-74b9-4129-94a4-bba6828aebd5,4,"Poor quality, would not buy again.",2025-07-16
+275,PROD-1202,b4d9de39-be05-423e-a82e-88a7d4701815,2,Good value for money.,2025-08-16
+276,PROD-4393,3c5609e0-276b-41ae-80e0-dd4adb42f03a,5,Love it! Will buy again.,2021-03-15
+277,PROD-7313,f5d7604c-65db-4aa4-8a00-07c26bc0a707,1,,2022-03-21
+278,PROD-3167,67c00a57-b636-4138-a437-f79b7269c90a,4,Product arrived damaged.,2025-01-29
+279,PROD-5309,6ed0bd75-8c78-42a1-b92b-39e7a1cf89b8,2,Good value for money.,2023-06-25
+280,PROD-8148,d967df99-238b-4d98-9a23-9652a945830c,2,,2023-06-02
+281,PROD-7660,e81a148b-e1f6-48ad-9372-c4c4765fb55b,4,"Fast delivery, good packaging.",2021-04-21
+282,PROD-6673,3ef2f8f6-8a67-4212-ac12-6bf6cfe588bf,1,"Fast delivery, good packaging.",2021-06-24
+283,PROD-4402,004555a4-052f-458f-a76d-f57b1a81b447,2,,2024-01-28
+284,PROD-7218,0d1428a8-439a-4cbe-b432-007782ee7b7f,1,Love it! Will buy again.,2021-08-24
+285,PROD-1455,f6e4b7e3-bfd3-48d8-b23a-c9f8bd7f12be,4,"Poor quality, would not buy again.",2021-03-15
+286,PROD-4607,3ace6098-0931-45de-8c4b-7482c0e0d05d,1,Good value for money.,2022-05-05
+287,PROD-3087,7fd9318f-ae3a-410e-8d74-139eaee0673f,2,"Great product, highly recommend!",2025-04-13
+288,PROD-7931,21a9cabe-bcb3-4f4d-b943-c804772e7aa3,3,,2022-06-24
+289,PROD-2137,33ff3dd5-2ac6-4482-88a3-ac0954d7f846,4,"Great product, highly recommend!",2023-10-07
+290,PROD-5270,ce99599c-8291-4d19-a3b6-84b59f1bca30,5,"Fast delivery, good packaging.",2025-04-26
+291,PROD-1996,05a4cbf3-8cf1-41bc-8fa7-472081ee9fa2,1,,2023-10-13
+292,PROD-8172,ad869918-d3d7-41de-a978-80c9c0c0985a,2,"Amazing product, exceeded expectations!",2024-12-19
+293,PROD-8194,ca012f3f-659e-44d9-b098-4955c319828f,4,"Not what I expected, but okay.",2022-04-09
+294,PROD-2860,15551434-d566-4211-be30-6dbfc8cb8806,4,,2025-03-09
+295,PROD-2106,158d9403-fc2e-4d4a-acdb-b1d3759ee8f9,4,"Great product, highly recommend!",2025-09-07
+296,PROD-9202,983b5890-4edc-476e-a2c8-de6b0838249e,4,,2023-10-29
+297,PROD-4325,92fee37f-b860-44eb-a3ef-7ceed0827f06,1,,2025-10-13
+298,PROD-8642,b2c392a0-69a3-4440-8401-0762fdb9a199,1,"Amazing product, exceeded expectations!",2025-04-28
+299,PROD-5886,88d1d586-039a-4d16-9c19-6ee0ac479e40,4,"Great product, highly recommend!",2022-01-20
+300,PROD-6089,c1a2435d-1296-46a1-869d-0a98ebc03860,5,Love it! Will buy again.,2023-02-16
+301,PROD-4774,ca012f3f-659e-44d9-b098-4955c319828f,2,"Great product, highly recommend!",2023-05-20
+302,PROD-9594,c16b49a3-a11a-4add-88b0-57eb9205047c,4,"Great product, highly recommend!",2021-01-28
+303,PROD-5718,1a63c84e-bc17-4c7e-bb26-c3da501d8613,5,"Poor quality, would not buy again.",2023-04-05
+304,PROD-4909,31131a1e-1537-48f3-b902-ede9197bc405,4,Decent product for the price.,2024-11-06
+305,PROD-1087,fed2f003-a220-44ff-9c16-bd70e0c50abb,2,,2022-05-23
+306,PROD-5886,049d4dc6-c33a-4bb7-9ec8-c95d71b30a1e,4,"Great product, highly recommend!",2021-03-01
+307,PROD-4393,2ee34da3-0970-477f-96f8-a47acd139cb9,3,Product arrived damaged.,2025-08-04
+308,PROD-9672,edd225c7-d6b3-4cdb-b2bb-0f7ea6d2cb31,1,Love it! Will buy again.,2023-10-12
+309,PROD-2956,8fa45341-d603-418b-9d71-72a96030144c,1,"Poor quality, would not buy again.",2024-09-05
+310,PROD-8138,8fd96168-6c73-41e6-adad-a359064591ed,4,Excellent quality and fast shipping.,2022-05-27
+311,PROD-9110,e12f969b-e3b9-4273-8dbb-396637bb4f15,3,Excellent quality and fast shipping.,2025-09-26
+312,PROD-4795,c801fd9b-d505-480d-91d7-61d09996f478,4,"Amazing product, exceeded expectations!",2023-12-31
+313,PROD-2875,f65a00b2-061b-47bb-82bd-cb59f2b28455,3,"Poor quality, would not buy again.",2024-11-26
+314,PROD-2225,2c8be362-6a4c-4745-9f70-9182cab7940b,5,Product arrived damaged.,2022-01-30
+315,PROD-8735,10baf2dd-eff6-4577-922e-2a222d11e2b9,2,Excellent quality and fast shipping.,2023-08-17
+316,PROD-1159,d30ed431-d4c2-4ee8-a73e-5ff6787fb0eb,1,Love it! Will buy again.,2023-10-07
+317,PROD-8002,d4487f22-9911-41be-bb29-d42dd6e2d333,5,"Amazing product, exceeded expectations!",2024-01-15
+318,PROD-5749,aa219ba8-e60c-40fa-a7d6-a63e9a16be5b,2,,2023-02-05
+319,PROD-8906,ed793af6-1340-44a6-a854-8252ca7001fc,3,,2022-07-16
+320,PROD-8961,2d5cb8ac-deea-4154-9847-3784acd5d493,1,Excellent quality and fast shipping.,2024-06-24
+321,PROD-9784,8d4399d1-f5fa-48a4-bf25-fe5f97ed0bb5,5,Decent product for the price.,2025-05-20
+322,PROD-7452,6f62da90-81b2-4288-ba90-ed2995503b5e,2,"Poor quality, would not buy again.",2023-11-30
+323,PROD-2587,34f04aaf-92a7-44ff-b218-311762f529f0,2,Decent product for the price.,2023-10-13
+324,PROD-1860,b0b82a84-5bfa-4ab2-90f6-a03a15d0fe93,2,Product arrived damaged.,2024-12-25
+325,PROD-2728,7e89ce77-60da-4985-93bd-f00147a87f4b,4,Love it! Will buy again.,2025-09-19
+326,PROD-1520,078654a0-e152-4947-9e51-93843939e273,2,Excellent quality and fast shipping.,2023-12-26
+327,PROD-3743,9f5cc8ea-b51e-472b-b86c-a2e4b51f8eea,3,,2022-04-28
+328,PROD-3198,728809e7-8bd0-4d33-977f-6706513992ef,4,"Amazing product, exceeded expectations!",2023-11-29
+329,PROD-1526,21cf5764-519a-47d4-bd44-820827da9576,4,,2022-07-15
+330,PROD-6428,413c83d5-32d3-47db-aaf7-97d35d8340a2,4,,2022-06-29
+331,PROD-3979,f0199573-2696-4416-8efc-23223ae0d535,2,"Fast delivery, good packaging.",2025-04-20
+332,PROD-4644,f46043ed-b475-46c1-b8d7-5238a3cc07df,1,Decent product for the price.,2022-04-12
+333,PROD-2873,eb8cc7de-3111-417b-9cd9-9b09605e4b4e,3,"Amazing product, exceeded expectations!",2021-12-12
+334,PROD-9174,21bf30d8-3c19-4d2a-9b34-3115b592bcf1,4,Decent product for the price.,2021-03-18
+335,PROD-7097,864cf41b-5b74-4110-ae84-436ff2a380d9,3,Product arrived damaged.,2022-09-11
+336,PROD-2817,1de192ae-c27f-4691-a640-c93fdb06d19a,1,Good value for money.,2025-03-15
+337,PROD-9021,b679fc22-0785-48fc-b8e6-55fcd2ee6eb9,3,,2021-06-12
+338,PROD-7350,4d12c4b2-d8b2-40ab-a1df-7dd0475a677d,2,Product arrived damaged.,2021-08-19
+339,PROD-3153,110ad381-33f6-4056-8c13-7db02a11cdf8,2,,2023-02-16
+340,PROD-2138,927c8bc9-ce45-4a44-8f46-43cc1f70a7ab,1,Decent product for the price.,2024-01-09
+341,PROD-2106,3305ea62-a2fd-400b-918d-69fee940b35e,1,"Poor quality, would not buy again.",2023-03-03
+342,PROD-9327,ea7d9de7-5b91-435f-9fb4-f066535ca22e,2,Decent product for the price.,2021-06-05
+343,PROD-8971,cb898239-073b-4197-8f6b-b2cb06aa42dc,5,"Not what I expected, but okay.",2023-03-30
+344,PROD-3084,6629168c-ca50-4a2f-816e-ed08cd7da111,1,,2022-11-13
+345,PROD-5939,5ebb07ea-8bf3-4bec-a94a-e84e75151cd6,3,Decent product for the price.,2022-12-20
+346,PROD-9780,df55f3d1-2e55-4224-a134-942d71058672,2,,2023-03-27
+347,PROD-7292,01ac6e2b-1e96-4431-a34d-51aced7486a5,2,Decent product for the price.,2023-11-04
+348,PROD-3198,711ed9be-2934-4d95-909d-b6c37c38a3d3,2,"Fast delivery, good packaging.",2023-07-15
+349,PROD-2604,cb898239-073b-4197-8f6b-b2cb06aa42dc,1,Excellent quality and fast shipping.,2022-08-18
+350,PROD-4795,b49cae34-2e42-4eca-a0e9-1ea6d0eab6d9,3,,2024-11-05
+351,PROD-2476,181db233-1c79-4f37-9e08-27fc1aebabec,3,Love it! Will buy again.,2022-12-27
+352,PROD-7742,9745f03d-f43b-4e2f-a24e-c2144cba9f01,4,"Great product, highly recommend!",2021-01-19
+353,PROD-1939,afef6947-d962-4199-b9b2-d99fd1c8467e,1,Good value for money.,2024-05-15
+354,PROD-1526,17863f21-11ba-4016-ae64-b18e8d7ca145,2,"Not what I expected, but okay.",2023-10-14
+355,PROD-2167,b679fc22-0785-48fc-b8e6-55fcd2ee6eb9,2,Product arrived damaged.,2023-02-10
+356,PROD-7597,e5eba112-b2c0-4b73-8fb7-a46c704348b0,4,"Poor quality, would not buy again.",2024-11-07
+357,PROD-5886,754fb1a2-958b-489c-b4ea-b76e7f3b8518,1,,2025-10-22
+358,PROD-4852,add6f0c2-dd94-412e-a032-78db7e4cd23c,4,,2025-07-03
+359,PROD-1035,63777282-edf1-47f6-9f5a-3ee33d1809c5,5,Excellent quality and fast shipping.,2024-01-01
+360,PROD-5508,6a465fec-1b5a-479e-8144-eef8fbba3c27,1,Love it! Will buy again.,2022-10-28
+361,PROD-6261,cb7e5d07-bbee-40a0-beb6-0eb5603814ab,4,"Great product, highly recommend!",2025-06-06
+362,PROD-3753,3449ac10-5106-48ff-9a7e-bc83146c0edd,3,"Great product, highly recommend!",2025-05-19
+363,PROD-2638,39f51f7b-9065-4e9d-b26b-90cc510a0e03,5,Good value for money.,2023-04-13
+364,PROD-9216,1febcd3f-cb01-4e60-8a73-d3a335eadfb0,3,"Great product, highly recommend!",2024-01-19
+365,PROD-2138,8b315ecb-6874-4e44-a00f-1fb7b38ab560,2,Decent product for the price.,2025-07-04
+366,PROD-7215,6d180cc3-3088-4de5-b80d-1a10182e41a5,3,,2025-05-04
+367,PROD-1719,4877b9f0-4196-4a29-b2fb-9d4f0de81407,2,"Poor quality, would not buy again.",2025-07-30
+368,PROD-8078,3809b90b-db7b-4a9f-b411-08b8f005f2e7,3,Product arrived damaged.,2022-07-12
+369,PROD-8134,0cdae95d-ec71-4111-8901-34d438acf0dc,4,"Fast delivery, good packaging.",2021-03-11
+370,PROD-5886,ef6c32f0-d8b2-494f-b864-00493e021386,4,"Not what I expected, but okay.",2025-07-18
+371,PROD-6169,edaa142a-0a6b-4bcb-b812-a412f3c90bac,5,"Amazing product, exceeded expectations!",2024-12-30
+372,PROD-4079,474e0379-f682-476b-8ba0-2eb889af5441,3,,2021-09-12
+373,PROD-6202,bc0a454e-680f-445b-bcdc-3841c390a5e3,2,Love it! Will buy again.,2022-12-29
+374,PROD-8858,b290f646-a08a-4bdd-99b3-1b967865cf1c,5,,2023-03-04
+375,PROD-4584,a3404699-4c9d-4f60-976c-8e02d9e47359,3,"Poor quality, would not buy again.",2021-10-11
+376,PROD-4927,ef78d0a7-cc48-4ee8-9fd1-0b996670406a,4,,2024-11-30
+377,PROD-1022,824c90fe-16b1-4da6-84d8-d64627c83bd5,4,"Not what I expected, but okay.",2023-08-31
+378,PROD-4041,54256ed9-7e73-4093-9b42-f99820910686,5,"Great product, highly recommend!",2021-01-25
+379,PROD-5227,34e1c7c9-52e8-463c-9316-134fae0c8d4b,1,,2023-07-05
+380,PROD-1785,8bb414af-99b4-4fd1-aeb5-4efadd04b83c,3,"Fast delivery, good packaging.",2024-04-02
+381,PROD-9672,b5f39c3f-8e84-4729-b3a4-b2d5d6adc99a,3,,2025-03-19
+382,PROD-7058,f5b7d34c-c049-4c98-86b7-c6cfb0545224,2,Excellent quality and fast shipping.,2022-10-04
+383,PROD-2106,9745f03d-f43b-4e2f-a24e-c2144cba9f01,4,,2022-03-12
+384,PROD-6934,ac7dfa6d-3d61-46f5-9279-5b6b96219feb,2,Decent product for the price.,2022-07-25
+385,PROD-4370,df55f3d1-2e55-4224-a134-942d71058672,5,Love it! Will buy again.,2023-09-24
+386,PROD-7244,b3084a14-bd04-4c4e-996f-0032314f8f68,1,"Great product, highly recommend!",2021-07-05
+387,PROD-9125,1fff0696-7c3c-45af-af37-ec2ae544c2d2,4,Product arrived damaged.,2021-07-31
+388,PROD-2409,754fb1a2-958b-489c-b4ea-b76e7f3b8518,5,"Poor quality, would not buy again.",2024-07-27
+389,PROD-1672,bd756203-c7fd-4f49-98d8-e4918ddafbd5,4,Decent product for the price.,2021-06-03
+390,PROD-1248,6efe9959-999d-42a4-9f54-27ea6438ac2d,2,"Great product, highly recommend!",2025-10-20
+391,PROD-3318,996628b9-e6c1-4525-8a0c-b2cabba2aea3,5,"Poor quality, would not buy again.",2024-02-20
+392,PROD-7244,ce3cfc07-4db4-4b54-978a-538fa58e2a55,3,"Not what I expected, but okay.",2024-07-05
+393,PROD-3348,ead213ae-2a23-4ba4-997b-376cde534182,2,"Amazing product, exceeded expectations!",2025-01-01
+394,PROD-7678,6914f541-1223-4409-9588-4604d85f2a9f,2,,2025-07-25
+395,PROD-1178,927c8bc9-ce45-4a44-8f46-43cc1f70a7ab,2,,2022-03-13
+396,PROD-4041,5e86beb4-7279-41ca-a256-f73e587f3903,5,,2023-08-25
+397,PROD-4592,1add5abb-5c37-45bd-8e8e-eeec800d5d4f,4,,2023-10-05
+398,PROD-6131,bf7772f2-dee7-434c-8e33-7c3ae0b7bc8c,1,,2022-03-03
+399,PROD-9216,8fd96168-6c73-41e6-adad-a359064591ed,2,Decent product for the price.,2022-10-30
+400,PROD-7206,3478a1ed-ee86-45ce-a127-e96ac3fd749a,4,,2023-08-26
+401,PROD-7750,c8a18e34-8aab-4b4c-b867-3bbcb9882f00,1,"Amazing product, exceeded expectations!",2023-11-27
+402,PROD-4644,61edad0f-5c2c-4bf2-8586-863c3f90ab64,1,Product arrived damaged.,2025-11-08
+403,PROD-5864,500d9541-b61e-4ef1-abee-eb2deabea3f0,1,,2023-12-05
+404,PROD-5718,264beaf0-93df-4935-bdaf-13dd8bf8fa67,3,Good value for money.,2025-01-17
+405,PROD-8140,aa629b53-d5b6-4b41-9c8b-6f06e4d37228,4,,2024-03-27
+406,PROD-3177,036b75e2-5a1e-4ad5-9a2d-861b3f92d513,4,Good value for money.,2021-06-05
+407,PROD-8367,3ef2f8f6-8a67-4212-ac12-6bf6cfe588bf,4,"Poor quality, would not buy again.",2022-06-06
+408,PROD-4721,3305ea62-a2fd-400b-918d-69fee940b35e,1,Good value for money.,2024-04-08
+409,PROD-6282,6a9d9fc1-b419-4207-a879-2c52da2a588f,2,"Great product, highly recommend!",2025-04-02
+410,PROD-2873,e26f65ad-31ed-4fc0-8c2f-85bb466d7e37,3,,2022-09-14
+411,PROD-4370,beac17bb-4f7c-46bd-a350-a6a5625e0280,3,"Fast delivery, good packaging.",2022-03-12
+412,PROD-4370,d967df99-238b-4d98-9a23-9652a945830c,5,Product arrived damaged.,2025-10-24
+413,PROD-2266,73351fdb-a0b6-4a54-9eb2-4e0d1a756466,3,,2022-01-14
+414,PROD-3512,3b9a5e39-247c-4019-b927-a09b4444b293,4,"Poor quality, would not buy again.",2024-02-20
+415,PROD-5754,9745f03d-f43b-4e2f-a24e-c2144cba9f01,4,"Fast delivery, good packaging.",2021-01-10
+416,PROD-8156,943cda3b-653d-405c-a037-1dd8aafea4f5,5,Product arrived damaged.,2021-09-05
+417,PROD-9051,fd2a412f-2190-4a4f-bafc-4a95165b1b09,3,Excellent quality and fast shipping.,2021-12-20
+418,PROD-8202,20f7354d-e4ee-4c76-896e-83b7195d6c04,1,"Not what I expected, but okay.",2021-06-27
+419,PROD-2983,7d9f9935-7679-4e99-be0e-8b3cc44a99e5,5,"Great product, highly recommend!",2024-02-02
+420,PROD-5407,824c90fe-16b1-4da6-84d8-d64627c83bd5,2,Decent product for the price.,2023-09-17
+421,PROD-5276,d1892471-bc1c-491c-a79d-c841092ce3ea,5,"Great product, highly recommend!",2024-06-12
+422,PROD-6764,303c86df-f771-4751-992a-aba8ea3193d6,4,Decent product for the price.,2025-01-30
+423,PROD-9051,7999dcf0-8155-4509-a233-fa472fb70b2c,5,Decent product for the price.,2023-01-09
+424,PROD-8266,e4f31b87-305b-477c-8363-3807e0c059f6,2,Product arrived damaged.,2022-03-17
+425,PROD-8670,db760af1-150d-4dc8-adcc-7721a8e89929,3,"Fast delivery, good packaging.",2021-05-10
+426,PROD-3626,105f6f42-27c1-4903-92c0-3108add479e3,4,,2025-08-18
+427,PROD-5605,274bdb37-8804-4b0b-ac6e-bbb46821e084,2,Good value for money.,2025-04-23
+428,PROD-8887,95982da8-b21a-4ebf-8ba4-5fd0e8889a9b,1,Excellent quality and fast shipping.,2024-10-30
+429,PROD-3369,9453e22c-44ea-419d-b8f3-282df2a51b8d,1,,2025-03-15
+430,PROD-1397,327c3ad1-aea8-43ad-bc28-ce03776fb2cc,1,"Fast delivery, good packaging.",2021-04-06
+431,PROD-1087,16bb57e5-27a0-4978-9942-0a43fa3ccf70,4,Product arrived damaged.,2025-05-10
+432,PROD-8652,ba833149-05cf-44ee-9349-75d320b7c663,5,,2025-02-10
+433,PROD-9216,b0f267ea-11aa-45d2-8866-7aab7d1c31fc,4,,2025-07-12
+434,PROD-3413,26176cef-9b51-4e36-b1f4-81b858f6d3ef,2,"Not what I expected, but okay.",2021-03-16
+435,PROD-4795,a71a4059-f954-4fc4-9729-8718b0505854,1,Love it! Will buy again.,2023-11-21
+436,PROD-8812,6cd711b5-ba61-4a91-ac37-921f3869c867,5,"Poor quality, would not buy again.",2024-05-01
+437,PROD-9182,d9a81196-066b-45ad-a1e4-3547864450df,4,"Fast delivery, good packaging.",2025-01-19
+438,PROD-2190,4cd1d271-8fb0-4e83-8c7c-2cddcf28f14d,4,Decent product for the price.,2024-11-02
+439,PROD-5526,2801528e-be2e-4735-a093-908ed7628cd7,4,"Amazing product, exceeded expectations!",2021-05-02
+440,PROD-8361,1f3da355-063f-40ee-84ec-6adb591959c7,3,,2025-11-04
+441,PROD-6202,ad813745-afee-4ffe-acae-eff54c567671,3,Decent product for the price.,2022-10-11
+442,PROD-9992,5181079c-05b7-4849-8764-0a9f2dac0571,4,"Fast delivery, good packaging.",2023-03-21
+443,PROD-1613,b4d9de39-be05-423e-a82e-88a7d4701815,3,Good value for money.,2025-05-03
+444,PROD-5267,c6114654-7ba1-412a-92e3-4c9e3e4a0fd1,2,Product arrived damaged.,2021-07-30
+445,PROD-7597,9a096e03-4cd7-40ed-9372-9336d8251886,3,"Fast delivery, good packaging.",2023-09-04
+446,PROD-3803,1019d011-d34a-4086-9904-476342c08f02,1,,2021-03-24
+447,PROD-3626,dc709914-e5dc-4d25-93d7-2631ad22c361,3,,2021-09-29
+448,PROD-2167,ee2d851f-8296-4a39-81a5-e716d66bda9e,1,"Not what I expected, but okay.",2023-06-15
+449,PROD-6164,ef23d35a-36a0-491d-b2a2-299bd2fbb593,4,Love it! Will buy again.,2022-04-08
+450,PROD-9110,a5bb75b4-114a-47a2-9b87-5e50d187f5e5,2,,2023-03-08
+451,PROD-3128,f8a86fa5-9ad4-4356-bc4e-7a5e149391e9,3,"Amazing product, exceeded expectations!",2021-12-18
+452,PROD-6042,1826ea72-3d9d-4a12-bf06-f605a47e21ec,3,"Fast delivery, good packaging.",2022-04-02
+453,PROD-6499,332cebc7-41e2-4668-8522-06d308f0a916,5,,2025-04-04
+454,PROD-1886,b8fc4981-0690-4b17-8417-27ae50531367,3,,2025-04-07
+455,PROD-1425,517b7bf8-d6a2-4008-9e56-19a2f0d4bcda,4,Excellent quality and fast shipping.,2022-11-18
+456,PROD-8814,0f0c4645-f48e-4ddb-8e6d-1d522216f03b,5,"Amazing product, exceeded expectations!",2021-10-28
+457,PROD-2167,c2e5573f-4a04-4bde-b8bd-5f4949d13da2,3,"Fast delivery, good packaging.",2023-03-30
+458,PROD-7066,9453e22c-44ea-419d-b8f3-282df2a51b8d,3,Good value for money.,2021-09-14
+459,PROD-7180,b6dfa799-ff33-4d30-84bf-095f7d95d119,5,Excellent quality and fast shipping.,2023-09-15
+460,PROD-5871,399a9800-58fb-4dac-b4c2-accad01d3e75,5,Love it! Will buy again.,2021-02-20
+461,PROD-8266,85af5d7f-b41e-48b7-b452-0549468ca25c,3,Excellent quality and fast shipping.,2023-03-30
+462,PROD-1329,a36dc4a9-bcb8-4c69-aea5-917faf6343bb,4,Love it! Will buy again.,2022-03-04
+463,PROD-5012,dc709914-e5dc-4d25-93d7-2631ad22c361,4,Decent product for the price.,2022-04-18
+464,PROD-9780,37ec18c5-f4d3-4b89-a6a0-10ec2c5e0295,2,"Not what I expected, but okay.",2023-12-28
+465,PROD-1022,4b212bf9-974d-426b-855c-55dbb4a7241b,4,"Not what I expected, but okay.",2025-05-03
+466,PROD-8291,4877b9f0-4196-4a29-b2fb-9d4f0de81407,5,Excellent quality and fast shipping.,2023-08-12
+467,PROD-7442,308825dc-5e5b-450c-ac79-a950236ee880,2,"Fast delivery, good packaging.",2024-10-12
+468,PROD-6901,2801528e-be2e-4735-a093-908ed7628cd7,3,,2024-04-02
+469,PROD-1797,63777282-edf1-47f6-9f5a-3ee33d1809c5,1,Excellent quality and fast shipping.,2025-07-17
+470,PROD-9907,8ae5660a-2d95-44c9-9619-bfc5d55cd6ce,4,,2025-02-10
+471,PROD-2255,1d2a7c85-31b9-4afd-ac30-5bc5f6a406f0,1,"Great product, highly recommend!",2024-01-18
+472,PROD-7058,6d180cc3-3088-4de5-b80d-1a10182e41a5,3,"Not what I expected, but okay.",2024-09-03
+473,PROD-9750,63777282-edf1-47f6-9f5a-3ee33d1809c5,1,Excellent quality and fast shipping.,2025-03-02
+474,PROD-6499,35371f3c-29ce-4601-bc8f-65211faa17fa,3,Excellent quality and fast shipping.,2022-01-27
+475,PROD-2676,d5b832e2-8ae6-4017-8067-f9ff1f007d96,2,,2021-09-11
+476,PROD-6737,fd2a412f-2190-4a4f-bafc-4a95165b1b09,5,,2023-11-20
+477,PROD-7275,bab1b535-3996-477f-be98-f119795df709,3,"Amazing product, exceeded expectations!",2023-03-28
+478,PROD-8738,97cdcd9f-2bfb-420c-b68c-ff1e5a387925,1,"Not what I expected, but okay.",2023-01-08
+479,PROD-2435,dfc836b4-5a7d-4178-a00c-4bcc109b8219,5,,2021-01-26
+480,PROD-2369,ad813745-afee-4ffe-acae-eff54c567671,2,"Fast delivery, good packaging.",2021-07-26
+481,PROD-4543,33ff3dd5-2ac6-4482-88a3-ac0954d7f846,3,,2024-11-08
+482,PROD-9784,8179eaf4-fa22-48c8-81ef-419ca1839c26,4,Decent product for the price.,2024-03-16
+483,PROD-3475,c4984654-2089-4854-be99-71b175f8ee48,5,"Great product, highly recommend!",2024-08-29
+484,PROD-3475,41512834-3fe3-4725-92e1-be3266e21488,3,"Amazing product, exceeded expectations!",2025-09-25
+485,PROD-7690,ead213ae-2a23-4ba4-997b-376cde534182,3,"Poor quality, would not buy again.",2025-01-30
+486,PROD-5886,1ed0a403-9a3a-43ad-994f-355afa65d9d6,2,Good value for money.,2023-01-23
+487,PROD-6764,3be66393-e06d-4f05-a9b5-d47c898ac5b4,5,,2022-04-01
+488,PROD-8640,1452fd06-b496-4957-b526-b5e7fd646723,2,Decent product for the price.,2022-08-16
+489,PROD-4270,7a56bfcc-93db-4fd4-b381-96a34b3e78b8,2,,2021-10-25
+490,PROD-7874,a29cac91-36ce-4a03-aa91-c1415643c4cf,4,Excellent quality and fast shipping.,2024-08-19
+491,PROD-2265,824c90fe-16b1-4da6-84d8-d64627c83bd5,5,Decent product for the price.,2023-12-06
+492,PROD-3550,a34c9ad7-7996-4f15-b060-b16b9af871a3,5,Excellent quality and fast shipping.,2022-06-23
+493,PROD-3105,16b7d570-f3f9-42c0-92f6-7b9b846a2146,2,Product arrived damaged.,2024-02-13
+494,PROD-6132,63d15374-1f8c-4ee3-b1f2-7c88cc763716,5,"Great product, highly recommend!",2022-03-29
+495,PROD-4268,d97879aa-cb80-463a-9b51-b25def4b8177,5,Love it! Will buy again.,2023-08-18
+496,PROD-7000,31131a1e-1537-48f3-b902-ede9197bc405,5,Excellent quality and fast shipping.,2024-10-19
+497,PROD-6681,c5cae66a-9221-48cd-b547-f21acba3e947,3,"Great product, highly recommend!",2022-05-03
+498,PROD-3297,b5aa9a9f-26f3-4e69-8703-694f02719aa9,5,Product arrived damaged.,2023-02-06
+499,PROD-1468,81dc67f6-68b1-44ba-9747-b3236475172a,4,"Amazing product, exceeded expectations!",2025-06-23
+500,PROD-3070,98289c15-d768-4bf0-bd16-097c4c365546,1,,2024-11-03
+501,PROD-9327,add6f0c2-dd94-412e-a032-78db7e4cd23c,2,"Amazing product, exceeded expectations!",2021-01-24
+502,PROD-6593,037d8db5-a828-4cf6-8aa5-4c500d323064,4,,2024-08-22
+503,PROD-2920,b036a720-8547-4b1a-9512-e1c369d7fd9a,1,Decent product for the price.,2024-08-16
+504,PROD-3144,8660df34-5ae4-46cc-b13e-bd4eb6b70674,3,"Fast delivery, good packaging.",2023-05-06
+505,PROD-3236,8904e1a0-4acf-47b0-8b8e-e92db144f27c,3,Love it! Will buy again.,2024-03-27
+506,PROD-8992,4c767eda-7dd5-425a-a8ca-4a852f40cf2a,4,Excellent quality and fast shipping.,2021-10-19
+507,PROD-4474,091a4313-71b6-404f-966a-a96bc31b4c49,3,,2024-06-14
+508,PROD-4429,cb898239-073b-4197-8f6b-b2cb06aa42dc,1,Excellent quality and fast shipping.,2023-12-17
+509,PROD-9436,20f7354d-e4ee-4c76-896e-83b7195d6c04,3,"Not what I expected, but okay.",2025-10-21
+510,PROD-7303,b1a27720-9b7b-416c-ac96-dfd8f89a14c3,2,"Not what I expected, but okay.",2021-07-31
+511,PROD-3178,41c91690-2e7d-41c5-b7d4-a69e723fbecb,5,,2023-04-01
+512,PROD-5492,332cebc7-41e2-4668-8522-06d308f0a916,4,"Poor quality, would not buy again.",2022-02-26
+513,PROD-1613,3c5609e0-276b-41ae-80e0-dd4adb42f03a,4,Excellent quality and fast shipping.,2024-05-06
+514,PROD-5270,997d0f10-9fd0-4bdf-b99e-bb6fb6354d93,5,"Amazing product, exceeded expectations!",2024-05-06
+515,PROD-1939,5474c5b3-6d22-44b4-84dd-a48dd2b6d48a,2,Product arrived damaged.,2024-02-27
+516,PROD-3167,e97c5ab1-f9d8-4438-9ad3-a94a07fa5efd,3,Decent product for the price.,2023-01-12
+517,PROD-1254,28cdb8fc-b1a9-4832-a74b-5b66c5844971,3,Excellent quality and fast shipping.,2021-06-02
+518,PROD-4433,996ca77a-63af-4582-9084-ba10b84fd75f,5,"Fast delivery, good packaging.",2022-03-21
+519,PROD-4728,ede181d0-743d-46f9-81df-1c252f8d8687,2,,2025-10-12
+520,PROD-2208,7fb02330-9a7b-4ee1-af48-479188abbd17,2,,2025-07-11
+521,PROD-5864,19166a5e-50c4-47e9-9d35-cceffae95d27,2,Decent product for the price.,2024-10-07
+522,PROD-2176,92b318fe-231b-4f01-bc10-b6915d151c06,2,"Amazing product, exceeded expectations!",2025-02-15
+523,PROD-5508,cb901d61-f28c-4d46-91c9-f3b56a41e0f5,4,Excellent quality and fast shipping.,2025-01-14
+524,PROD-7750,e14a2422-1fc7-4e79-bc20-6ae84d312187,2,"Not what I expected, but okay.",2025-02-03
+525,PROD-8858,8bb414af-99b4-4fd1-aeb5-4efadd04b83c,5,"Fast delivery, good packaging.",2022-07-03
+526,PROD-6245,b71aebd3-5d0f-42ad-a327-56f20a9b0c7b,5,Good value for money.,2023-05-23
+527,PROD-2102,967d8d80-023c-4588-89b5-933ac52e1b7d,1,,2021-07-16
+528,PROD-4348,bd8e2b8e-e9ef-47b7-995b-28a057a640b0,1,Love it! Will buy again.,2021-01-22
+529,PROD-9169,c3d56502-6fd6-489c-897a-5e51d4b03e8e,5,Decent product for the price.,2023-03-23
+530,PROD-7292,3d1b7265-0b95-467b-adcd-f7946cca136e,1,,2023-06-25
+531,PROD-7291,63777282-edf1-47f6-9f5a-3ee33d1809c5,2,Decent product for the price.,2022-09-26
+532,PROD-1329,4cd1d271-8fb0-4e83-8c7c-2cddcf28f14d,4,,2025-04-24
+533,PROD-9864,1f934a78-4779-4d07-aba1-89ece069cf63,5,,2024-11-15
+534,PROD-6764,c4174290-88bd-43d3-980c-39c44a346a35,4,Product arrived damaged.,2023-01-02
+535,PROD-3550,0a8b791d-4885-44f8-981b-b81a7f0b25a4,3,Good value for money.,2023-09-19
+536,PROD-8053,78aea106-064a-43f8-a915-0176564180d9,1,,2025-07-30
+537,PROD-2107,ec30bc08-38c6-43ed-a084-58dd57ef30cf,1,Love it! Will buy again.,2022-02-10
+538,PROD-3903,692ca75a-f56a-44be-a225-88a3ebb630d7,4,"Poor quality, would not buy again.",2025-04-29
+539,PROD-5508,fe8f94e1-97e0-49bf-8a77-086300dbe6c5,3,,2024-02-20
+540,PROD-8876,573afc74-c297-4a28-a394-2db906371398,3,"Amazing product, exceeded expectations!",2025-03-19
+541,PROD-3159,21be6c0f-43c8-4301-b48b-f1178781c065,2,,2022-07-11
+542,PROD-4794,eebdbfb1-4424-497a-8dde-8473d1e6bbe5,5,"Poor quality, would not buy again.",2022-06-07
+543,PROD-7484,dd7efd15-a8bd-405e-86e9-f2924ee1830f,2,,2022-04-24
+544,PROD-2595,54812e0d-1572-4759-a1a1-88145f39cab6,5,"Great product, highly recommend!",2025-03-05
+545,PROD-6815,250a98af-2508-4573-a8fa-d9317ebc70a2,3,"Not what I expected, but okay.",2023-10-24
+546,PROD-6134,4b212bf9-974d-426b-855c-55dbb4a7241b,1,,2022-11-11
+547,PROD-6593,351645e7-5f60-4d94-bb6f-3ef5a4988091,3,Good value for money.,2024-02-07
+548,PROD-9174,3ac17f5e-203f-4c65-9bd8-798fbf2a4bfb,5,,2022-09-13
+549,PROD-1934,2dbb1cec-2236-4626-951f-642fe4ef9f2e,4,Good value for money.,2024-04-30
+550,PROD-2410,02e1b2d7-5da6-4e8f-afb1-c8651d93a592,5,Product arrived damaged.,2022-04-30
+551,PROD-7206,1fff0696-7c3c-45af-af37-ec2ae544c2d2,2,"Poor quality, would not buy again.",2022-12-28
+552,PROD-5153,5529866c-0145-4f03-bdbf-29e14cfc61a7,4,Product arrived damaged.,2022-10-16
+553,PROD-6245,fe288ebd-24fb-40ca-bc89-7e4c32c07dd9,5,"Great product, highly recommend!",2023-03-21
+554,PROD-5529,da8d17da-dbed-4c66-a3cf-ad053114b190,3,"Great product, highly recommend!",2021-11-03
+555,PROD-9401,e0b8664f-9267-4189-a145-1ec1e944772f,5,Love it! Will buy again.,2024-08-13
+556,PROD-6295,7be02d8b-bb2d-4909-b02f-9a9bd0a2dd0b,4,"Poor quality, would not buy again.",2023-03-17
+557,PROD-8935,e968a0f3-680b-4d7f-86dc-23f4c8944ca6,2,"Poor quality, would not buy again.",2022-04-01
+558,PROD-7678,de226c18-ab2a-4010-afca-899b4db77a1a,2,"Amazing product, exceeded expectations!",2022-05-30
+559,PROD-2920,02e1b2d7-5da6-4e8f-afb1-c8651d93a592,5,"Amazing product, exceeded expectations!",2021-12-29
+560,PROD-6901,34e1c7c9-52e8-463c-9316-134fae0c8d4b,1,,2022-12-30
+561,PROD-3743,351645e7-5f60-4d94-bb6f-3ef5a4988091,2,Product arrived damaged.,2023-07-15
+562,PROD-6057,437dff1a-baa9-4df6-ad7f-c0a0b8691797,5,Product arrived damaged.,2021-04-03
+563,PROD-2650,ba3c3a72-6e07-470b-92df-2b64af749e4d,3,Decent product for the price.,2024-06-27
+564,PROD-7303,4b991e18-8fe7-4910-acec-48655d52ad81,4,"Great product, highly recommend!",2022-09-06
+565,PROD-1651,5a1dd389-972e-4222-b487-90755ce0920f,1,Excellent quality and fast shipping.,2023-09-04
+566,PROD-9780,4e511352-c3e5-491d-b05d-6ae8d003b4c4,4,"Poor quality, would not buy again.",2023-07-31
+567,PROD-8004,8c462727-e3e5-4e41-bb32-0668780ab880,5,Good value for money.,2024-09-07
+568,PROD-3563,a4b877e2-58c0-4ca3-8738-c9663c0f1a99,1,Decent product for the price.,2021-06-16
+569,PROD-5355,d4487f22-9911-41be-bb29-d42dd6e2d333,1,,2022-11-24
+570,PROD-9305,bae7570e-06b9-4af1-bde2-b4b76d6cd9a1,2,,2024-03-22
+571,PROD-5136,3084d2d1-4699-420f-b9c7-6118a0e19d46,4,,2022-10-04
+572,PROD-5659,6914f541-1223-4409-9588-4604d85f2a9f,4,,2023-10-27
+573,PROD-6042,ee2b078e-cf2c-4305-b75d-c2b70b693876,1,,2024-02-28
+574,PROD-7113,1f8f6cba-f911-41f9-a922-d3407842830b,1,"Great product, highly recommend!",2025-06-02
+575,PROD-7132,db760af1-150d-4dc8-adcc-7721a8e89929,1,"Amazing product, exceeded expectations!",2023-12-04
+576,PROD-2176,844117a2-6d80-4ff2-b3c1-3c318252738b,2,Excellent quality and fast shipping.,2023-02-03
+577,PROD-3149,f1345699-817f-40a6-9f36-d0888ab2610d,5,Decent product for the price.,2025-01-03
+578,PROD-1698,7f10f4d1-a718-41ad-b098-e1b7e5c8d1c2,4,"Great product, highly recommend!",2021-07-25
+579,PROD-3144,0e7926f1-a9b9-489e-ba7b-66848886d55f,5,"Amazing product, exceeded expectations!",2022-10-09
+580,PROD-8887,1c5e035f-dc33-42cd-8cd8-e5ae5f41fa22,1,"Not what I expected, but okay.",2024-04-15
+581,PROD-6815,1facda33-ae5c-474f-a3c6-0de97f3aac85,4,Excellent quality and fast shipping.,2025-06-06
+582,PROD-6499,7e2b953e-76b8-483b-86ee-55a93dac072b,1,"Great product, highly recommend!",2021-05-21
+583,PROD-6089,9a6a02fb-4d3a-47ad-aae0-e32bec01fc49,3,,2022-12-26
+584,PROD-9597,6a9d9fc1-b419-4207-a879-2c52da2a588f,1,Product arrived damaged.,2021-07-09
+585,PROD-1153,e9c8d45d-6594-409c-adb1-19ebd33f13c4,5,"Great product, highly recommend!",2023-02-28
+586,PROD-4181,d90b33a1-47bf-4156-8d88-2185af58246a,1,Love it! Will buy again.,2022-08-28
+587,PROD-5596,54766539-dade-4950-811d-8ffc62bca77d,5,Good value for money.,2022-01-24
+588,PROD-2804,31131a1e-1537-48f3-b902-ede9197bc405,3,"Great product, highly recommend!",2022-12-31
+589,PROD-9248,a3470c74-395c-4258-b187-b053f3e2c8f0,5,Good value for money.,2024-10-07
+590,PROD-1248,7634694e-7e7e-409d-850a-9518de5d0453,5,Excellent quality and fast shipping.,2025-09-03
+591,PROD-4079,bd4700d9-da31-4c59-9a87-07c2f30b4708,4,Product arrived damaged.,2023-06-17
+592,PROD-3846,18d9646a-c737-4a2c-bf12-f82b87e03dff,4,,2024-09-14
+593,PROD-4325,2ee34da3-0970-477f-96f8-a47acd139cb9,4,"Great product, highly recommend!",2024-01-04
+594,PROD-8582,004555a4-052f-458f-a76d-f57b1a81b447,3,Love it! Will buy again.,2021-10-30
+595,PROD-7169,a4cabade-d446-4648-b532-7ea2e92ff5a6,2,,2021-11-30
+596,PROD-1345,99e942d6-3080-4b77-8a1d-de9218d43134,5,,2025-05-20
+597,PROD-2486,49ce8bc7-fb03-4ac0-af1b-5bba7ef6fe17,3,"Great product, highly recommend!",2023-10-02
+598,PROD-7054,086b3589-0bd0-4f34-914c-0bd4c48c1a65,1,Love it! Will buy again.,2023-05-16
+599,PROD-7313,3227d7ec-3025-45d3-a753-7537be42ffff,5,Excellent quality and fast shipping.,2022-03-02
+600,PROD-7925,7634694e-7e7e-409d-850a-9518de5d0453,1,,2022-02-03
+601,PROD-4079,b6d316b3-2d46-4db9-a6da-099a7a64a11f,3,"Not what I expected, but okay.",2021-10-04
+602,PROD-7218,8f6e0406-75bd-4bb6-88b7-4d4f6e7587e8,3,"Great product, highly recommend!",2024-09-25
+603,PROD-8478,d33dc0d8-57e7-42f7-9074-0cd1298b1167,2,"Fast delivery, good packaging.",2024-10-16
+604,PROD-2486,b0e60bbd-15f2-435d-9a0e-c159f44a99cd,4,"Fast delivery, good packaging.",2023-01-14
+605,PROD-6131,666be604-f225-42ce-9d87-50797e56ea0a,3,Decent product for the price.,2021-11-13
+606,PROD-8222,39f51f7b-9065-4e9d-b26b-90cc510a0e03,3,Product arrived damaged.,2021-01-15
+607,PROD-4853,37b5eeb3-5f0d-4926-90fe-53cdf047cb6c,1,Good value for money.,2024-11-15
+608,PROD-7442,086b3589-0bd0-4f34-914c-0bd4c48c1a65,2,Decent product for the price.,2025-06-04
+609,PROD-1632,362be973-364e-4e42-8a45-0558e0e5853a,2,,2021-03-09
+610,PROD-2573,600f9d3c-13e4-461d-a1fc-53581542dab6,1,Decent product for the price.,2024-04-27
+611,PROD-9630,c25f6556-6ab0-4b0a-869d-665ab3d5a7e9,1,Decent product for the price.,2022-10-14
+612,PROD-9182,21be6c0f-43c8-4301-b48b-f1178781c065,1,"Not what I expected, but okay.",2021-08-14
+613,PROD-8698,bf9471be-bcd1-44b5-8904-ac06f6cff651,4,"Great product, highly recommend!",2025-08-30
+614,PROD-3518,095c2e89-2308-468f-9779-fc1d0fc591fa,5,Good value for money.,2021-09-06
+615,PROD-1978,967d8d80-023c-4588-89b5-933ac52e1b7d,2,,2024-12-26
+616,PROD-3070,1f5f290c-8678-40ff-826f-7ac9422977fa,2,,2024-06-12
+617,PROD-8935,5ea521d8-dde3-4294-90cf-ffc2dd324cbe,2,Excellent quality and fast shipping.,2021-05-02
+618,PROD-6507,e12f969b-e3b9-4273-8dbb-396637bb4f15,3,Love it! Will buy again.,2025-03-07
+619,PROD-4982,f7c6ebf2-29fd-438d-8ae5-763097ed7114,4,Love it! Will buy again.,2025-01-15
+620,PROD-5012,3f027ced-bbb5-4461-b92a-d687e5449e9d,1,Decent product for the price.,2025-06-02
+621,PROD-2176,6091f847-13a4-4e7a-9fad-fa671823a4d0,1,,2022-08-06
+622,PROD-9202,3084d2d1-4699-420f-b9c7-6118a0e19d46,3,Love it! Will buy again.,2023-06-01
+623,PROD-5508,c3c64429-328f-4293-974b-09ee527a05a6,5,,2024-05-24
+624,PROD-3159,c391e913-4549-40fa-9182-a32d4fbb8f40,1,"Great product, highly recommend!",2024-04-08
+625,PROD-5702,7f6aacf0-6998-4237-9e66-5da618e0f706,1,Love it! Will buy again.,2025-04-12
+626,PROD-1965,bee44a19-dfb0-47aa-81b8-9f81ca9b25cb,5,"Great product, highly recommend!",2022-08-14
+627,PROD-9327,620278b6-4615-4ceb-ac97-8618d0d0f89d,3,"Not what I expected, but okay.",2021-07-02
+628,PROD-8002,416a0aab-4e7c-4a0b-93f8-c5cf089ae61d,1,Excellent quality and fast shipping.,2025-06-12
+629,PROD-1939,ffed93bd-6473-4256-b088-b959a7b10293,5,Good value for money.,2023-04-10
+630,PROD-7206,d82dc49e-ff97-4d55-8321-a42497190cef,1,,2024-02-15
+631,PROD-9125,8d4399d1-f5fa-48a4-bf25-fe5f97ed0bb5,3,"Poor quality, would not buy again.",2025-03-11
+632,PROD-6795,43bad099-2a9d-4176-949c-6703bd6a43eb,4,"Great product, highly recommend!",2024-01-14
+633,PROD-4369,62ab7dc8-8eda-4bcb-b278-f10a9c5c4a00,5,"Fast delivery, good packaging.",2021-07-29
+634,PROD-3575,637f607f-00f6-4059-ad70-a29c61524729,5,Excellent quality and fast shipping.,2022-07-14
+635,PROD-7218,8d554aa6-6b07-42d1-b01d-bc8b6ff59fa6,3,"Poor quality, would not buy again.",2022-07-29
+636,PROD-8735,827d7d3c-f6ae-4e23-9ae3-928366c92b91,3,"Great product, highly recommend!",2025-08-07
+637,PROD-6499,9f51d30c-8a0d-4fb2-92f1-4dd14f8b42eb,5,,2025-07-21
+638,PROD-1248,122f8f5e-18be-42e9-ae8b-3a7e5afd7190,3,Product arrived damaged.,2021-03-13
+639,PROD-7750,51548ba2-5530-4570-9aab-d41e019a3d57,2,,2023-07-25
+640,PROD-5137,bbaa0e22-b9bc-4995-aaf9-d4d1133649b0,4,Decent product for the price.,2024-05-01
+641,PROD-1353,34638ffa-2f69-4551-bd47-f9873d71c288,5,,2024-01-24
+642,PROD-3728,dd7efd15-a8bd-405e-86e9-f2924ee1830f,3,Love it! Will buy again.,2024-09-01
+643,PROD-2435,f9532bb2-ba7b-4799-ba91-86c6360221de,3,"Not what I expected, but okay.",2024-05-30
+644,PROD-5044,c45642f9-d82c-498a-9107-abe630d6ff42,3,"Not what I expected, but okay.",2024-09-24
+645,PROD-5508,fe288ebd-24fb-40ca-bc89-7e4c32c07dd9,1,"Poor quality, would not buy again.",2024-06-24
+646,PROD-2787,620278b6-4615-4ceb-ac97-8618d0d0f89d,4,Decent product for the price.,2022-01-02
+647,PROD-6303,1e9ca494-fac1-444f-bea7-37e4a51c3127,2,,2025-04-08
+648,PROD-7275,41512834-3fe3-4725-92e1-be3266e21488,3,"Fast delivery, good packaging.",2023-04-12
+649,PROD-1035,c3e3f839-d8e1-4b31-b262-29286113c8fa,5,Good value for money.,2024-05-14
+650,PROD-1996,c77b6404-8d03-4b4d-a394-80e4087e2557,2,"Great product, highly recommend!",2021-07-16
+651,PROD-8785,05a4cbf3-8cf1-41bc-8fa7-472081ee9fa2,3,"Fast delivery, good packaging.",2021-10-12
+652,PROD-7923,627e9042-5eb8-4d69-90e8-edce7ed93d0f,4,Good value for money.,2023-08-20
+653,PROD-9182,ff90b083-845b-4e60-a69d-7b3242d82daa,4,Product arrived damaged.,2022-10-18
+654,PROD-5492,2c416799-7cee-45a3-94d4-86d0755d597a,1,"Not what I expected, but okay.",2025-05-22
+655,PROD-4115,6e67ced5-02ae-4bc6-b8a9-e1c18018f707,4,"Not what I expected, but okay.",2024-05-31
+656,PROD-3301,c77b6404-8d03-4b4d-a394-80e4087e2557,4,Good value for money.,2021-09-05
+657,PROD-1035,731178af-c1a5-45c7-8b50-6417251800d7,4,"Not what I expected, but okay.",2025-04-24
+658,PROD-2190,561271b5-8f11-469e-b33f-4a052311a019,4,Decent product for the price.,2021-01-17
+659,PROD-5814,49410b49-7d45-4f97-90c4-8b5f4e418a3a,3,Love it! Will buy again.,2023-12-06
+660,PROD-1785,813b8afb-7641-42d3-b8c0-a18e47013f55,4,Product arrived damaged.,2024-05-02
+661,PROD-6283,ea7d9de7-5b91-435f-9fb4-f066535ca22e,4,"Fast delivery, good packaging.",2024-08-25
+662,PROD-4348,5a0c1f2e-2b74-427c-b8a0-df59fb3f6464,4,"Amazing product, exceeded expectations!",2023-02-15
+663,PROD-5754,da8d17da-dbed-4c66-a3cf-ad053114b190,4,,2023-10-03
+664,PROD-9955,d806f8b2-ff5a-4732-a28e-2f68aea069d2,3,"Great product, highly recommend!",2021-11-20
+665,PROD-4504,459cd90a-6bad-4e72-b911-cc3c60244d2e,3,"Fast delivery, good packaging.",2021-09-28
+666,PROD-9085,cfc8bbc7-3284-4068-be1a-c8d4a938ab19,2,"Amazing product, exceeded expectations!",2021-10-31
+667,PROD-6164,c45642f9-d82c-498a-9107-abe630d6ff42,2,"Amazing product, exceeded expectations!",2021-11-07
+668,PROD-7750,5ebb07ea-8bf3-4bec-a94a-e84e75151cd6,4,"Great product, highly recommend!",2021-01-02
+669,PROD-3167,8cf87c49-acdf-41af-8e94-34edc9caa1f2,5,Love it! Will buy again.,2022-09-25
+670,PROD-1035,fde3bcd7-1498-4a86-af30-5a4aa0ee9449,1,"Fast delivery, good packaging.",2022-01-04
+671,PROD-3550,573afc74-c297-4a28-a394-2db906371398,1,"Amazing product, exceeded expectations!",2025-05-02
+672,PROD-2120,2babc0cb-cd22-4931-a04b-9b554acd490d,3,,2022-04-12
+673,PROD-4610,c8ce018b-8b90-4b32-84ae-cca2481e40e3,1,Excellent quality and fast shipping.,2025-01-12
+674,PROD-9097,ff76d394-973f-4ea2-b20d-c8d2feb5e1eb,3,"Amazing product, exceeded expectations!",2023-04-28
+675,PROD-3977,9f5cc8ea-b51e-472b-b86c-a2e4b51f8eea,5,Love it! Will buy again.,2022-04-16
+676,PROD-9202,5474c5b3-6d22-44b4-84dd-a48dd2b6d48a,2,Excellent quality and fast shipping.,2021-11-03
+677,PROD-3011,16ce4965-cec2-4384-ab35-02b53627c667,1,"Great product, highly recommend!",2024-05-23
+678,PROD-5498,58f6d999-b38d-4147-a1a8-f23375847620,2,Love it! Will buy again.,2022-07-09
+679,PROD-9780,ddd53de6-4ecf-4cc6-b4d7-be22ce47b440,2,,2021-08-12
+680,PROD-4607,45e7a69c-2e9e-4679-95f0-2dc5e14eac82,3,,2024-08-05
+681,PROD-4369,3b0bece6-f3b2-441e-8294-39786df13034,3,"Great product, highly recommend!",2025-07-12
+682,PROD-7525,8dfc2cee-0616-4c11-82c5-03e2a22dbfb4,4,Product arrived damaged.,2022-04-01
+683,PROD-2225,8c893240-9332-4f62-837e-15e31aae137f,2,,2025-09-23
+684,PROD-9597,078654a0-e152-4947-9e51-93843939e273,4,Love it! Will buy again.,2025-04-10
+685,PROD-8148,23ea8c20-eddf-47be-9fbd-b7d46f301398,3,"Great product, highly recommend!",2025-03-29
+686,PROD-3903,8555a615-b044-4705-af0f-99cb6f109c92,1,Decent product for the price.,2023-12-24
+687,PROD-6934,162d3ee0-33a6-41dd-b3da-7b5dd10b2196,1,Excellent quality and fast shipping.,2023-10-05
+688,PROD-6281,06b21482-73a5-4b48-9604-784a808d061f,5,,2025-03-08
+689,PROD-6681,413c83d5-32d3-47db-aaf7-97d35d8340a2,5,Good value for money.,2024-08-30
+690,PROD-4481,ef6c32f0-d8b2-494f-b864-00493e021386,1,,2024-10-26
+691,PROD-6854,3014aafc-ba8c-482d-8c9c-5e0b21578712,2,"Poor quality, would not buy again.",2021-11-30
+692,PROD-3452,1747bde7-5f57-46d3-862c-ee80308f8a24,3,"Fast delivery, good packaging.",2023-11-30
+693,PROD-5526,9382068b-8da8-414a-8d39-704e28c613cb,4,,2022-03-21
+694,PROD-1223,e8900a1a-a8c4-493c-a49d-6519acaafc77,3,Product arrived damaged.,2023-08-28
+695,PROD-5276,2e863b73-8855-4ead-af40-4cd66e08c9b9,3,,2022-12-12
+696,PROD-1388,8fa45341-d603-418b-9d71-72a96030144c,4,Excellent quality and fast shipping.,2025-04-21
+697,PROD-7729,f8465529-770c-430a-b477-0e1e782c3be4,5,Product arrived damaged.,2023-12-28
+698,PROD-2728,b82327b3-c333-4aa9-8dab-db4931f54590,4,,2021-11-02
+699,PROD-3153,181db233-1c79-4f37-9e08-27fc1aebabec,3,,2022-01-16
+700,PROD-7113,781b2f8e-5d89-42bd-b85d-1212161ff777,3,Excellent quality and fast shipping.,2022-11-01
+701,PROD-3808,e383f025-b62d-42a0-9340-03f37cf7888f,4,Product arrived damaged.,2024-10-23
+702,PROD-2169,34638ffa-2f69-4551-bd47-f9873d71c288,2,Product arrived damaged.,2021-02-21
+703,PROD-9401,01ff636e-8011-4544-8f0f-9d385aceab27,2,"Poor quality, would not buy again.",2022-11-20
+704,PROD-2573,d42285f6-713c-4d72-b075-b8adc01ce5c3,5,,2023-12-16
+705,PROD-5267,5f6b940b-a7f9-47ef-9106-985acafea3fd,4,"Not what I expected, but okay.",2021-01-15
+706,PROD-2595,bbaa0e22-b9bc-4995-aaf9-d4d1133649b0,4,"Fast delivery, good packaging.",2023-06-11
+707,PROD-4181,b6b9fea4-4fb4-4ab4-9249-47b23a2d7b42,4,,2021-04-01
+708,PROD-1388,bdc50258-ddb6-4504-83ec-d915a3e2ee75,5,Product arrived damaged.,2023-10-12
+709,PROD-3167,c3d710d7-c55c-446e-8a55-76d1cab774e8,5,"Fast delivery, good packaging.",2021-06-11
+710,PROD-6764,a36dc4a9-bcb8-4c69-aea5-917faf6343bb,2,"Great product, highly recommend!",2024-07-05
+711,PROD-1852,4402c8d1-d584-4dd5-87a8-bec907b7bdea,2,Good value for money.,2024-11-01
+712,PROD-9031,9a4d1144-6de9-47d5-afcf-53e6bcd6c2c5,2,,2023-03-10
+713,PROD-7258,c3c64429-328f-4293-974b-09ee527a05a6,5,Excellent quality and fast shipping.,2021-07-30
+714,PROD-7898,35b17331-dd79-41f2-979f-94ca4d14c5f6,2,Decent product for the price.,2021-09-20
+715,PROD-5508,cea1c70f-3983-4d77-a012-685edd46dabd,1,"Fast delivery, good packaging.",2025-09-20
+716,PROD-4721,6a0e8227-9f42-4d5d-8600-c344b95b377b,1,"Poor quality, would not buy again.",2025-06-07
+717,PROD-5055,5822700b-3b01-4d26-b52e-c906f8d3f974,2,"Great product, highly recommend!",2024-07-25
+718,PROD-8020,bc3021ac-11cc-4a8a-8497-fe60c5475e69,1,,2023-03-05
+719,PROD-8008,18d9646a-c737-4a2c-bf12-f82b87e03dff,3,"Amazing product, exceeded expectations!",2021-10-19
+720,PROD-3205,7be02d8b-bb2d-4909-b02f-9a9bd0a2dd0b,5,Decent product for the price.,2022-09-19
+721,PROD-7180,a9d99d5f-70ff-4994-9182-3b048fe2a9ef,4,"Poor quality, would not buy again.",2022-07-10
+722,PROD-2824,1eceaf65-f28e-415a-b319-b650d06b13f1,2,Good value for money.,2024-05-03
+723,PROD-6888,c13e0783-dcd8-48c1-bb34-d2f07cfa0dbc,4,Good value for money.,2025-07-19
+724,PROD-2409,401598e7-6a7d-436c-a6aa-011ecc56b1b6,3,Excellent quality and fast shipping.,2022-04-11
+725,PROD-9501,bc3021ac-11cc-4a8a-8497-fe60c5475e69,3,,2024-04-04
+726,PROD-1934,d816f98f-241f-4d07-bea4-91fdb4a59424,2,Love it! Will buy again.,2023-06-05
+727,PROD-5526,9a4d1144-6de9-47d5-afcf-53e6bcd6c2c5,4,"Great product, highly recommend!",2021-07-08
+728,PROD-1630,6e314bf2-b311-44fe-9b7f-c0c01d5491f6,1,,2022-02-26
+729,PROD-5871,f3ef89f1-fe1b-4fb7-bac7-b8b87f22fa47,3,Excellent quality and fast shipping.,2022-08-27
+730,PROD-1159,3d6a1ffa-78b3-4a5f-b6a9-e8decdd86e32,5,"Fast delivery, good packaging.",2023-01-17
+731,PROD-4721,0863b205-ca86-4444-8481-cbcbcbb38c9c,5,,2022-12-30
+732,PROD-5659,bef4aadd-e717-4a51-8790-21e7ce8a56ac,4,,2021-05-21
+733,PROD-5605,d0d06a0c-dc8d-4e1c-bf46-38505884caf6,5,Product arrived damaged.,2021-07-09
+734,PROD-8367,cb7e5d07-bbee-40a0-beb6-0eb5603814ab,4,Product arrived damaged.,2023-04-07
+735,PROD-2767,55db3064-078d-4e24-bc51-adb1a49cdc2e,2,Good value for money.,2023-01-21
+736,PROD-9718,3c5609e0-276b-41ae-80e0-dd4adb42f03a,2,"Fast delivery, good packaging.",2024-05-28
+737,PROD-4687,b290f646-a08a-4bdd-99b3-1b967865cf1c,4,Decent product for the price.,2022-03-26
+738,PROD-1388,0e397d9f-92e0-417e-87b0-f2e723f6fdb6,4,"Poor quality, would not buy again.",2024-04-09
+739,PROD-9401,6ca69258-cf68-4db7-88a5-c5125325ff63,2,Excellent quality and fast shipping.,2021-08-29
+740,PROD-7138,a3b8e5b3-78b9-4da7-b0d3-a716013667f8,2,Excellent quality and fast shipping.,2024-05-18
+741,PROD-2457,6c728012-e04b-4a52-a7da-61ba6dbf0cd7,5,"Great product, highly recommend!",2023-06-19
+742,PROD-1834,20079932-410c-4363-885d-b9c5c0ea5683,4,Excellent quality and fast shipping.,2024-11-05
+743,PROD-3153,bf9471be-bcd1-44b5-8904-ac06f6cff651,5,Excellent quality and fast shipping.,2025-06-22
+744,PROD-6131,037d8db5-a828-4cf6-8aa5-4c500d323064,4,"Poor quality, would not buy again.",2023-07-31
+745,PROD-2285,8904e1a0-4acf-47b0-8b8e-e92db144f27c,4,"Poor quality, would not buy again.",2021-01-14
+746,PROD-1719,5b050474-b6b7-410a-a18a-ed046f2d0726,2,Decent product for the price.,2023-02-28
+747,PROD-1965,1766de43-92b7-476f-86bb-ff849db97420,3,Decent product for the price.,2021-01-26
+748,PROD-9182,6027895f-95ff-43bf-a744-f3634d8b4d9a,4,Decent product for the price.,2025-01-08
+749,PROD-6045,b37555cd-0022-4a5b-ad3a-5376e5df584e,5,"Not what I expected, but okay.",2021-09-04
+750,PROD-2265,2058fa28-134d-43af-9d74-125659f80f49,2,,2024-11-08
+751,PROD-7525,1f5f290c-8678-40ff-826f-7ac9422977fa,2,Good value for money.,2024-04-04
+752,PROD-6169,db760af1-150d-4dc8-adcc-7721a8e89929,2,Product arrived damaged.,2023-05-01
+753,PROD-3525,85ff57ae-9546-409d-9d8d-45f72934e2af,5,"Not what I expected, but okay.",2023-09-12
+754,PROD-7215,c3c64429-328f-4293-974b-09ee527a05a6,3,,2023-06-21
+755,PROD-1748,23b47caa-561e-45f3-87ab-ed204c2c2b7c,3,,2025-06-07
+756,PROD-1208,30def84b-067e-42e8-86d6-dd2f61de34f9,2,Excellent quality and fast shipping.,2025-10-08
+757,PROD-5492,004555a4-052f-458f-a76d-f57b1a81b447,3,,2025-05-15
+758,PROD-5760,61ed2186-4028-4466-9f00-baf3b173c807,5,Decent product for the price.,2024-03-13
+759,PROD-9202,c478d7dc-83d8-4364-a671-a0d91c93ffe3,1,Decent product for the price.,2023-04-02
+760,PROD-4852,6cf0ec11-7ee0-4e59-85f7-1d2fb612078b,4,"Great product, highly recommend!",2022-07-14
+761,PROD-3178,204649fd-2384-49a0-a235-9118a086606c,2,Good value for money.,2022-01-08
+762,PROD-4438,00ae0393-4ef7-40bb-8ba9-0134915a788a,3,Excellent quality and fast shipping.,2022-11-28
+763,PROD-6202,8cf87c49-acdf-41af-8e94-34edc9caa1f2,3,Love it! Will buy again.,2024-02-26
+764,PROD-7045,7fb02330-9a7b-4ee1-af48-479188abbd17,5,,2022-09-26
+765,PROD-8973,ca012f3f-659e-44d9-b098-4955c319828f,4,"Amazing product, exceeded expectations!",2021-07-20
+766,PROD-2265,bbbfdc3f-cc63-4041-802c-e592173044dd,3,"Not what I expected, but okay.",2021-08-31
+767,PROD-8134,1ce075a5-d647-4eff-915f-adda98bd36c2,4,,2022-04-27
+768,PROD-7126,768d375b-eac9-471a-8ae0-f709938050ee,1,"Fast delivery, good packaging.",2025-03-31
+769,PROD-1719,fe8f94e1-97e0-49bf-8a77-086300dbe6c5,3,Product arrived damaged.,2024-12-25
+770,PROD-8785,16b7d570-f3f9-42c0-92f6-7b9b846a2146,2,,2023-02-10
+771,PROD-6737,106dc787-be98-47ae-a57a-80b3c9255e3c,5,Good value for money.,2021-06-20
+772,PROD-7742,98930a9c-77c5-4174-bba0-c19804b1993f,3,Love it! Will buy again.,2022-12-18
+773,PROD-3550,b0864b81-7732-4b52-acbb-b1830a17fb24,5,,2024-07-04
+774,PROD-1716,0a85e896-bc24-4d05-ade9-0acc93eaf0ac,5,"Poor quality, would not buy again.",2021-12-08
+775,PROD-5828,04f1eea4-bb6c-4cd7-9270-1fb18abc4bd9,2,"Fast delivery, good packaging.",2024-03-21
+776,PROD-4610,ee2d851f-8296-4a39-81a5-e716d66bda9e,1,Excellent quality and fast shipping.,2025-04-12
+777,PROD-3452,80ec3837-ddc3-4053-bbfd-27b27c3a9481,2,,2023-03-18
+778,PROD-4079,a3470c74-395c-4258-b187-b053f3e2c8f0,4,"Not what I expected, but okay.",2023-09-29
+779,PROD-1886,8fe8d8be-76ca-4e20-b327-1ab833a08dc6,4,Product arrived damaged.,2023-10-06
+780,PROD-2435,7b6f58ca-94a4-4aef-9661-8a9621bd6993,3,Love it! Will buy again.,2022-03-06
+781,PROD-3205,b4d9de39-be05-423e-a82e-88a7d4701815,5,Decent product for the price.,2021-05-28
+782,PROD-3728,158d9403-fc2e-4d4a-acdb-b1d3759ee8f9,3,Good value for money.,2023-09-22
+783,PROD-5718,4222ae4d-adf4-44a5-aee3-13a3c76d3701,1,Love it! Will buy again.,2022-12-10
+784,PROD-7678,566db090-012b-4355-adb6-c8dff607b324,5,"Great product, highly recommend!",2024-01-27
+785,PROD-7317,db6535ed-0cee-4a12-962d-a717cf6a183f,3,"Not what I expected, but okay.",2023-06-05
+786,PROD-2875,e438dd50-6fce-44cf-a51c-1f43b4530fde,2,Excellent quality and fast shipping.,2022-02-15
+787,PROD-5153,54766539-dade-4950-811d-8ffc62bca77d,1,,2025-07-20
+788,PROD-6303,3be66393-e06d-4f05-a9b5-d47c898ac5b4,4,Good value for money.,2023-01-15
+789,PROD-4098,2058fa28-134d-43af-9d74-125659f80f49,1,Good value for money.,2021-06-03
+790,PROD-3144,18d9646a-c737-4a2c-bf12-f82b87e03dff,5,Good value for money.,2022-11-16
+791,PROD-3073,702e1145-af4a-4712-b515-484a52e8290d,1,"Poor quality, would not buy again.",2022-08-03
+792,PROD-3084,878a1cef-31be-467d-85a6-7b92635d7b9f,2,Decent product for the price.,2022-05-30
+793,PROD-8101,dfa0fac9-e0fa-4640-b4eb-2fa504592834,2,,2021-06-02
+794,PROD-7058,51050bc7-9ef5-4914-83c4-d6b494a261a5,5,"Great product, highly recommend!",2021-06-28
+795,PROD-6128,76b48c7b-dcca-48a6-900b-8fabeda8f5c3,5,Decent product for the price.,2021-07-19
+796,PROD-8108,e5eba112-b2c0-4b73-8fb7-a46c704348b0,4,,2025-08-05
+797,PROD-7874,141a0944-02de-47bd-adc8-0d08b8c71199,3,"Fast delivery, good packaging.",2024-12-12
+798,PROD-1719,7f564529-a1d6-4f66-a843-1bde913e1697,3,,2025-06-28
+799,PROD-1284,c4984654-2089-4854-be99-71b175f8ee48,5,Good value for money.,2022-12-03
+800,PROD-8471,17591f80-d72c-43ee-9b02-5c4cfc32dced,2,Product arrived damaged.,2024-09-16
+801,PROD-4140,baa3439a-4322-4817-b427-20e37f492ac7,4,"Fast delivery, good packaging.",2024-06-09
+802,PROD-6134,26176cef-9b51-4e36-b1f4-81b858f6d3ef,4,"Fast delivery, good packaging.",2024-09-26
+803,PROD-5702,afef6947-d962-4199-b9b2-d99fd1c8467e,4,"Not what I expected, but okay.",2021-03-16
+804,PROD-2727,e97b9e5b-d85b-461c-9965-d813c2eec13a,4,Good value for money.,2021-04-03
+805,PROD-6410,1cde8627-905f-42e3-94eb-55179d3850c5,2,"Fast delivery, good packaging.",2022-01-07
+806,PROD-2813,ea671a1c-892a-4003-927e-f5d693a59e80,2,,2021-12-22
+807,PROD-2535,7f0ee2b7-c0a6-40d4-a200-9f964edaf75d,5,,2023-03-04
+808,PROD-3424,9f2894b4-5fbb-4ca5-ad71-09d837c6a87c,4,"Not what I expected, but okay.",2022-07-01
+809,PROD-3550,e9c8d45d-6594-409c-adb1-19ebd33f13c4,5,"Fast delivery, good packaging.",2021-08-01
+810,PROD-3149,4b6f71d1-8bf4-4dff-bd4f-8f2013abd9fb,3,"Amazing product, exceeded expectations!",2024-10-28
+811,PROD-8101,659e83e1-552a-41b1-8fc5-819e686be6d4,2,"Not what I expected, but okay.",2025-04-23
+812,PROD-8276,534eafbe-883b-4742-9d9d-d1a208aeead3,4,"Great product, highly recommend!",2021-08-31
+813,PROD-5136,09953f64-23b2-4caa-a27e-eefea10a97a0,3,"Poor quality, would not buy again.",2024-10-20
+814,PROD-3903,fe288ebd-24fb-40ca-bc89-7e4c32c07dd9,4,,2023-10-20
+815,PROD-6737,bf1de1be-7691-4337-acbf-53fbc9d66914,2,,2025-09-10
+816,PROD-1526,122f8f5e-18be-42e9-ae8b-3a7e5afd7190,1,Love it! Will buy again.,2023-05-19
+817,PROD-5137,f7c6ebf2-29fd-438d-8ae5-763097ed7114,4,Product arrived damaged.,2024-02-05
+818,PROD-3740,9c2a071a-8e13-4fc2-8d3a-014bb72841e2,5,Decent product for the price.,2025-03-25
+819,PROD-9106,459cd90a-6bad-4e72-b911-cc3c60244d2e,5,"Amazing product, exceeded expectations!",2024-10-11
+820,PROD-2861,fed2f003-a220-44ff-9c16-bd70e0c50abb,2,"Amazing product, exceeded expectations!",2023-10-23
+821,PROD-2265,3478a1ed-ee86-45ce-a127-e96ac3fd749a,4,Love it! Will buy again.,2022-08-24
+822,PROD-4586,7180e668-89f6-4d17-b7a7-9a3729456dd1,2,Decent product for the price.,2022-07-15
+823,PROD-5498,23d853cb-a0f6-4d1e-86ce-fe9fd7add2c6,4,"Great product, highly recommend!",2021-12-11
+824,PROD-2481,4256e6a7-c8bd-4e92-b100-b4425f3aba5c,2,"Fast delivery, good packaging.",2023-03-22
+825,PROD-7484,b737282d-1f89-4a3d-9d56-71f50ee68a07,4,,2025-04-17
+826,PROD-3803,e7afe8d5-eac0-429c-854e-50f02a65ffa6,5,Decent product for the price.,2025-07-14
+827,PROD-8973,31ff4fbc-f1ea-4881-a709-9c2556068a1a,3,,2022-11-17
+828,PROD-6789,1d63a520-8bc0-4d87-adb5-ce32bb35b19f,4,Decent product for the price.,2024-06-21
+829,PROD-6713,098b1f55-4433-48f8-90d3-2c1407d2447f,5,,2022-06-27
+830,PROD-9174,4cb91f92-4306-4fcc-9430-9a8d8d76cc6b,1,"Amazing product, exceeded expectations!",2022-12-26
+831,PROD-8078,9a4d1144-6de9-47d5-afcf-53e6bcd6c2c5,2,"Poor quality, would not buy again.",2025-10-15
+832,PROD-5492,2f6bee51-0179-4650-a6ce-0bb7dc49e44c,3,"Amazing product, exceeded expectations!",2024-08-19
+833,PROD-9907,4568ac5c-1429-41b3-80db-6c87db38c11a,2,"Poor quality, would not buy again.",2021-02-18
+834,PROD-2535,a1384fc7-9e4b-4ecc-a7bf-bb74b77f5fe0,2,"Fast delivery, good packaging.",2023-10-12
+835,PROD-1159,6b5f75fe-fe14-4892-9733-3b4bd5fb0a6f,1,Product arrived damaged.,2025-01-24
+836,PROD-6261,9638796a-a9e6-4d6a-8a8b-2841ffe5c77b,5,Love it! Will buy again.,2023-03-27
+837,PROD-3690,181db233-1c79-4f37-9e08-27fc1aebabec,2,,2024-07-01
+838,PROD-1223,31f7d987-14d0-42dc-89df-313ad640b1d0,1,Excellent quality and fast shipping.,2023-06-23
+839,PROD-3159,13434d21-dd38-49c7-9a66-09681772bb4d,3,"Poor quality, would not buy again.",2024-02-09
+840,PROD-2641,8fa45341-d603-418b-9d71-72a96030144c,1,,2023-09-15
+841,PROD-1939,627e9042-5eb8-4d69-90e8-edce7ed93d0f,3,Excellent quality and fast shipping.,2023-12-26
+842,PROD-4610,74aefa24-fd7b-48f3-b8d7-c6624d6e1598,5,"Amazing product, exceeded expectations!",2023-04-06
+843,PROD-6707,bd8e2b8e-e9ef-47b7-995b-28a057a640b0,2,,2024-05-28
+844,PROD-5206,036b75e2-5a1e-4ad5-9a2d-861b3f92d513,4,Love it! Will buy again.,2023-02-17
+845,PROD-7291,6a6c4b1b-707e-4e2b-9c13-3e9c331ed12e,5,"Great product, highly recommend!",2024-11-27
+846,PROD-7852,086b3589-0bd0-4f34-914c-0bd4c48c1a65,1,"Fast delivery, good packaging.",2022-03-30
+847,PROD-4639,0038985a-5a68-4d6f-b1de-37a8740810f9,1,,2022-07-17
+848,PROD-3178,8fbd36df-498e-4e00-9c4b-da5bcd716c40,1,,2023-03-03
+849,PROD-5355,049d4dc6-c33a-4bb7-9ec8-c95d71b30a1e,3,"Great product, highly recommend!",2022-10-06
+850,PROD-9401,97e418bd-5245-42eb-ab3c-be927b691dba,2,Decent product for the price.,2023-01-10
+851,PROD-2573,53e741f0-df41-48f1-816f-f8627cb7d023,5,"Fast delivery, good packaging.",2024-07-17
+852,PROD-8814,0c8fcadf-d95b-4020-bbdc-60c26cefbeda,2,Excellent quality and fast shipping.,2022-08-20
+853,PROD-3264,fd2d37b6-59b3-4278-b6ce-c6314478e14e,4,"Poor quality, would not buy again.",2024-08-19
+854,PROD-2604,2d91ca84-f500-4b75-bdde-f36f535ab61c,4,Decent product for the price.,2025-03-07
+855,PROD-5206,f3e730c3-48bd-4ef9-b53a-589198d4e00c,2,"Not what I expected, but okay.",2023-09-22
+856,PROD-9031,445b854c-4d70-4229-9fba-34584f184d32,5,Love it! Will buy again.,2023-08-30
+857,PROD-7045,28997d8f-d922-4748-8e96-b32bebadc773,3,Love it! Will buy again.,2021-10-28
+858,PROD-4728,ae0f2fec-01be-4504-b022-6730607fc109,5,"Poor quality, would not buy again.",2025-08-03
+859,PROD-2138,3084d2d1-4699-420f-b9c7-6118a0e19d46,1,Good value for money.,2021-02-13
+860,PROD-8078,4aa20a93-7654-4c82-b8a3-09ccbc0d1722,4,Decent product for the price.,2021-04-02
+861,PROD-8288,5e86beb4-7279-41ca-a256-f73e587f3903,5,Good value for money.,2024-10-28
+862,PROD-4909,428df01e-98d1-4eee-98cd-835d515bba1e,3,Good value for money.,2023-03-14
+863,PROD-3639,c3d710d7-c55c-446e-8a55-76d1cab774e8,3,Love it! Will buy again.,2023-08-04
+864,PROD-3424,7b6f58ca-94a4-4aef-9661-8a9621bd6993,4,Excellent quality and fast shipping.,2023-11-28
+865,PROD-7018,445b854c-4d70-4229-9fba-34584f184d32,1,Decent product for the price.,2021-06-28
+866,PROD-9750,e0de975c-d552-4501-85cb-33a8ffa643cd,2,"Amazing product, exceeded expectations!",2023-07-05
+867,PROD-3797,34f04aaf-92a7-44ff-b218-311762f529f0,3,"Poor quality, would not buy again.",2024-12-16
+868,PROD-2861,4877b9f0-4196-4a29-b2fb-9d4f0de81407,5,Love it! Will buy again.,2022-03-07
+869,PROD-5137,11762ec4-eae2-44c5-97b7-2b1324c2efff,1,,2022-12-06
+870,PROD-2169,274bdb37-8804-4b0b-ac6e-bbb46821e084,2,Decent product for the price.,2021-03-06
+871,PROD-1418,d4487f22-9911-41be-bb29-d42dd6e2d333,4,"Great product, highly recommend!",2025-01-27
+872,PROD-1965,9f51d30c-8a0d-4fb2-92f1-4dd14f8b42eb,5,"Fast delivery, good packaging.",2022-11-16
+873,PROD-2169,fc7ac5e8-4dce-434a-af84-a83b5e558989,4,"Great product, highly recommend!",2023-09-12
+874,PROD-6132,58f6d999-b38d-4147-a1a8-f23375847620,5,,2021-09-03
+875,PROD-9495,22dadb15-38d9-475f-9156-eff9c1aaf609,5,"Not what I expected, but okay.",2022-05-05
+876,PROD-8266,b280f6d8-e069-4e3c-94e6-025dff661b31,4,Good value for money.,2025-11-02
+877,PROD-4971,049d4dc6-c33a-4bb7-9ec8-c95d71b30a1e,1,"Not what I expected, but okay.",2022-01-20
+878,PROD-1886,6cf75d60-a29b-48e0-9460-38d580b52dca,3,"Amazing product, exceeded expectations!",2024-05-10
+879,PROD-5078,1f5f290c-8678-40ff-826f-7ac9422977fa,5,"Poor quality, would not buy again.",2024-10-08
+880,PROD-2194,f94331ae-0fd4-4023-a59f-c6934f677944,2,Excellent quality and fast shipping.,2023-10-18
+881,PROD-8108,728809e7-8bd0-4d33-977f-6706513992ef,5,"Fast delivery, good packaging.",2021-01-19
+882,PROD-7000,20f7354d-e4ee-4c76-896e-83b7195d6c04,5,,2021-01-24
+883,PROD-3413,3be66393-e06d-4f05-a9b5-d47c898ac5b4,1,,2021-04-02
+884,PROD-1651,255dea67-b3bd-4613-9a76-a29d88ec77c6,4,,2023-01-15
+885,PROD-9864,ff76d394-973f-4ea2-b20d-c8d2feb5e1eb,1,Decent product for the price.,2022-07-02
+886,PROD-6036,f9532bb2-ba7b-4799-ba91-86c6360221de,1,"Fast delivery, good packaging.",2023-12-17
+887,PROD-1418,8bb414af-99b4-4fd1-aeb5-4efadd04b83c,5,,2024-08-14
+888,PROD-2595,3d6a1ffa-78b3-4a5f-b6a9-e8decdd86e32,5,,2022-07-05
+889,PROD-7292,1edc34b1-3d18-4687-89d4-2423f124492b,2,,2021-01-22
+890,PROD-3198,2382447b-a008-4ebb-b218-89597197d350,5,,2022-12-21
+891,PROD-6245,5e7eebc6-d67a-41ba-bf03-3b40b0d9979c,4,"Amazing product, exceeded expectations!",2024-09-13
+892,PROD-5886,dd7a94bd-c445-42cc-80b6-f5ab43708ede,1,"Poor quality, would not buy again.",2022-06-22
+893,PROD-4644,a8fd6965-8792-40dc-91bd-79764703a6a1,4,"Not what I expected, but okay.",2023-11-19
+894,PROD-9927,a5bb75b4-114a-47a2-9b87-5e50d187f5e5,1,Excellent quality and fast shipping.,2021-08-30
+895,PROD-2195,8fa45341-d603-418b-9d71-72a96030144c,5,Product arrived damaged.,2022-05-17
+896,PROD-9202,f3ef89f1-fe1b-4fb7-bac7-b8b87f22fa47,4,,2022-06-09
+897,PROD-1248,553485b6-9594-4f96-a8a0-2b80943450ae,1,Decent product for the price.,2023-10-06
+898,PROD-3639,9453e22c-44ea-419d-b8f3-282df2a51b8d,3,,2024-07-02
+899,PROD-6295,7028a9b9-6ca5-4b4f-b781-b333b1f7222d,3,"Poor quality, would not buy again.",2022-07-02
+900,PROD-8660,88d1d586-039a-4d16-9c19-6ee0ac479e40,5,Product arrived damaged.,2024-09-11
+901,PROD-7948,3c5609e0-276b-41ae-80e0-dd4adb42f03a,3,,2024-04-18
+902,PROD-3807,30def84b-067e-42e8-86d6-dd2f61de34f9,2,"Not what I expected, but okay.",2024-07-05
+903,PROD-1886,75341989-c6b1-433a-b395-52db0bb7df91,3,Decent product for the price.,2021-01-11
+904,PROD-2255,67c4dc44-c0d2-47c3-b28e-6943b923565b,3,"Not what I expected, but okay.",2023-05-17
+905,PROD-6010,073e6275-3c31-4105-ab13-bddecc92a562,1,Good value for money.,2025-03-03
+906,PROD-9495,c645f7d6-a792-4373-94f0-e58d6bbc2d24,2,,2021-03-19
+907,PROD-4644,57eeba05-a066-4d82-ab67-7219ca0cd537,5,Love it! Will buy again.,2024-09-10
+908,PROD-2804,06b21482-73a5-4b48-9604-784a808d061f,4,Excellent quality and fast shipping.,2022-03-25
+909,PROD-4481,4d38c267-b0d0-42e9-ad2f-5c66e1564c8c,5,"Not what I expected, but okay.",2022-05-19
+910,PROD-7169,35c72142-8a9b-41bd-b73e-deefa0ff6051,4,"Amazing product, exceeded expectations!",2022-06-27
+911,PROD-8140,824c90fe-16b1-4da6-84d8-d64627c83bd5,2,"Great product, highly recommend!",2023-06-21
+912,PROD-5760,a4cabade-d446-4648-b532-7ea2e92ff5a6,5,Good value for money.,2025-07-04
+913,PROD-7206,4df7d615-35d3-4bbc-aa5e-86aee341a85a,1,,2022-01-04
+914,PROD-2369,1febcd3f-cb01-4e60-8a73-d3a335eadfb0,2,"Not what I expected, but okay.",2021-02-22
+915,PROD-8688,bf9471be-bcd1-44b5-8904-ac06f6cff651,5,"Amazing product, exceeded expectations!",2022-03-17
+916,PROD-7126,ba737ff0-463e-498f-97cc-45ee8f502016,3,"Great product, highly recommend!",2021-02-15
+917,PROD-1388,1e1b2d45-7ab4-47f2-a580-e4d4b70b1f19,2,Good value for money.,2024-09-22
+918,PROD-8992,85a45b74-c1c7-4198-92ea-555a88c4476c,2,,2021-03-21
+919,PROD-5749,731178af-c1a5-45c7-8b50-6417251800d7,4,Product arrived damaged.,2021-09-16
+920,PROD-9033,6505081c-90af-4627-9f33-f716f7020493,1,"Poor quality, would not buy again.",2023-12-19
+921,PROD-4348,e7afe8d5-eac0-429c-854e-50f02a65ffa6,1,Love it! Will buy again.,2022-05-02
+922,PROD-2265,df55f3d1-2e55-4224-a134-942d71058672,1,"Amazing product, exceeded expectations!",2022-09-01
+923,PROD-8350,ce26ae14-9ea0-44b2-bf30-9c141d4882ef,4,Excellent quality and fast shipping.,2023-11-24
+924,PROD-6789,620278b6-4615-4ceb-ac97-8618d0d0f89d,4,Love it! Will buy again.,2023-07-05
+925,PROD-2824,174a7dcd-0c37-485b-b3f7-50d05ca6a742,5,,2023-12-13
+926,PROD-3084,f92c1e26-0105-4a51-ad42-b9ba1af8f7f7,2,"Poor quality, would not buy again.",2025-08-29
+927,PROD-3977,39f51f7b-9065-4e9d-b26b-90cc510a0e03,3,Excellent quality and fast shipping.,2023-12-14
+928,PROD-7908,7180e668-89f6-4d17-b7a7-9a3729456dd1,3,Good value for money.,2024-01-03
+929,PROD-7251,fd835398-f339-4ae1-9ac8-2b4d1f419e14,2,,2022-01-20
+930,PROD-9097,494ecde3-6e0d-47bf-ba77-7b133536128f,2,Decent product for the price.,2022-07-17
+931,PROD-2146,1f3da355-063f-40ee-84ec-6adb591959c7,5,"Amazing product, exceeded expectations!",2025-11-13
+932,PROD-5476,1348c2b4-31d0-44c6-921c-52416818cba0,5,"Amazing product, exceeded expectations!",2022-01-14
+933,PROD-3550,bfc68a24-3222-4eab-9247-386317cc4ff8,3,,2023-08-15
+934,PROD-8674,f6d6aa28-c6c8-4eed-8708-04ed380d1478,5,,2023-12-14
+935,PROD-2285,9d11a308-614d-4da6-ad72-f6fb0370df1d,1,"Amazing product, exceeded expectations!",2022-11-25
+936,PROD-8660,7be02d8b-bb2d-4909-b02f-9a9bd0a2dd0b,2,"Great product, highly recommend!",2023-11-18
+937,PROD-4584,0dbcd892-854e-48d8-be16-06d560e9bdcf,4,,2025-01-28
+938,PROD-5396,1f3da355-063f-40ee-84ec-6adb591959c7,5,"Amazing product, exceeded expectations!",2025-09-27
+939,PROD-5055,6a6c4b1b-707e-4e2b-9c13-3e9c331ed12e,5,"Fast delivery, good packaging.",2023-03-05
+940,PROD-2727,97e418bd-5245-42eb-ab3c-be927b691dba,3,"Great product, highly recommend!",2025-08-16
+941,PROD-4520,f7a7bfcf-5bc1-405a-beb0-6fc92a613018,3,Product arrived damaged.,2024-02-10
+942,PROD-7058,ce3cfc07-4db4-4b54-978a-538fa58e2a55,1,,2025-09-28
+943,PROD-7944,41c91690-2e7d-41c5-b7d4-a69e723fbecb,1,Product arrived damaged.,2024-03-17
+944,PROD-3797,58e20929-e446-4016-9445-ef4b751c6abd,3,"Poor quality, would not buy again.",2023-04-14
+945,PROD-1834,ee2b078e-cf2c-4305-b75d-c2b70b693876,1,Excellent quality and fast shipping.,2022-11-12
+946,PROD-6789,85416226-800b-4348-9131-8c7c6acced81,4,Love it! Will buy again.,2023-01-10
+947,PROD-2950,fb82bcf5-dc52-45df-9f9e-d042e976985a,3,Love it! Will buy again.,2024-11-30
+948,PROD-7678,e5eba112-b2c0-4b73-8fb7-a46c704348b0,2,"Amazing product, exceeded expectations!",2025-10-30
+949,PROD-4056,cf4e123c-3ed3-45c3-b10f-07f8653646ef,5,Good value for money.,2025-10-25
+950,PROD-1455,85af5d7f-b41e-48b7-b452-0549468ca25c,2,,2021-11-09
+951,PROD-7350,9a096e03-4cd7-40ed-9372-9336d8251886,3,"Poor quality, would not buy again.",2023-07-05
+952,PROD-1806,49410b49-7d45-4f97-90c4-8b5f4e418a3a,4,,2023-10-15
+953,PROD-7484,57c24c17-1bcd-4fcc-a2fc-f0c7fad5b01f,3,"Amazing product, exceeded expectations!",2024-03-22
+954,PROD-6410,428df01e-98d1-4eee-98cd-835d515bba1e,3,"Poor quality, would not buy again.",2024-12-21
+955,PROD-3199,bf9471be-bcd1-44b5-8904-ac06f6cff651,2,Product arrived damaged.,2023-07-06
+956,PROD-7169,c166627e-123c-422e-9892-eb4735b42296,3,,2024-04-16
+957,PROD-6202,91afa83a-159a-44c2-ab7c-a92f8f916717,2,"Fast delivery, good packaging.",2024-05-05
+958,PROD-5526,996ca77a-63af-4582-9084-ba10b84fd75f,1,"Great product, highly recommend!",2023-10-08
+959,PROD-7024,85af5d7f-b41e-48b7-b452-0549468ca25c,3,"Amazing product, exceeded expectations!",2023-01-16
+960,PROD-8858,fde3bcd7-1498-4a86-af30-5a4aa0ee9449,5,"Poor quality, would not buy again.",2024-03-11
+961,PROD-7944,9c2a071a-8e13-4fc2-8d3a-014bb72841e2,4,"Fast delivery, good packaging.",2022-06-28
+962,PROD-8266,baa3439a-4322-4817-b427-20e37f492ac7,1,Decent product for the price.,2023-05-24
+963,PROD-4610,1d3784bd-edb6-4b17-82bd-6ed257cf93cf,5,"Amazing product, exceeded expectations!",2025-06-03
+964,PROD-1458,d2c1a139-3c74-4f29-869f-0c0f116b813b,4,Good value for money.,2021-11-12
+965,PROD-2535,e4311794-7a6c-43e0-a5e5-18e2ce39cd70,5,Excellent quality and fast shipping.,2022-12-05
+966,PROD-9327,0d1428a8-439a-4cbe-b432-007782ee7b7f,2,,2023-07-12
+967,PROD-3301,78aea106-064a-43f8-a915-0176564180d9,3,Love it! Will buy again.,2025-02-12
+968,PROD-6567,f3ef89f1-fe1b-4fb7-bac7-b8b87f22fa47,4,"Poor quality, would not buy again.",2021-09-11
+969,PROD-3422,ae0f2fec-01be-4504-b022-6730607fc109,2,"Fast delivery, good packaging.",2021-10-30
+970,PROD-2857,e8900a1a-a8c4-493c-a49d-6519acaafc77,4,"Amazing product, exceeded expectations!",2022-02-09
+971,PROD-3518,13434d21-dd38-49c7-9a66-09681772bb4d,3,"Amazing product, exceeded expectations!",2021-08-20
+972,PROD-8078,97568ec4-2994-4153-b5a3-81a65dd33f78,2,"Poor quality, would not buy again.",2021-07-31
+973,PROD-5492,26b76395-9573-4363-a757-b72dac34f312,1,"Great product, highly recommend!",2022-11-26
+974,PROD-4481,acd55398-3fee-48ea-b1d8-02365cb48ae2,3,"Amazing product, exceeded expectations!",2024-02-13
+975,PROD-7215,3b9a5e39-247c-4019-b927-a09b4444b293,3,"Amazing product, exceeded expectations!",2022-12-30
+976,PROD-7452,06b21482-73a5-4b48-9604-784a808d061f,3,"Amazing product, exceeded expectations!",2023-06-11
+977,PROD-6901,1cde8627-905f-42e3-94eb-55179d3850c5,1,Decent product for the price.,2024-02-18
+978,PROD-7292,1348c2b4-31d0-44c6-921c-52416818cba0,2,Excellent quality and fast shipping.,2023-02-03
+979,PROD-7292,3fb83d0f-b3ca-4c71-8efe-d514fda31f3c,4,,2025-10-29
+980,PROD-5227,fc1e74bf-8ddb-4aa0-8fb1-1557137ad0aa,4,Product arrived damaged.,2021-04-21
+981,PROD-9031,61edad0f-5c2c-4bf2-8586-863c3f90ab64,5,"Amazing product, exceeded expectations!",2025-04-03
+982,PROD-7132,e96ac05d-b012-4f35-81ae-71a6c460bb40,5,Good value for money.,2021-03-03
+983,PROD-3050,7028a9b9-6ca5-4b4f-b781-b333b1f7222d,1,"Poor quality, would not buy again.",2022-02-16
+984,PROD-2861,c3f7db76-fe5f-430d-ad2c-10810a43df0b,1,"Amazing product, exceeded expectations!",2022-11-07
+985,PROD-3369,e35cb239-ecef-4669-b3ac-a07059e61d8f,5,"Amazing product, exceeded expectations!",2025-04-18
+986,PROD-3236,1bd6fc65-8295-4f51-b40e-b1dfa73b57cb,5,"Fast delivery, good packaging.",2024-04-09
+987,PROD-3144,df82582a-1882-466d-b95d-0ad0d0cbdf59,4,Product arrived damaged.,2023-02-25
+988,PROD-9401,21a9cabe-bcb3-4f4d-b943-c804772e7aa3,5,,2022-05-12
+989,PROD-2138,bfc68a24-3222-4eab-9247-386317cc4ff8,4,"Great product, highly recommend!",2023-12-09
+990,PROD-6038,8392eaad-fa8d-4dbf-b501-b58d2141633e,5,Product arrived damaged.,2024-01-24
+991,PROD-4359,592ec4b1-8ed7-4550-be8b-0a0ecfaf765f,1,Good value for money.,2021-03-10
+992,PROD-1716,cfedbebf-e702-4fdc-a4b8-796d5240f12c,5,Excellent quality and fast shipping.,2024-05-08
+993,PROD-3236,e7fbe752-05d5-436b-91f5-3d961a0552d3,1,"Amazing product, exceeded expectations!",2025-09-19
+994,PROD-6605,8bb414af-99b4-4fd1-aeb5-4efadd04b83c,1,"Not what I expected, but okay.",2023-04-12
+995,PROD-9946,dd7a94bd-c445-42cc-80b6-f5ab43708ede,1,Love it! Will buy again.,2024-12-21
+996,PROD-4115,9792819d-a408-4610-9960-b2e8009c7d8f,2,,2022-03-21
+997,PROD-8670,f92c1e26-0105-4a51-ad42-b9ba1af8f7f7,4,Excellent quality and fast shipping.,2023-10-21
+998,PROD-8660,5a1dd389-972e-4222-b487-90755ce0920f,2,"Great product, highly recommend!",2024-09-25
+999,PROD-4429,596b4394-63ac-49e0-a9a7-03e743d9fea7,2,Product arrived damaged.,2024-02-22
+1000,PROD-8222,c57e0313-0d12-4f29-86f0-236af8a8b5c6,5,"Not what I expected, but okay.",2024-09-03
+1001,PROD-3518,c4a04785-3e0f-4732-a4d0-dc8a3fb1769e,5,Product arrived damaged.,2024-06-13
+1002,PROD-8652,c5cae66a-9221-48cd-b547-f21acba3e947,3,"Poor quality, would not buy again.",2023-07-11
+1003,PROD-5476,80b1fd15-95d6-4f60-9fb8-daacb5f3e6b8,4,,2023-07-17
+1004,PROD-8543,ea671a1c-892a-4003-927e-f5d693a59e80,2,,2022-07-14
+1005,PROD-1397,a7c8605e-77ec-4744-96ca-97c7db7f90e7,2,,2021-01-17
+1006,PROD-7150,204649fd-2384-49a0-a235-9118a086606c,3,Product arrived damaged.,2024-12-03
+1007,PROD-6901,4d7e37a2-a635-4c83-bf75-b5483e61d689,3,"Not what I expected, but okay.",2025-03-02
+1008,PROD-2920,26a85d0d-2dd8-48f8-b4a1-c0459b6c1481,4,"Poor quality, would not buy again.",2023-09-12
+1009,PROD-2167,bccaaaac-e4c8-4077-b253-e221621633ca,4,"Poor quality, would not buy again.",2022-07-17
+1010,PROD-9327,9ac23518-77df-4683-a98c-99c6b9a377b3,3,"Fast delivery, good packaging.",2024-08-20
+1011,PROD-3753,091a4313-71b6-404f-966a-a96bc31b4c49,2,,2023-10-11
+1012,PROD-9031,f3664b04-fad5-4e4a-bc6f-066688bd8ef7,4,Decent product for the price.,2022-05-06
+1013,PROD-5718,5181079c-05b7-4849-8764-0a9f2dac0571,3,Product arrived damaged.,2021-07-10
+1014,PROD-5749,1febcd3f-cb01-4e60-8a73-d3a335eadfb0,5,"Fast delivery, good packaging.",2023-06-28
+1015,PROD-8409,96e3625e-1176-4847-ac8c-f14337acacb6,3,"Poor quality, would not buy again.",2024-06-02
+1016,PROD-4041,3014aafc-ba8c-482d-8c9c-5e0b21578712,3,Decent product for the price.,2023-12-15
+1017,PROD-9202,35371f3c-29ce-4601-bc8f-65211faa17fa,1,"Poor quality, would not buy again.",2022-06-11
+1018,PROD-3159,887d436e-eb85-4ea7-9a14-9dce3172ad17,5,Excellent quality and fast shipping.,2025-06-13
+1019,PROD-5526,7ca6a45b-6742-414f-8cf3-b2dd7081f0eb,3,Excellent quality and fast shipping.,2021-07-08
+1020,PROD-5411,fa69c8cb-e593-4fe8-ba2f-2ea4feefc6b3,3,,2023-06-15
+1021,PROD-3153,9f51d30c-8a0d-4fb2-92f1-4dd14f8b42eb,2,Excellent quality and fast shipping.,2024-06-13
+1022,PROD-6499,fddd43d6-8014-42a6-ab30-d80103a36cf7,2,,2023-02-15
+1023,PROD-7990,45e7a69c-2e9e-4679-95f0-2dc5e14eac82,5,,2021-01-23
+1024,PROD-6131,49ce8bc7-fb03-4ac0-af1b-5bba7ef6fe17,5,,2023-02-08
+1025,PROD-8738,6558af55-df50-4c1f-a197-a0bd33895de2,5,Decent product for the price.,2023-03-11
+1026,PROD-7454,eebdbfb1-4424-497a-8dde-8473d1e6bbe5,5,Good value for money.,2021-09-07
+1027,PROD-7525,9d11a308-614d-4da6-ad72-f6fb0370df1d,2,"Not what I expected, but okay.",2024-03-26
+1028,PROD-7215,b8c0989d-54fa-4ca1-848e-aec955cf9f0b,2,Excellent quality and fast shipping.,2024-09-23
+1029,PROD-2983,9382068b-8da8-414a-8d39-704e28c613cb,2,"Poor quality, would not buy again.",2023-02-25
+1030,PROD-2875,61edad0f-5c2c-4bf2-8586-863c3f90ab64,2,"Not what I expected, but okay.",2021-04-18
+1031,PROD-5864,1c786f00-d969-4dde-a78e-b1ed89b28987,2,Excellent quality and fast shipping.,2023-09-23
+1032,PROD-7126,110ad381-33f6-4056-8c13-7db02a11cdf8,3,"Great product, highly recommend!",2023-03-04
+1033,PROD-4721,4b0e7375-e061-4987-8495-6230468e1749,1,Excellent quality and fast shipping.,2023-11-21
+1034,PROD-2875,51548ba2-5530-4570-9aab-d41e019a3d57,3,,2023-12-03
+1035,PROD-5411,f498240e-8e9b-4d4b-ac48-5425f2490d5a,4,Product arrived damaged.,2022-05-16
+1036,PROD-6169,2fa540d2-5600-4fae-b8c0-4f95e4aaf712,3,,2022-11-07
+1037,PROD-7058,158fe9f3-2938-42a5-b086-db7f77115545,4,,2025-06-27
+1038,PROD-4429,31131a1e-1537-48f3-b902-ede9197bc405,3,,2025-05-08
+1039,PROD-9202,01ecb7b6-0df3-4207-b814-d880f83fffb4,4,,2025-08-06
+1040,PROD-7000,073fdfef-195e-461b-a182-0a1e55724834,3,,2023-08-01
+1041,PROD-3475,7028a9b9-6ca5-4b4f-b781-b333b1f7222d,5,,2021-01-05
+1042,PROD-9864,dd708012-9521-4194-9608-62f2fac9df35,3,"Amazing product, exceeded expectations!",2021-05-18
+1043,PROD-8004,122f8f5e-18be-42e9-ae8b-3a7e5afd7190,2,Decent product for the price.,2024-07-28
+1044,PROD-7066,6629168c-ca50-4a2f-816e-ed08cd7da111,4,"Poor quality, would not buy again.",2024-08-01
+1045,PROD-6281,b290f646-a08a-4bdd-99b3-1b967865cf1c,5,"Poor quality, would not buy again.",2022-03-16
+1046,PROD-5227,790a3cea-5525-42b3-9f90-e6a1b2ed0159,2,"Not what I expected, but okay.",2023-08-15
+1047,PROD-2137,c1a1b77c-343e-42be-aa7b-2f3b531e5147,4,Good value for money.,2022-06-07
+1048,PROD-4794,6e67ced5-02ae-4bc6-b8a9-e1c18018f707,3,Excellent quality and fast shipping.,2022-05-30
+1049,PROD-4438,98281acb-20c1-4b56-867a-cea4281ecc35,2,"Great product, highly recommend!",2021-05-06
+1050,PROD-8148,66892ae3-0124-4e74-a73c-9ab69806a65b,1,,2023-11-11
+1051,PROD-9174,78aea106-064a-43f8-a915-0176564180d9,3,"Fast delivery, good packaging.",2025-01-05
+1052,PROD-2721,b818ad47-7070-49f8-a4cf-a4f60b3f9ac8,3,"Not what I expected, but okay.",2021-04-14
+1053,PROD-6507,21129b61-2aec-4143-af74-178d2f467793,1,,2024-03-22
+1054,PROD-8670,4d7e37a2-a635-4c83-bf75-b5483e61d689,5,"Amazing product, exceeded expectations!",2024-10-05
+1055,PROD-5508,4b212bf9-974d-426b-855c-55dbb4a7241b,1,,2022-11-28
+1056,PROD-1153,303c86df-f771-4751-992a-aba8ea3193d6,1,Excellent quality and fast shipping.,2022-04-04
+1057,PROD-6109,d1580146-ce09-4257-93e8-bf17ec2baffd,5,"Amazing product, exceeded expectations!",2021-04-12
+1058,PROD-9085,204649fd-2384-49a0-a235-9118a086606c,3,Excellent quality and fast shipping.,2022-01-16
+1059,PROD-6901,2adf7bb4-9d9f-48a9-80e7-b47c9d0e7106,5,Product arrived damaged.,2025-11-13
+1060,PROD-8361,f01228c6-5343-4734-a60b-c8af36d77763,4,Decent product for the price.,2024-12-25
+1061,PROD-6901,8bb414af-99b4-4fd1-aeb5-4efadd04b83c,4,,2024-04-25
+1062,PROD-5790,0f7c9438-fcbb-4d80-8376-6f12ad596987,1,,2022-07-26
+1063,PROD-7359,781b2f8e-5d89-42bd-b85d-1212161ff777,2,Product arrived damaged.,2021-07-16
+1064,PROD-2804,6344ab35-2116-4935-b003-f4fbb01e78c6,1,,2025-06-28
+1065,PROD-5526,d81d0032-1ac7-417d-999c-616a21c27fa6,1,,2025-08-14
+1066,PROD-8236,21be6c0f-43c8-4301-b48b-f1178781c065,1,"Amazing product, exceeded expectations!",2021-11-06
+1067,PROD-1284,16ce4965-cec2-4384-ab35-02b53627c667,1,Product arrived damaged.,2022-07-02
+1068,PROD-1513,94ee209f-e896-4941-8f7a-54b51ed92cc4,3,Love it! Will buy again.,2025-08-31
+1069,PROD-3591,da1780de-6546-4cfe-a3c8-46454fd51fbf,3,Love it! Will buy again.,2024-05-10
+1070,PROD-1223,4d38c267-b0d0-42e9-ad2f-5c66e1564c8c,2,"Fast delivery, good packaging.",2021-02-08
+1071,PROD-6410,7f6aacf0-6998-4237-9e66-5da618e0f706,3,Love it! Will buy again.,2024-06-24
+1072,PROD-3297,90588a78-b3d4-47d7-abc9-fb7d56cab800,1,,2022-08-17
+1073,PROD-2884,30def84b-067e-42e8-86d6-dd2f61de34f9,5,Excellent quality and fast shipping.,2021-04-02
+1074,PROD-2641,73a58ecc-68e7-4391-8bae-3104904ea994,1,,2023-09-19
+1075,PROD-4370,fc87f6e0-f466-46dc-a04e-0f43ec407452,3,Good value for money.,2022-03-29
+1076,PROD-7523,f9532bb2-ba7b-4799-ba91-86c6360221de,1,"Great product, highly recommend!",2024-05-04
+1077,PROD-7313,99e942d6-3080-4b77-8a1d-de9218d43134,2,Good value for money.,2023-04-03
+1078,PROD-7597,0e16d840-ba8a-47fa-bb2e-27f6aed451c7,4,"Poor quality, would not buy again.",2022-11-26
+1079,PROD-2486,bdb4dd2e-d1f6-4b61-b2a1-de95ba928450,2,"Fast delivery, good packaging.",2021-08-14
+1080,PROD-3301,acd55398-3fee-48ea-b1d8-02365cb48ae2,2,"Not what I expected, but okay.",2021-03-31
+1081,PROD-1087,5b6b8637-f053-48e5-be43-3613acbdfc3b,1,Love it! Will buy again.,2021-09-16
+1082,PROD-5683,659e83e1-552a-41b1-8fc5-819e686be6d4,2,,2021-06-28
+1083,PROD-1526,4aa20a93-7654-4c82-b8a3-09ccbc0d1722,4,Decent product for the price.,2022-12-21
+1084,PROD-6089,e4e53ee0-016f-4f00-ab66-8d0909494b3a,1,"Not what I expected, but okay.",2022-03-30
+1085,PROD-2804,6dc1111a-80f4-4249-b797-00854236a585,1,Decent product for the price.,2022-12-30
+1086,PROD-5267,336cc2cf-de09-4352-b978-1b815f708689,1,Decent product for the price.,2025-04-12
+1087,PROD-9750,fbffc00b-909e-4233-80a9-20da89e32288,4,"Amazing product, exceeded expectations!",2022-11-11
+1088,PROD-2167,1facda33-ae5c-474f-a3c6-0de97f3aac85,4,"Fast delivery, good packaging.",2021-10-12
+1089,PROD-4728,4b9b972c-8c26-4b0d-8afc-fcc7711ef955,2,Decent product for the price.,2024-07-12
+1090,PROD-2861,927c8bc9-ce45-4a44-8f46-43cc1f70a7ab,1,"Not what I expected, but okay.",2023-07-21
+1091,PROD-1852,2cff7126-3abb-4964-8268-b691ba639478,1,"Great product, highly recommend!",2021-01-16
+1092,PROD-4481,88d1d586-039a-4d16-9c19-6ee0ac479e40,3,,2025-09-28
+1093,PROD-7000,9a4d1144-6de9-47d5-afcf-53e6bcd6c2c5,4,Product arrived damaged.,2023-09-26
+1094,PROD-1748,1487836d-5e8a-4292-83bc-e0c3a18f1015,5,"Great product, highly recommend!",2022-10-16
+1095,PROD-6038,5e7eebc6-d67a-41ba-bf03-3b40b0d9979c,1,,2021-05-26
+1096,PROD-6164,de2fcfc9-1c5e-41b2-88af-b66c0bf7a0a5,1,,2023-12-07
+1097,PROD-6303,7fb02330-9a7b-4ee1-af48-479188abbd17,4,"Fast delivery, good packaging.",2024-11-10
+1098,PROD-7176,f3664b04-fad5-4e4a-bc6f-066688bd8ef7,2,Excellent quality and fast shipping.,2023-01-18
+1099,PROD-8053,98281acb-20c1-4b56-867a-cea4281ecc35,2,Love it! Will buy again.,2025-07-04
+1100,PROD-1418,0deda9ab-2d8f-4bc7-8343-b6b2726c23ac,2,"Great product, highly recommend!",2024-07-13
+1101,PROD-9630,85ff57ae-9546-409d-9d8d-45f72934e2af,3,Product arrived damaged.,2022-08-01
+1102,PROD-4474,d0d06a0c-dc8d-4e1c-bf46-38505884caf6,3,Good value for money.,2023-05-08
+1103,PROD-2861,c8ce018b-8b90-4b32-84ae-cca2481e40e3,1,"Fast delivery, good packaging.",2024-04-06
+1104,PROD-6707,8abb6bd3-73ec-4667-bc43-3fbbfa3212f3,2,Good value for money.,2024-12-17
+1105,PROD-6934,3809b90b-db7b-4a9f-b411-08b8f005f2e7,1,"Not what I expected, but okay.",2022-07-10
+1106,PROD-3264,2801528e-be2e-4735-a093-908ed7628cd7,3,Decent product for the price.,2025-03-16
+1107,PROD-2950,02e1b2d7-5da6-4e8f-afb1-c8651d93a592,3,,2024-11-02
+1108,PROD-1248,c8ce018b-8b90-4b32-84ae-cca2481e40e3,1,Love it! Will buy again.,2021-02-20
+1109,PROD-6224,9e803fd0-a122-49ec-bc94-f5174cd745d1,1,"Poor quality, would not buy again.",2021-05-21
+1110,PROD-7678,6a9d9fc1-b419-4207-a879-2c52da2a588f,1,"Amazing product, exceeded expectations!",2024-12-25
+1111,PROD-7317,bc0a454e-680f-445b-bcdc-3841c390a5e3,5,"Great product, highly recommend!",2025-05-15
+1112,PROD-5476,1e9ca494-fac1-444f-bea7-37e4a51c3127,1,Love it! Will buy again.,2022-03-30
+1113,PROD-8858,9792819d-a408-4610-9960-b2e8009c7d8f,4,,2023-01-18
+1114,PROD-5206,a36dc4a9-bcb8-4c69-aea5-917faf6343bb,2,Decent product for the price.,2022-02-20
+1115,PROD-4685,fc1e74bf-8ddb-4aa0-8fb1-1557137ad0aa,1,"Amazing product, exceeded expectations!",2023-09-15
+1116,PROD-4774,f7a7bfcf-5bc1-405a-beb0-6fc92a613018,3,,2022-09-12
+1117,PROD-9597,dc709914-e5dc-4d25-93d7-2631ad22c361,1,"Great product, highly recommend!",2024-03-29
+1118,PROD-2190,3b50aeae-cb32-4be2-b73b-6fc52cfacf25,3,Good value for money.,2023-04-11
+1119,PROD-5055,250a98af-2508-4573-a8fa-d9317ebc70a2,2,"Fast delivery, good packaging.",2023-07-09
+1120,PROD-7113,b8fc4981-0690-4b17-8417-27ae50531367,2,Good value for money.,2025-05-30
+1121,PROD-6499,5e7eebc6-d67a-41ba-bf03-3b40b0d9979c,3,"Fast delivery, good packaging.",2021-05-06
+1122,PROD-6713,273129fe-2030-4e5d-a122-7e13ff482bdd,2,"Amazing product, exceeded expectations!",2024-12-12
+1123,PROD-3318,8db701ee-58ea-4984-8489-04253e0ad745,5,"Not what I expected, but okay.",2024-02-05
+1124,PROD-5136,57eeba05-a066-4d82-ab67-7219ca0cd537,2,Excellent quality and fast shipping.,2024-07-09
+1125,PROD-3424,3b50aeae-cb32-4be2-b73b-6fc52cfacf25,4,Good value for money.,2023-07-09
+1126,PROD-1591,0e6e7e18-f4b2-4ef9-b43f-8da92d088356,5,"Amazing product, exceeded expectations!",2023-02-19
+1127,PROD-4393,02e1b2d7-5da6-4e8f-afb1-c8651d93a592,4,Decent product for the price.,2024-05-24
+1128,PROD-1153,1fff0696-7c3c-45af-af37-ec2ae544c2d2,1,"Amazing product, exceeded expectations!",2024-05-22
+1129,PROD-7484,5af9a86c-f776-4b03-b31a-a1781dde7055,2,,2025-05-05
+1130,PROD-8932,b7edfafd-c703-429f-92c3-421140579f36,1,,2024-12-07
+1131,PROD-4433,2057fc6d-b27a-4d0c-ab5b-1ad7411065ab,3,,2023-01-14
+1132,PROD-2860,927c8bc9-ce45-4a44-8f46-43cc1f70a7ab,5,Good value for money.,2025-05-06
+1133,PROD-5153,3478a1ed-ee86-45ce-a127-e96ac3fd749a,5,Excellent quality and fast shipping.,2022-05-22
+1134,PROD-1911,95982da8-b21a-4ebf-8ba4-5fd0e8889a9b,1,"Fast delivery, good packaging.",2024-04-20
+1135,PROD-4429,c5cae66a-9221-48cd-b547-f21acba3e947,4,"Poor quality, would not buy again.",2024-08-11
+1136,PROD-4098,dfa0fac9-e0fa-4640-b4eb-2fa504592834,5,Love it! Will buy again.,2025-01-01
+1137,PROD-5270,6ed0bd75-8c78-42a1-b92b-39e7a1cf89b8,3,"Great product, highly recommend!",2023-03-01
+1138,PROD-8069,592ec4b1-8ed7-4550-be8b-0a0ecfaf765f,3,"Amazing product, exceeded expectations!",2025-08-23
+1139,PROD-1248,8555a615-b044-4705-af0f-99cb6f109c92,3,Love it! Will buy again.,2022-02-19
+1140,PROD-1591,1eceaf65-f28e-415a-b319-b650d06b13f1,3,"Fast delivery, good packaging.",2021-02-13
+1141,PROD-3512,f8a86fa5-9ad4-4356-bc4e-7a5e149391e9,4,"Amazing product, exceeded expectations!",2021-01-14
+1142,PROD-7097,e26f65ad-31ed-4fc0-8c2f-85bb466d7e37,4,"Not what I expected, but okay.",2021-01-26
+1143,PROD-7525,b1a27720-9b7b-416c-ac96-dfd8f89a14c3,3,Decent product for the price.,2021-10-29
+1144,PROD-2641,db6535ed-0cee-4a12-962d-a717cf6a183f,2,"Fast delivery, good packaging.",2021-08-15
+1145,PROD-1698,bd8e2b8e-e9ef-47b7-995b-28a057a640b0,2,Decent product for the price.,2021-02-23
+1146,PROD-1388,399a9800-58fb-4dac-b4c2-accad01d3e75,4,,2025-02-23
+1147,PROD-4481,bc3021ac-11cc-4a8a-8497-fe60c5475e69,1,Good value for money.,2024-02-24
+1148,PROD-2817,65500cb4-e245-44ed-aee5-77e5ad708fa2,1,,2021-08-29
+1149,PROD-5153,85416226-800b-4348-9131-8c7c6acced81,2,Decent product for the price.,2025-09-14
+1150,PROD-7597,6027895f-95ff-43bf-a744-f3634d8b4d9a,1,Love it! Will buy again.,2022-07-25
+1151,PROD-8670,5ea521d8-dde3-4294-90cf-ffc2dd324cbe,1,Product arrived damaged.,2021-05-18
+1152,PROD-5864,15324c15-2be7-4bae-8757-f9f09d536e96,1,"Great product, highly recommend!",2022-02-07
+1153,PROD-4156,58e20929-e446-4016-9445-ef4b751c6abd,4,,2021-12-11
+1154,PROD-3807,3809b90b-db7b-4a9f-b411-08b8f005f2e7,3,,2024-09-30
+1155,PROD-5886,073fdfef-195e-461b-a182-0a1e55724834,5,"Fast delivery, good packaging.",2023-08-11
+1156,PROD-2875,3713ca75-686d-4e15-b7cd-e233c111ba50,4,,2021-04-12
+1157,PROD-8008,85cfb88a-835a-4a4d-8314-cc62e89cf4c5,5,"Fast delivery, good packaging.",2021-10-02
+1158,PROD-3475,51941ee8-f790-4f4e-8389-bb8b6b32e2a3,5,"Not what I expected, but okay.",2021-07-25
+1159,PROD-7218,e90cf9f1-89e3-4aa3-ad2c-6617cb377b27,3,Decent product for the price.,2024-08-19
+1160,PROD-4774,bd756203-c7fd-4f49-98d8-e4918ddafbd5,5,Decent product for the price.,2022-09-19
+1161,PROD-4098,0968e1ee-1c14-407f-9cfc-dff18c4b2fbc,4,"Fast delivery, good packaging.",2022-02-19
+1162,PROD-2884,078654a0-e152-4947-9e51-93843939e273,5,"Amazing product, exceeded expectations!",2023-03-11
+1163,PROD-8973,473e676f-dd42-4c41-9a3d-a21bcae9ed4e,5,,2021-08-18
+1164,PROD-9039,327c3ad1-aea8-43ad-bc28-ce03776fb2cc,2,"Not what I expected, but okay.",2021-03-17
+1165,PROD-2721,ef411c49-b4dc-4427-8c9c-2781387e9718,1,Excellent quality and fast shipping.,2023-01-25
+1166,PROD-8932,392f8657-a642-40b1-b64f-dde2bb4318bb,5,,2024-09-19
+1167,PROD-8973,5b050474-b6b7-410a-a18a-ed046f2d0726,3,,2023-12-23
+1168,PROD-2107,ae0f2fec-01be-4504-b022-6730607fc109,5,"Not what I expected, but okay.",2022-12-22
+1169,PROD-9946,bae7570e-06b9-4af1-bde2-b4b76d6cd9a1,4,"Amazing product, exceeded expectations!",2021-08-05
+1170,PROD-5864,8f67ba59-c8de-4125-be0f-14ee0ec9f675,3,,2025-01-19
+1171,PROD-3050,627e9042-5eb8-4d69-90e8-edce7ed93d0f,4,Excellent quality and fast shipping.,2023-01-14
+1172,PROD-9248,2c8be362-6a4c-4745-9f70-9182cab7940b,5,"Not what I expected, but okay.",2025-02-05
+1173,PROD-8276,fd644c74-b333-43d6-8fc7-c948620e2035,4,"Poor quality, would not buy again.",2023-11-10
+1174,PROD-8478,01ecb7b6-0df3-4207-b814-d880f83fffb4,3,"Fast delivery, good packaging.",2023-07-13
+1175,PROD-8932,fe1d131a-e329-46cd-ae14-c7690abd5dcd,3,Love it! Will buy again.,2024-06-29
+1176,PROD-6261,073fdfef-195e-461b-a182-0a1e55724834,3,,2024-02-01
+1177,PROD-9110,1b69b853-d7cf-4cdd-8a9c-6ce87ee8ae97,5,Excellent quality and fast shipping.,2023-02-03
+1178,PROD-2638,229abd4a-f140-4385-98c3-f1a0453bf25c,5,Love it! Will buy again.,2023-08-20
+1179,PROD-4348,99e942d6-3080-4b77-8a1d-de9218d43134,2,"Amazing product, exceeded expectations!",2021-10-24
+1180,PROD-4394,cdea0095-ad7b-4bf6-91f1-1cab728ee4d8,1,Love it! Will buy again.,2022-02-14
+1181,PROD-5309,85af5d7f-b41e-48b7-b452-0549468ca25c,4,"Poor quality, would not buy again.",2023-05-23
+1182,PROD-4079,6367c2d3-476e-42f3-897b-06ab1482e09c,1,"Not what I expected, but okay.",2023-02-21
+1183,PROD-2875,fa69c8cb-e593-4fe8-ba2f-2ea4feefc6b3,1,Love it! Will buy again.,2021-07-02
+1184,PROD-7950,7ca6a45b-6742-414f-8cf3-b2dd7081f0eb,5,Love it! Will buy again.,2022-01-23
+1185,PROD-9630,bab1b535-3996-477f-be98-f119795df709,2,,2021-03-18
+1186,PROD-8078,632f2426-933d-4a23-a29d-67521357b045,1,Excellent quality and fast shipping.,2025-04-16
+1187,PROD-7185,c3c64429-328f-4293-974b-09ee527a05a6,5,Excellent quality and fast shipping.,2021-03-23
+1188,PROD-8582,3ace6098-0931-45de-8c4b-7482c0e0d05d,4,Product arrived damaged.,2021-09-29
+1189,PROD-8973,0e397d9f-92e0-417e-87b0-f2e723f6fdb6,4,"Amazing product, exceeded expectations!",2022-04-21
+1190,PROD-3977,5f71fc76-1f4b-4be2-a3d1-c7b0e87cd64b,3,"Not what I expected, but okay.",2023-05-18
+1191,PROD-8220,0d9a2c31-4af7-425e-8a06-a5bdca0e04c0,1,"Not what I expected, but okay.",2024-05-10
+1192,PROD-7852,4b0e7375-e061-4987-8495-6230468e1749,5,"Fast delivery, good packaging.",2022-06-04
+1193,PROD-6282,9879495a-919b-408f-9fae-7f7c7db75023,1,Good value for money.,2022-01-17
+1194,PROD-1202,1f934a78-4779-4d07-aba1-89ece069cf63,4,Love it! Will buy again.,2025-10-17
+1195,PROD-5078,4b6f71d1-8bf4-4dff-bd4f-8f2013abd9fb,2,"Poor quality, would not buy again.",2025-03-08
+1196,PROD-8020,cfedbebf-e702-4fdc-a4b8-796d5240f12c,4,Excellent quality and fast shipping.,2024-03-14
+1197,PROD-2587,1747bde7-5f57-46d3-862c-ee80308f8a24,2,"Not what I expected, but okay.",2024-03-31
+1198,PROD-8079,593d65f0-af34-44fc-8987-8564f3fc6a5f,4,,2023-08-01
+1199,PROD-6428,5f2aa9cd-a5d0-4a40-894b-8646a0aa7e2a,3,"Great product, highly recommend!",2025-06-13
+1200,PROD-5596,99d06ea4-3188-4c14-89db-7dcf6474309e,3,,2025-01-17
+1201,PROD-3149,16bb57e5-27a0-4978-9942-0a43fa3ccf70,4,"Amazing product, exceeded expectations!",2025-09-10
+1202,PROD-5760,731178af-c1a5-45c7-8b50-6417251800d7,1,"Amazing product, exceeded expectations!",2022-10-29
+1203,PROD-8471,2f47ad23-7c06-4b66-8233-d79408fa2af1,4,,2023-09-16
+1204,PROD-3149,8fdeda46-9a77-4711-8ffe-e6943f2845b0,5,Good value for money.,2023-07-29
+1205,PROD-2824,3ef2f8f6-8a67-4212-ac12-6bf6cfe588bf,1,"Not what I expected, but okay.",2024-10-02
+1206,PROD-4586,3d6a1ffa-78b3-4a5f-b6a9-e8decdd86e32,3,,2022-10-16
+1207,PROD-3803,cfc8bbc7-3284-4068-be1a-c8d4a938ab19,2,Product arrived damaged.,2024-11-25
+1208,PROD-2138,ce99599c-8291-4d19-a3b6-84b59f1bca30,3,"Fast delivery, good packaging.",2022-12-22
+1209,PROD-6089,ede181d0-743d-46f9-81df-1c252f8d8687,5,"Not what I expected, but okay.",2023-07-30
+1210,PROD-4123,da8d17da-dbed-4c66-a3cf-ad053114b190,5,"Poor quality, would not buy again.",2023-11-22
+1211,PROD-1425,b3a9485f-2efd-4808-834d-06035c9b0e18,2,Decent product for the price.,2024-04-26
+1212,PROD-8409,62ab7dc8-8eda-4bcb-b278-f10a9c5c4a00,3,"Fast delivery, good packaging.",2024-08-11
+1213,PROD-3050,a9d99d5f-70ff-4994-9182-3b048fe2a9ef,2,Love it! Will buy again.,2022-06-10
+1214,PROD-2481,445b854c-4d70-4229-9fba-34584f184d32,5,Good value for money.,2023-04-14
+1215,PROD-1347,7375ec28-9810-4be5-8dc9-c26b95b9be11,4,"Great product, highly recommend!",2025-07-10
+1216,PROD-3740,8cf87c49-acdf-41af-8e94-34edc9caa1f2,3,"Amazing product, exceeded expectations!",2021-02-03
+1217,PROD-6134,8fe8d8be-76ca-4e20-b327-1ab833a08dc6,3,Excellent quality and fast shipping.,2025-05-05
+1218,PROD-3413,baa3439a-4322-4817-b427-20e37f492ac7,3,"Poor quality, would not buy again.",2025-07-01
+1219,PROD-6006,eb8cc7de-3111-417b-9cd9-9b09605e4b4e,1,"Great product, highly recommend!",2022-09-07
+1220,PROD-4402,fbffc00b-909e-4233-80a9-20da89e32288,4,,2025-03-14
+1221,PROD-2861,327c3ad1-aea8-43ad-bc28-ce03776fb2cc,3,Love it! Will buy again.,2022-01-31
+1222,PROD-8008,94ee209f-e896-4941-8f7a-54b51ed92cc4,5,"Not what I expected, but okay.",2021-08-23
+1223,PROD-3525,586411de-1df8-4c6e-8b67-4730efd4cbd0,1,Good value for money.,2025-10-09
+1224,PROD-4795,627e9042-5eb8-4d69-90e8-edce7ed93d0f,1,Product arrived damaged.,2024-01-23
+1225,PROD-7113,b49cae34-2e42-4eca-a0e9-1ea6d0eab6d9,5,Decent product for the price.,2024-06-05
+1226,PROD-8785,4b9b972c-8c26-4b0d-8afc-fcc7711ef955,5,,2021-08-21
+1227,PROD-4481,ced144c2-2e9d-495b-9fc1-87288677bdd4,2,,2025-10-02
+1228,PROD-8078,94d52bd8-5d46-462c-afc4-cf9bc3341bbe,5,Excellent quality and fast shipping.,2023-01-28
+1229,PROD-5276,6acca89f-6ab1-414e-9f5a-d5e8cb5323e6,3,Excellent quality and fast shipping.,2023-12-19
+1230,PROD-8053,1b69b853-d7cf-4cdd-8a9c-6ce87ee8ae97,5,,2021-06-08
+1231,PROD-7719,669254f7-197a-4b01-9713-2a107c9dbf50,3,,2023-10-20
+1232,PROD-8409,f3e730c3-48bd-4ef9-b53a-589198d4e00c,2,"Poor quality, would not buy again.",2023-07-28
+1233,PROD-3264,4d12c4b2-d8b2-40ab-a1df-7dd0475a677d,1,,2021-07-09
+1234,PROD-1806,bfc68a24-3222-4eab-9247-386317cc4ff8,4,"Poor quality, would not buy again.",2025-09-20
+1235,PROD-3690,d816f98f-241f-4d07-bea4-91fdb4a59424,2,Decent product for the price.,2022-01-19
+1236,PROD-3728,c3d56502-6fd6-489c-897a-5e51d4b03e8e,3,"Amazing product, exceeded expectations!",2022-08-05
+1237,PROD-5407,b0f267ea-11aa-45d2-8866-7aab7d1c31fc,1,"Not what I expected, but okay.",2021-09-10
+1238,PROD-8107,c25f6556-6ab0-4b0a-869d-665ab3d5a7e9,3,,2022-05-29
+1239,PROD-1035,ac6e29b9-7fe7-470b-98c8-6720bb5f8168,5,,2024-11-25
+1240,PROD-8596,6b5f75fe-fe14-4892-9733-3b4bd5fb0a6f,2,Love it! Will buy again.,2022-08-06
+1241,PROD-8276,1de192ae-c27f-4691-a640-c93fdb06d19a,1,,2023-06-30
+1242,PROD-7454,5bd5301e-aa00-4210-885f-0c9c419431f3,3,Excellent quality and fast shipping.,2022-07-20
+1243,PROD-6854,e19fbbc8-e4e3-4a34-9515-2e7136129a35,1,,2024-07-02
+1244,PROD-5137,51e80d16-fa77-4aff-9040-bc664302858c,3,"Fast delivery, good packaging.",2024-11-04
+1245,PROD-6224,7d2afa2d-d4d7-414f-a5f0-f36d9eb386f1,1,Decent product for the price.,2021-04-14
+1246,PROD-4805,43bad099-2a9d-4176-949c-6703bd6a43eb,2,Love it! Will buy again.,2023-12-13
+1247,PROD-4325,80ec3837-ddc3-4053-bbfd-27b27c3a9481,1,"Fast delivery, good packaging.",2024-03-29
+1248,PROD-4592,7dab3f13-866b-41c2-b9b2-671d98e9fbbc,1,Decent product for the price.,2022-01-24
+1249,PROD-9992,a96033b4-6faf-4951-8f01-b3b2afc1c89c,1,"Poor quality, would not buy again.",2024-07-19
+1250,PROD-7944,e3abde46-b993-4e3b-88f4-312b6e6ce468,1,,2021-12-30
+1251,PROD-2956,f2ac3c43-ad6d-41f3-8ec8-64b076a92605,2,"Not what I expected, but okay.",2022-08-20
+1252,PROD-3750,37473ca0-437a-44d4-bc68-166ccb392f36,4,"Amazing product, exceeded expectations!",2023-03-29
+1253,PROD-6854,51920a68-5c7b-41f8-8a55-af9476263149,5,"Great product, highly recommend!",2024-05-28
+1254,PROD-6593,a96033b4-6faf-4951-8f01-b3b2afc1c89c,3,,2025-08-27
+1255,PROD-8652,58f6d999-b38d-4147-a1a8-f23375847620,3,"Poor quality, would not buy again.",2021-09-07
+1256,PROD-4687,67c00a57-b636-4138-a437-f79b7269c90a,2,Decent product for the price.,2023-03-14
+1257,PROD-4370,61ed2186-4028-4466-9f00-baf3b173c807,1,"Not what I expected, but okay.",2023-11-27
+1258,PROD-6281,ced6ca71-fc89-4981-a805-3b708ef1a1d6,5,,2021-05-18
+1259,PROD-5157,2ae6eb22-6a26-4889-baee-822b731a7c97,4,,2025-04-04
+1260,PROD-9230,c7c67592-2223-4222-b90a-0a67cde8d857,5,Good value for money.,2023-06-19
+1261,PROD-6888,c2e5573f-4a04-4bde-b8bd-5f4949d13da2,1,,2023-02-04
+1262,PROD-2861,add6f0c2-dd94-412e-a032-78db7e4cd23c,5,"Not what I expected, but okay.",2024-03-04
+1263,PROD-8069,0781bc51-6bce-4fcb-985d-53851f908378,3,"Not what I expected, but okay.",2025-02-19
+1264,PROD-8198,bdb4dd2e-d1f6-4b61-b2a1-de95ba928450,5,"Not what I expected, but okay.",2021-12-15
+1265,PROD-4607,58f6d999-b38d-4147-a1a8-f23375847620,5,Good value for money.,2024-08-10
+1266,PROD-1797,f6d6aa28-c6c8-4eed-8708-04ed380d1478,3,"Not what I expected, but okay.",2024-03-14
+1267,PROD-7054,2c416799-7cee-45a3-94d4-86d0755d597a,5,"Poor quality, would not buy again.",2023-10-29
+1268,PROD-1834,fd644c74-b333-43d6-8fc7-c948620e2035,1,"Poor quality, would not buy again.",2021-01-15
+1269,PROD-4927,99e942d6-3080-4b77-8a1d-de9218d43134,2,Product arrived damaged.,2023-01-12
+1270,PROD-8069,97568ec4-2994-4153-b5a3-81a65dd33f78,4,Love it! Will buy again.,2024-04-05
+1271,PROD-1468,9792819d-a408-4610-9960-b2e8009c7d8f,1,"Poor quality, would not buy again.",2025-10-17
+1272,PROD-1526,55b8ae27-3f92-499c-86cc-8c6a6c5e5621,3,"Not what I expected, but okay.",2021-01-12
+1273,PROD-9248,17591f80-d72c-43ee-9b02-5c4cfc32dced,2,,2021-03-04
+1274,PROD-1934,573afc74-c297-4a28-a394-2db906371398,3,"Great product, highly recommend!",2021-11-08
+1275,PROD-8640,2fa540d2-5600-4fae-b8c0-4f95e4aaf712,5,,2022-09-12
+1276,PROD-3626,62ab7dc8-8eda-4bcb-b278-f10a9c5c4a00,4,Love it! Will buy again.,2023-10-28
+1277,PROD-4481,f5d7604c-65db-4aa4-8a00-07c26bc0a707,5,Decent product for the price.,2023-04-06
+1278,PROD-6010,f20f7955-bb7a-4978-98d8-6294cb9492c4,3,Product arrived damaged.,2021-06-01
+1279,PROD-1178,5b153ed9-cf1e-4a33-b117-88852c231401,2,"Fast delivery, good packaging.",2022-01-18
+1280,PROD-4795,0a141f63-e9ca-4f5c-be60-e39715c34a9d,5,Good value for money.,2022-05-22
+1281,PROD-3475,9d11a308-614d-4da6-ad72-f6fb0370df1d,4,,2022-11-01
+1282,PROD-5153,e44a0216-5c53-4942-915b-9d29050c8a20,1,Decent product for the price.,2022-10-02
+1283,PROD-8812,1348c2b4-31d0-44c6-921c-52416818cba0,5,Good value for money.,2022-10-04
+1284,PROD-8053,3ac17f5e-203f-4c65-9bd8-798fbf2a4bfb,2,,2021-08-21
+1285,PROD-3797,61edad0f-5c2c-4bf2-8586-863c3f90ab64,1,Good value for money.,2021-07-21
+1286,PROD-7608,3ac17f5e-203f-4c65-9bd8-798fbf2a4bfb,5,"Amazing product, exceeded expectations!",2021-10-09
+1287,PROD-1797,37ec18c5-f4d3-4b89-a6a0-10ec2c5e0295,3,Decent product for the price.,2025-08-25
+1288,PROD-7275,b49cae34-2e42-4eca-a0e9-1ea6d0eab6d9,2,Excellent quality and fast shipping.,2022-08-17
+1289,PROD-7317,878a1cef-31be-467d-85a6-7b92635d7b9f,3,,2021-01-26
+1290,PROD-3199,add6f0c2-dd94-412e-a032-78db7e4cd23c,2,,2025-02-13
+1291,PROD-9750,1e3bf94d-487e-44ac-a9cf-89b35583856b,4,"Not what I expected, but okay.",2023-03-16
+1292,PROD-3728,7d362250-ac93-4893-b4df-54af764fe7b6,1,,2022-05-13
+1293,PROD-1202,8fdeda46-9a77-4711-8ffe-e6943f2845b0,1,"Not what I expected, but okay.",2022-10-04
+1294,PROD-2486,5bd5301e-aa00-4210-885f-0c9c419431f3,3,"Not what I expected, but okay.",2022-05-11
+1295,PROD-4075,50f1160c-b678-4057-b596-2220dc2cc4ed,4,,2021-03-22
+1296,PROD-8222,bef4aadd-e717-4a51-8790-21e7ce8a56ac,4,Decent product for the price.,2021-03-02
+1297,PROD-4774,21cf5764-519a-47d4-bd44-820827da9576,2,Love it! Will buy again.,2025-02-07
+1298,PROD-1911,c4174290-88bd-43d3-980c-39c44a346a35,5,,2024-01-02
+1299,PROD-7113,4efd8cc6-fa12-44fb-9d2d-16f5c9f6a844,4,,2023-03-21
+1300,PROD-8156,df55f3d1-2e55-4224-a134-942d71058672,3,"Great product, highly recommend!",2024-01-10
+1301,PROD-8735,82457ede-b261-46ba-b25b-69bf1a34510c,4,"Fast delivery, good packaging.",2025-11-03
+1302,PROD-4369,c89b0e76-d000-4938-b8e4-8eb5f6bfae3b,1,"Fast delivery, good packaging.",2024-08-24
+1303,PROD-6164,1facda33-ae5c-474f-a3c6-0de97f3aac85,3,,2021-04-17
+1304,PROD-7640,4b67b74b-9ce8-4343-9dda-53b1f76a21e2,2,,2021-03-15
+1305,PROD-4805,04da8d8d-eddd-4baf-aaa0-8b05e7781571,3,Good value for money.,2021-02-08
+1306,PROD-9182,9c2a071a-8e13-4fc2-8d3a-014bb72841e2,5,,2025-11-03
+1307,PROD-4852,2ee34da3-0970-477f-96f8-a47acd139cb9,2,"Poor quality, would not buy again.",2025-06-23
+1308,PROD-8288,5e7eebc6-d67a-41ba-bf03-3b40b0d9979c,2,"Amazing product, exceeded expectations!",2022-07-21
+1309,PROD-8814,878a1cef-31be-467d-85a6-7b92635d7b9f,3,"Poor quality, would not buy again.",2021-05-13
+1310,PROD-8642,61801614-40d3-4973-b5fd-c0a8bb47c890,5,Love it! Will buy again.,2024-10-06
+1311,PROD-2659,63777282-edf1-47f6-9f5a-3ee33d1809c5,2,"Fast delivery, good packaging.",2025-09-25
+1312,PROD-5217,0968e1ee-1c14-407f-9cfc-dff18c4b2fbc,2,Love it! Will buy again.,2024-02-03
+1313,PROD-2194,f5b7d34c-c049-4c98-86b7-c6cfb0545224,2,Excellent quality and fast shipping.,2024-02-12
+1314,PROD-1797,137870e3-0f1c-4c46-aec9-334fe0c6916c,5,"Not what I expected, but okay.",2025-06-17
+1315,PROD-5267,bd4700d9-da31-4c59-9a87-07c2f30b4708,5,Excellent quality and fast shipping.,2023-02-20
+1316,PROD-1520,b3e3c781-0d32-4a41-add2-b86d6d303926,2,,2025-09-05
+1317,PROD-4873,5b050474-b6b7-410a-a18a-ed046f2d0726,4,Product arrived damaged.,2021-02-13
+1318,PROD-5498,701c154e-7108-42dc-b65f-53bbfcaa0e01,1,"Poor quality, would not buy again.",2022-01-05
+1319,PROD-8735,04b32454-ce78-4355-861a-bf2722d68441,2,"Amazing product, exceeded expectations!",2023-07-25
+1320,PROD-1911,cdea0095-ad7b-4bf6-91f1-1cab728ee4d8,2,Good value for money.,2023-12-04
+1321,PROD-1284,0a8b791d-4885-44f8-981b-b81a7f0b25a4,3,Love it! Will buy again.,2022-04-27
+1322,PROD-9031,96bf9b9d-f2b3-4adb-b2f6-ce571e62eb33,1,,2023-05-24
+1323,PROD-3413,f9752c4d-2e06-409b-b665-81fd41c08083,5,"Not what I expected, but okay.",2024-10-13
+1324,PROD-1911,f846b0ef-b227-4802-94a3-f3d373327f45,2,"Amazing product, exceeded expectations!",2022-05-26
+1325,PROD-7180,73a58ecc-68e7-4391-8bae-3104904ea994,4,,2021-04-27
+1326,PROD-1939,fb82bcf5-dc52-45df-9f9e-d042e976985a,4,,2021-01-07
+1327,PROD-7066,692ca75a-f56a-44be-a225-88a3ebb630d7,3,"Great product, highly recommend!",2025-01-21
+1328,PROD-5659,1f934a78-4779-4d07-aba1-89ece069cf63,3,Love it! Will buy again.,2022-08-02
+1329,PROD-4079,c4984654-2089-4854-be99-71b175f8ee48,5,Love it! Will buy again.,2025-06-11
+1330,PROD-4853,83de9f1c-cf27-49ec-bb60-d8e3782390e3,2,,2022-12-11
+1331,PROD-1347,7c2aa352-1b18-49c8-a64e-a1afec2929cd,5,Decent product for the price.,2024-12-13
+1332,PROD-5227,b6f507aa-649b-4ce2-b597-a9f9fe1f7fbe,2,,2021-05-25
+1333,PROD-7909,2f3b5ac1-594d-4aff-9f39-319ea8226901,1,,2022-10-29
+1334,PROD-3413,e9c8d45d-6594-409c-adb1-19ebd33f13c4,3,Good value for money.,2024-06-05
+1335,PROD-7874,8fdeda46-9a77-4711-8ffe-e6943f2845b0,3,Product arrived damaged.,2022-07-27
+1336,PROD-4592,2dbb1cec-2236-4626-951f-642fe4ef9f2e,3,,2021-12-17
+1337,PROD-2970,1c51f1f3-a3d3-4d33-a925-d545f7aa8c35,3,Love it! Will buy again.,2022-11-13
+1338,PROD-8242,a3470c74-395c-4258-b187-b053f3e2c8f0,2,Excellent quality and fast shipping.,2024-12-20
+1339,PROD-3036,b3a9485f-2efd-4808-834d-06035c9b0e18,3,Love it! Will buy again.,2021-05-18
+1340,PROD-4562,6914f541-1223-4409-9588-4604d85f2a9f,1,Love it! Will buy again.,2023-04-27
+1341,PROD-1458,158d9403-fc2e-4d4a-acdb-b1d3759ee8f9,3,Good value for money.,2025-03-12
+1342,PROD-1329,7f6aacf0-6998-4237-9e66-5da618e0f706,1,"Great product, highly recommend!",2024-05-06
+1343,PROD-3512,1766de43-92b7-476f-86bb-ff849db97420,3,"Amazing product, exceeded expectations!",2021-08-08
+1344,PROD-2573,e5da195c-6572-4773-8f45-ed494d761545,4,Excellent quality and fast shipping.,2023-04-04
+1345,PROD-7690,3c986676-8ef3-4946-a9c9-c81b4ea2f9bb,5,"Great product, highly recommend!",2025-10-14
+1346,PROD-1425,d30ed431-d4c2-4ee8-a73e-5ff6787fb0eb,1,"Poor quality, would not buy again.",2021-05-13
+1347,PROD-4685,6cf75d60-a29b-48e0-9460-38d580b52dca,4,"Not what I expected, but okay.",2021-10-16
+1348,PROD-7097,e74b93bc-7a8c-4035-8493-3c5bd03772b2,2,Decent product for the price.,2025-11-09
+1349,PROD-2435,62ab7dc8-8eda-4bcb-b278-f10a9c5c4a00,5,,2025-07-17
+1350,PROD-3722,427acf8a-e0e4-4040-b628-a7d31189f51c,1,,2022-02-11
+1351,PROD-6038,b280f6d8-e069-4e3c-94e6-025dff661b31,2,Excellent quality and fast shipping.,2024-07-21
+1352,PROD-7909,3bc6c0b1-73ce-40ce-b0ed-7555e9175aea,1,"Not what I expected, but okay.",2023-11-23
+1353,PROD-2595,f846b0ef-b227-4802-94a3-f3d373327f45,1,,2023-12-14
+1354,PROD-5828,3084d2d1-4699-420f-b9c7-6118a0e19d46,5,,2022-04-17
+1355,PROD-8478,4df7d615-35d3-4bbc-aa5e-86aee341a85a,3,,2023-06-27
+1356,PROD-2409,a4b877e2-58c0-4ca3-8738-c9663c0f1a99,3,"Not what I expected, but okay.",2025-08-09
+1357,PROD-7039,c192916c-94ac-4e3e-b844-df17181a2287,2,"Fast delivery, good packaging.",2025-03-15
+1358,PROD-2767,d1580146-ce09-4257-93e8-bf17ec2baffd,5,Decent product for the price.,2022-05-16
+1359,PROD-6089,81dc67f6-68b1-44ba-9747-b3236475172a,4,Excellent quality and fast shipping.,2021-05-25
+1360,PROD-2813,8fbd36df-498e-4e00-9c4b-da5bcd716c40,5,Excellent quality and fast shipping.,2022-05-04
+1361,PROD-4504,e90cf9f1-89e3-4aa3-ad2c-6617cb377b27,1,Product arrived damaged.,2023-10-29
+1362,PROD-6045,4e511352-c3e5-491d-b05d-6ae8d003b4c4,2,"Great product, highly recommend!",2025-07-31
+1363,PROD-4370,ea671a1c-892a-4003-927e-f5d693a59e80,3,,2024-04-05
+1364,PROD-9780,f6e4b7e3-bfd3-48d8-b23a-c9f8bd7f12be,1,"Great product, highly recommend!",2022-04-27
+1365,PROD-6169,bef4aadd-e717-4a51-8790-21e7ce8a56ac,5,Good value for money.,2023-11-10
+1366,PROD-1719,1cde8627-905f-42e3-94eb-55179d3850c5,2,,2023-05-06
+1367,PROD-9169,dc7a460a-3e4a-4e64-86e9-424cbb48cf42,3,,2021-07-09
+1368,PROD-3575,8179eaf4-fa22-48c8-81ef-419ca1839c26,1,"Not what I expected, but okay.",2021-05-19
+1369,PROD-7313,01ac6e2b-1e96-4431-a34d-51aced7486a5,3,Good value for money.,2024-12-17
+1370,PROD-3807,106dc787-be98-47ae-a57a-80b3c9255e3c,5,Good value for money.,2023-07-06
+1371,PROD-9992,cb3ac72a-72f2-4969-b76a-2fa0946fbf36,5,"Poor quality, would not buy again.",2023-05-16
+1372,PROD-4075,459cd90a-6bad-4e72-b911-cc3c60244d2e,5,"Fast delivery, good packaging.",2023-12-28
+1373,PROD-8582,35371f3c-29ce-4601-bc8f-65211faa17fa,2,"Not what I expected, but okay.",2025-04-05
+1374,PROD-5683,437dff1a-baa9-4df6-ad7f-c0a0b8691797,5,Love it! Will buy again.,2024-03-21
+1375,PROD-7660,701c154e-7108-42dc-b65f-53bbfcaa0e01,1,Excellent quality and fast shipping.,2024-09-23
+1376,PROD-3105,781b2f8e-5d89-42bd-b85d-1212161ff777,1,"Poor quality, would not buy again.",2022-01-20
+1377,PROD-3153,3d30588d-45c7-4260-8384-a3ca808086bd,4,"Poor quality, would not buy again.",2022-03-13
+1378,PROD-2824,2cff7126-3abb-4964-8268-b691ba639478,3,"Poor quality, would not buy again.",2021-09-23
+1379,PROD-8236,d3f69262-a900-482b-9650-8a5827299e18,4,"Amazing product, exceeded expectations!",2021-05-16
+1380,PROD-9401,bfc68a24-3222-4eab-9247-386317cc4ff8,1,"Poor quality, would not buy again.",2025-09-24
+1381,PROD-8887,b4029963-3d7d-4257-9ea2-13772c741627,1,"Great product, highly recommend!",2024-07-12
+1382,PROD-7588,1e1b2d45-7ab4-47f2-a580-e4d4b70b1f19,2,Good value for money.,2022-04-26
+1383,PROD-3955,a3470c74-395c-4258-b187-b053f3e2c8f0,3,,2023-07-22
+1384,PROD-8198,d1a588fe-e8bd-4567-a9a4-bb2d3f4d0ebd,2,"Great product, highly recommend!",2025-01-16
+1385,PROD-1418,4402c8d1-d584-4dd5-87a8-bec907b7bdea,2,,2024-10-26
+1386,PROD-6261,813b8afb-7641-42d3-b8c0-a18e47013f55,2,Love it! Will buy again.,2023-01-02
+1387,PROD-9305,f89998db-74c9-4cc6-b603-efff55b6f29e,4,"Not what I expected, but okay.",2024-09-07
+1388,PROD-8276,58f6d999-b38d-4147-a1a8-f23375847620,4,,2025-05-19
+1389,PROD-7024,ce99599c-8291-4d19-a3b6-84b59f1bca30,5,,2025-04-15
+1390,PROD-3348,fde3bcd7-1498-4a86-af30-5a4aa0ee9449,5,Love it! Will buy again.,2024-02-10
+1391,PROD-5790,26b76395-9573-4363-a757-b72dac34f312,5,"Fast delivery, good packaging.",2023-10-03
+1392,PROD-8361,f89998db-74c9-4cc6-b603-efff55b6f29e,4,"Amazing product, exceeded expectations!",2025-11-07
+1393,PROD-4687,437dff1a-baa9-4df6-ad7f-c0a0b8691797,5,"Fast delivery, good packaging.",2023-08-10
+1394,PROD-4325,0c17e6e4-a0f4-4ea3-ba46-4c81fa488b7a,2,,2022-03-13
+1395,PROD-3740,fe1d131a-e329-46cd-ae14-c7690abd5dcd,1,Product arrived damaged.,2024-03-21
+1396,PROD-9927,8dd72bc7-ef0f-4640-a797-edca74dd19ae,4,,2024-07-26
+1397,PROD-6045,e5eba112-b2c0-4b73-8fb7-a46c704348b0,1,"Poor quality, would not buy again.",2023-11-04
+1398,PROD-8239,7b6f58ca-94a4-4aef-9661-8a9621bd6993,1,"Poor quality, would not buy again.",2023-01-10
+1399,PROD-7597,e383f025-b62d-42a0-9340-03f37cf7888f,3,"Amazing product, exceeded expectations!",2022-12-01
+1400,PROD-3846,2dbb1cec-2236-4626-951f-642fe4ef9f2e,4,Product arrived damaged.,2025-07-14
+1401,PROD-4927,db760af1-150d-4dc8-adcc-7721a8e89929,4,,2022-04-03
+1402,PROD-9784,f880e28d-bf45-4e1c-b4f6-5dedb32d10cd,5,Product arrived damaged.,2024-11-05
+1403,PROD-4156,c801fd9b-d505-480d-91d7-61d09996f478,5,,2023-04-05
+1404,PROD-3153,d518a2d9-79e1-4d47-b58a-f5d9deb2019b,1,Excellent quality and fast shipping.,2024-07-06
+1405,PROD-8053,37473ca0-437a-44d4-bc68-166ccb392f36,1,"Amazing product, exceeded expectations!",2023-09-20
+1406,PROD-9230,13434d21-dd38-49c7-9a66-09681772bb4d,5,"Amazing product, exceeded expectations!",2024-06-23
+1407,PROD-5492,1d35a8b1-c250-4701-a077-80a746e1b8e5,5,Good value for money.,2025-04-21
+1408,PROD-1432,54812e0d-1572-4759-a1a1-88145f39cab6,3,Excellent quality and fast shipping.,2024-09-17
+1409,PROD-8266,05a4cbf3-8cf1-41bc-8fa7-472081ee9fa2,2,"Great product, highly recommend!",2023-01-11
+1410,PROD-8008,568378a4-da10-4083-96f4-81d38da0448a,3,Love it! Will buy again.,2022-01-27
+1411,PROD-7018,da1780de-6546-4cfe-a3c8-46454fd51fbf,5,"Not what I expected, but okay.",2023-07-07
+1412,PROD-2727,18d9646a-c737-4a2c-bf12-f82b87e03dff,5,"Amazing product, exceeded expectations!",2022-05-31
+1413,PROD-2641,c801fd9b-d505-480d-91d7-61d09996f478,4,Excellent quality and fast shipping.,2023-11-24
+1414,PROD-1330,5aca0e1e-791c-4a68-8746-5e0565c7a484,4,"Fast delivery, good packaging.",2021-01-18
+1415,PROD-4728,308825dc-5e5b-450c-ac79-a950236ee880,4,,2021-06-02
+1416,PROD-1022,49410b49-7d45-4f97-90c4-8b5f4e418a3a,2,"Fast delivery, good packaging.",2024-02-19
+1417,PROD-8008,0c17e6e4-a0f4-4ea3-ba46-4c81fa488b7a,2,"Great product, highly recommend!",2024-11-07
+1418,PROD-8172,dc380783-2c0c-4680-997c-06f6ddc27663,3,,2024-08-21
+1419,PROD-8266,e97c5ab1-f9d8-4438-9ad3-a94a07fa5efd,3,,2022-03-25
+1420,PROD-9230,d3ad7421-f3be-4d49-8696-af861107cd06,3,"Poor quality, would not buy again.",2025-04-05
+1421,PROD-4394,95903f28-67aa-42b1-bb71-959bb585a446,4,,2023-11-24
+1422,PROD-2659,f7a7bfcf-5bc1-405a-beb0-6fc92a613018,4,"Fast delivery, good packaging.",2023-08-17
+1423,PROD-2265,1d2a7c85-31b9-4afd-ac30-5bc5f6a406f0,5,Product arrived damaged.,2024-01-07
+1424,PROD-1651,4cb91f92-4306-4fcc-9430-9a8d8d76cc6b,5,"Not what I expected, but okay.",2024-08-12
+1425,PROD-4504,7f10f4d1-a718-41ad-b098-e1b7e5c8d1c2,2,,2021-08-05
+1426,PROD-1329,e3abde46-b993-4e3b-88f4-312b6e6ce468,1,,2021-03-21
+1427,PROD-3070,b0381d49-05db-46de-ad9a-6559bd789016,2,,2024-09-26
+1428,PROD-1329,edd225c7-d6b3-4cdb-b2bb-0f7ea6d2cb31,3,"Great product, highly recommend!",2025-04-24
+1429,PROD-8101,3c986676-8ef3-4946-a9c9-c81b4ea2f9bb,3,"Fast delivery, good packaging.",2025-04-06
+1430,PROD-3808,0b12bc0b-2606-45d8-ad03-eadf886393fa,1,,2021-12-22
+1431,PROD-8543,6a0e8227-9f42-4d5d-8600-c344b95b377b,1,,2023-06-28
+1432,PROD-9608,d08e19e2-28dd-4641-a422-0d2ca3140119,4,Product arrived damaged.,2024-11-19
+1433,PROD-3348,ef6c32f0-d8b2-494f-b864-00493e021386,3,Good value for money.,2021-02-17
+1434,PROD-2225,1826ea72-3d9d-4a12-bf06-f605a47e21ec,3,Product arrived damaged.,2023-05-26
+1435,PROD-2857,303c86df-f771-4751-992a-aba8ea3193d6,1,Product arrived damaged.,2023-05-07
+1436,PROD-9391,4222ae4d-adf4-44a5-aee3-13a3c76d3701,3,"Not what I expected, but okay.",2023-06-07
+1437,PROD-8291,16ce4965-cec2-4384-ab35-02b53627c667,3,"Poor quality, would not buy again.",2025-08-14
+1438,PROD-3105,4877b9f0-4196-4a29-b2fb-9d4f0de81407,4,"Great product, highly recommend!",2024-11-25
+1439,PROD-7218,31f7d987-14d0-42dc-89df-313ad640b1d0,5,Decent product for the price.,2023-08-21
+1440,PROD-9784,ecde32e1-5b9e-4e89-a917-2fe7bda1dbd0,1,Good value for money.,2023-10-26
+1441,PROD-9597,1452fd06-b496-4957-b526-b5e7fd646723,1,Excellent quality and fast shipping.,2022-05-12
+1442,PROD-5411,fd835398-f339-4ae1-9ac8-2b4d1f419e14,4,,2021-04-07
+1443,PROD-7962,6d180cc3-3088-4de5-b80d-1a10182e41a5,3,Excellent quality and fast shipping.,2025-05-29
+1444,PROD-4098,ee2d851f-8296-4a39-81a5-e716d66bda9e,4,Excellent quality and fast shipping.,2021-10-03
+1445,PROD-1591,702e1145-af4a-4712-b515-484a52e8290d,4,,2023-05-17
+1446,PROD-5605,cdea0095-ad7b-4bf6-91f1-1cab728ee4d8,5,Love it! Will buy again.,2023-09-16
+1447,PROD-3348,137870e3-0f1c-4c46-aec9-334fe0c6916c,3,Love it! Will buy again.,2025-07-20
+1448,PROD-6261,16bb57e5-27a0-4978-9942-0a43fa3ccf70,1,,2022-03-14
+1449,PROD-7898,87e5d319-391d-4fb0-8011-9d4117c102da,1,"Poor quality, would not buy again.",2025-06-23
+1450,PROD-6934,500d9541-b61e-4ef1-abee-eb2deabea3f0,5,Good value for money.,2025-07-03
+1451,PROD-9174,c478fe26-48d5-41b4-9183-73e6b367a342,5,Love it! Will buy again.,2025-02-25
+1452,PROD-8367,01ac6e2b-1e96-4431-a34d-51aced7486a5,5,Love it! Will buy again.,2021-10-20
+1453,PROD-8543,51050bc7-9ef5-4914-83c4-d6b494a261a5,5,"Not what I expected, but okay.",2022-08-04
+1454,PROD-3248,768d375b-eac9-471a-8ae0-f709938050ee,3,Product arrived damaged.,2021-09-06
+1455,PROD-6169,e90cf9f1-89e3-4aa3-ad2c-6617cb377b27,2,"Great product, highly recommend!",2021-07-10
+1456,PROD-1748,96c9a106-4abc-44aa-a064-530ec9d57779,3,Excellent quality and fast shipping.,2021-10-06
+1457,PROD-8079,479f11dc-adf4-4d53-ae95-91f1c6f41d4b,3,"Amazing product, exceeded expectations!",2024-11-12
+1458,PROD-3159,b6b9fea4-4fb4-4ab4-9249-47b23a2d7b42,3,Good value for money.,2023-11-11
+1459,PROD-4348,3cddacdf-6ad8-4968-b53e-5de3214f909d,2,"Fast delivery, good packaging.",2023-01-23
+1460,PROD-6681,77e202eb-2dac-4b9d-aba1-3502a35970e9,4,"Great product, highly recommend!",2021-02-14
+1461,PROD-1785,553485b6-9594-4f96-a8a0-2b80943450ae,2,,2023-08-01
+1462,PROD-4610,996628b9-e6c1-4525-8a0c-b2cabba2aea3,2,"Amazing product, exceeded expectations!",2023-02-20
+1463,PROD-2409,c77b6404-8d03-4b4d-a394-80e4087e2557,4,"Poor quality, would not buy again.",2021-02-28
+1464,PROD-4607,4cb91f92-4306-4fcc-9430-9a8d8d76cc6b,3,Excellent quality and fast shipping.,2023-02-18
+1465,PROD-8961,f0fd7e13-cf78-41d5-8c3b-fda3e266a19f,1,,2024-10-07
+1466,PROD-3087,d9a81196-066b-45ad-a1e4-3547864450df,1,Good value for money.,2025-08-10
+1467,PROD-9780,a3470c74-395c-4258-b187-b053f3e2c8f0,1,,2021-05-17
+1468,PROD-2659,8b315ecb-6874-4e44-a00f-1fb7b38ab560,1,,2021-10-09
+1469,PROD-1019,a3de986f-53c1-4915-bbbe-0ac18baa0884,1,"Fast delivery, good packaging.",2021-07-29
+1470,PROD-7944,479f11dc-adf4-4d53-ae95-91f1c6f41d4b,4,,2024-04-09
+1471,PROD-4728,bdcc40ec-48a5-4c47-a379-723cd2f344a0,1,"Amazing product, exceeded expectations!",2021-09-21
+1472,PROD-4369,2801528e-be2e-4735-a093-908ed7628cd7,3,"Poor quality, would not buy again.",2021-12-02
+1473,PROD-6128,c2e5573f-4a04-4bde-b8bd-5f4949d13da2,4,,2023-06-16
+1474,PROD-8906,15324c15-2be7-4bae-8757-f9f09d536e96,2,,2025-03-25
+1475,PROD-3159,d42285f6-713c-4d72-b075-b8adc01ce5c3,2,Product arrived damaged.,2022-06-28
+1476,PROD-5012,596b4394-63ac-49e0-a9a7-03e743d9fea7,3,,2023-05-20
+1477,PROD-4348,c192916c-94ac-4e3e-b844-df17181a2287,4,Good value for money.,2024-11-04
+1478,PROD-9608,a135b300-4e5e-444e-9dc8-2f074eb54586,5,Love it! Will buy again.,2025-01-05
+1479,PROD-3153,c26b2c3b-4ba3-4c28-8c5e-730adbc33445,3,,2021-10-18
+1480,PROD-4805,51548ba2-5530-4570-9aab-d41e019a3d57,1,Product arrived damaged.,2022-07-18
+1481,PROD-7750,2ac30211-16b6-49e7-951f-30fa92f87428,3,"Amazing product, exceeded expectations!",2022-03-06
+1482,PROD-4520,81440d68-95c1-4abf-bda1-821bcf382d36,3,Product arrived damaged.,2021-11-12
+1483,PROD-5605,d3153f9e-fee3-46a7-960a-d0ad462422e7,2,,2024-08-06
+1484,PROD-2137,e6de21b3-e36a-4be8-962f-102a46e6cd62,1,Product arrived damaged.,2021-08-07
+1485,PROD-7169,23ea0efe-70b2-45af-9435-21d8eca9f620,5,Love it! Will buy again.,2025-08-01
+1486,PROD-5508,1f3da355-063f-40ee-84ec-6adb591959c7,3,"Great product, highly recommend!",2022-01-10
+1487,PROD-1520,98281acb-20c1-4b56-867a-cea4281ecc35,2,Excellent quality and fast shipping.,2022-12-13
+1488,PROD-9630,c3c64429-328f-4293-974b-09ee527a05a6,5,Excellent quality and fast shipping.,2025-08-18
+1489,PROD-5267,e97c5ab1-f9d8-4438-9ad3-a94a07fa5efd,1,,2022-02-27
+1490,PROD-9608,56413c30-c3f4-4711-b99b-ea8f203ec461,3,,2021-12-18
+1491,PROD-3639,f7c6ebf2-29fd-438d-8ae5-763097ed7114,1,"Amazing product, exceeded expectations!",2021-02-27
+1492,PROD-8281,51e80d16-fa77-4aff-9040-bc664302858c,4,"Amazing product, exceeded expectations!",2021-04-04
+1493,PROD-3512,34e2845c-53ef-4160-ae69-82a4312109f7,5,Good value for money.,2024-04-14
+1494,PROD-3563,f6d6aa28-c6c8-4eed-8708-04ed380d1478,4,,2022-03-10
+1495,PROD-9780,b4d9de39-be05-423e-a82e-88a7d4701815,3,"Not what I expected, but okay.",2023-01-04
+1496,PROD-2476,1541c460-1126-4c40-af61-27c60273634b,4,"Fast delivery, good packaging.",2023-09-28
+1497,PROD-4438,5e86beb4-7279-41ca-a256-f73e587f3903,3,,2022-07-15
+1498,PROD-1035,827d7d3c-f6ae-4e23-9ae3-928366c92b91,3,,2024-04-17
+1499,PROD-9106,553485b6-9594-4f96-a8a0-2b80943450ae,3,Decent product for the price.,2022-08-02
+1500,PROD-4728,92903af1-4311-455e-8715-33c47f7bca22,1,Decent product for the price.,2021-01-18
+1501,PROD-5596,229abd4a-f140-4385-98c3-f1a0453bf25c,5,Product arrived damaged.,2021-10-05
+1502,PROD-7587,cb901d61-f28c-4d46-91c9-f3b56a41e0f5,5,Decent product for the price.,2021-09-15
+1503,PROD-1632,500d9541-b61e-4ef1-abee-eb2deabea3f0,4,"Amazing product, exceeded expectations!",2025-07-10
+1504,PROD-1651,bfad5072-efcc-4462-8fb7-0158f0bb5a35,2,"Fast delivery, good packaging.",2023-08-06
+1505,PROD-6934,327c3ad1-aea8-43ad-bc28-ce03776fb2cc,5,"Amazing product, exceeded expectations!",2024-08-27
+1506,PROD-1834,2058fa28-134d-43af-9d74-125659f80f49,4,"Great product, highly recommend!",2024-04-08
+1507,PROD-7925,669254f7-197a-4b01-9713-2a107c9dbf50,1,"Great product, highly recommend!",2025-09-30
+1508,PROD-3807,3daa8c67-422e-4bb9-95b6-0b52d16fd520,4,"Not what I expected, but okay.",2025-10-27
+1509,PROD-4438,b4d9de39-be05-423e-a82e-88a7d4701815,3,,2022-02-10
+1510,PROD-4794,d97879aa-cb80-463a-9b51-b25def4b8177,1,Good value for money.,2025-03-28
+1511,PROD-6006,0968e1ee-1c14-407f-9cfc-dff18c4b2fbc,5,Love it! Will buy again.,2025-10-16
+1512,PROD-2176,bef4aadd-e717-4a51-8790-21e7ce8a56ac,2,,2025-03-03
+1513,PROD-5864,106dc787-be98-47ae-a57a-80b3c9255e3c,1,"Fast delivery, good packaging.",2024-02-29
+1514,PROD-7301,9e803fd0-a122-49ec-bc94-f5174cd745d1,2,"Amazing product, exceeded expectations!",2024-09-30
+1515,PROD-9383,6c7c3df9-22a6-413b-9d64-67d564b5159e,1,,2023-09-04
+1516,PROD-7176,8abb6bd3-73ec-4667-bc43-3fbbfa3212f3,1,,2023-03-19
+1517,PROD-4433,7dab3f13-866b-41c2-b9b2-671d98e9fbbc,2,"Not what I expected, but okay.",2023-02-01
+1518,PROD-2983,0781bc51-6bce-4fcb-985d-53851f908378,2,,2024-10-25
+1519,PROD-7898,6d180cc3-3088-4de5-b80d-1a10182e41a5,5,"Poor quality, would not buy again.",2022-05-20
+1520,PROD-5871,9745f03d-f43b-4e2f-a24e-c2144cba9f01,5,Product arrived damaged.,2023-12-24
+1521,PROD-2767,31f7d987-14d0-42dc-89df-313ad640b1d0,3,"Not what I expected, but okay.",2023-07-31
+1522,PROD-6134,34638ffa-2f69-4551-bd47-f9873d71c288,3,"Not what I expected, but okay.",2024-11-05
+1523,PROD-9501,fd2d37b6-59b3-4278-b6ce-c6314478e14e,4,Good value for money.,2025-05-30
+1524,PROD-4156,2ac30211-16b6-49e7-951f-30fa92f87428,5,"Poor quality, would not buy again.",2024-03-13
+1525,PROD-3011,b74b2503-4b75-4bab-9b71-96d4f7666618,3,"Amazing product, exceeded expectations!",2025-06-24
+1526,PROD-2638,55bb14d6-7783-4e0c-a616-5c4359b6825d,3,,2024-06-30
+1527,PROD-1397,ef411c49-b4dc-4427-8c9c-2781387e9718,4,,2023-11-05
+1528,PROD-3177,3d776f65-92cd-4ab7-8eff-e6bbe16258bd,2,"Fast delivery, good packaging.",2025-01-25
+1529,PROD-3011,1d35a8b1-c250-4701-a077-80a746e1b8e5,1,"Fast delivery, good packaging.",2024-12-24
+1530,PROD-8350,e7afe8d5-eac0-429c-854e-50f02a65ffa6,2,"Fast delivery, good packaging.",2025-02-02
+1531,PROD-8652,8439c7b2-e84a-4c1b-9047-cfaf6f819249,2,"Not what I expected, but okay.",2025-10-07
+1532,PROD-8367,edc9cb25-5dad-48b5-9653-37270057a9c9,3,"Great product, highly recommend!",2021-11-27
+1533,PROD-1159,63d15374-1f8c-4ee3-b1f2-7c88cc763716,2,Decent product for the price.,2025-11-02
+1534,PROD-4181,687a038b-b4c6-4dcd-9caa-932c9e79e0ad,2,"Fast delivery, good packaging.",2023-03-05
+1535,PROD-1886,f94331ae-0fd4-4023-a59f-c6934f677944,4,"Poor quality, would not buy again.",2024-12-26
+1536,PROD-8738,c801fd9b-d505-480d-91d7-61d09996f478,3,"Great product, highly recommend!",2022-07-24
+1537,PROD-2410,92fee37f-b860-44eb-a3ef-7ceed0827f06,4,"Amazing product, exceeded expectations!",2024-09-21
+1538,PROD-5476,d08e19e2-28dd-4641-a422-0d2ca3140119,1,"Not what I expected, but okay.",2024-02-06
+1539,PROD-8107,8506a7b6-c107-4446-a7f2-bd56b4dff790,5,Good value for money.,2021-09-09
+1540,PROD-2208,4399cc37-42dc-4696-b34e-75cf965d0e68,3,"Great product, highly recommend!",2021-10-06
+1541,PROD-9594,fe8f94e1-97e0-49bf-8a77-086300dbe6c5,2,Product arrived damaged.,2025-01-11
+1542,PROD-6045,d97879aa-cb80-463a-9b51-b25def4b8177,1,"Fast delivery, good packaging.",2025-05-07
+1543,PROD-9832,600f9d3c-13e4-461d-a1fc-53581542dab6,3,Love it! Will buy again.,2023-01-01
+1544,PROD-7990,6b5f75fe-fe14-4892-9733-3b4bd5fb0a6f,5,,2021-10-04
+1545,PROD-3070,5181079c-05b7-4849-8764-0a9f2dac0571,4,"Fast delivery, good packaging.",2023-09-14
+1546,PROD-8812,3fb83d0f-b3ca-4c71-8efe-d514fda31f3c,2,Excellent quality and fast shipping.,2024-07-03
+1547,PROD-2884,bab1b535-3996-477f-be98-f119795df709,3,Excellent quality and fast shipping.,2025-03-21
+1548,PROD-6713,8ae5660a-2d95-44c9-9619-bfc5d55cd6ce,4,Excellent quality and fast shipping.,2025-02-06
+1549,PROD-9992,3cddacdf-6ad8-4968-b53e-5de3214f909d,4,Product arrived damaged.,2022-03-19
+1550,PROD-8674,54766539-dade-4950-811d-8ffc62bca77d,5,"Not what I expected, but okay.",2021-06-13
+1551,PROD-3525,96e3625e-1176-4847-ac8c-f14337acacb6,3,Good value for money.,2021-03-26
+1552,PROD-5454,36f485b4-efcf-438b-a317-283498e0ba3a,4,"Great product, highly recommend!",2023-09-30
+1553,PROD-2169,d10a940c-ddc6-479c-b0ec-51507c81b1c5,2,Good value for money.,2022-06-12
+1554,PROD-9383,dc709914-e5dc-4d25-93d7-2631ad22c361,3,,2023-12-05
+1555,PROD-6038,e19fbbc8-e4e3-4a34-9515-2e7136129a35,5,,2025-06-01
+1556,PROD-5276,4256e6a7-c8bd-4e92-b100-b4425f3aba5c,3,Excellent quality and fast shipping.,2023-10-15
+1557,PROD-7258,d96f3013-7316-4df2-a9e5-d5bf9d83556a,3,"Fast delivery, good packaging.",2022-05-25
+1558,PROD-7292,34e1c7c9-52e8-463c-9316-134fae0c8d4b,1,"Amazing product, exceeded expectations!",2022-01-07
+1559,PROD-8138,1de192ae-c27f-4691-a640-c93fdb06d19a,5,Product arrived damaged.,2022-02-03
+1560,PROD-6131,fe1891d1-9f91-4e26-a7be-e7f7787750f8,4,Excellent quality and fast shipping.,2021-03-04
+1561,PROD-9402,687a038b-b4c6-4dcd-9caa-932c9e79e0ad,5,"Amazing product, exceeded expectations!",2021-04-16
+1562,PROD-5828,7b6f58ca-94a4-4aef-9661-8a9621bd6993,2,Excellent quality and fast shipping.,2023-08-15
+1563,PROD-7169,01ecb7b6-0df3-4207-b814-d880f83fffb4,2,Good value for money.,2021-09-24
+1564,PROD-8361,2b7bf7a4-60b8-43ff-9d5b-e04e9d54e469,2,"Poor quality, would not buy again.",2021-06-25
+1565,PROD-3153,a4b877e2-58c0-4ca3-8738-c9663c0f1a99,5,"Amazing product, exceeded expectations!",2021-04-16
+1566,PROD-8738,4b9b972c-8c26-4b0d-8afc-fcc7711ef955,2,,2024-11-14
+1567,PROD-9608,ad869918-d3d7-41de-a978-80c9c0c0985a,3,Love it! Will buy again.,2024-08-01
+1568,PROD-7442,7180e668-89f6-4d17-b7a7-9a3729456dd1,1,Product arrived damaged.,2021-11-02
+1569,PROD-7317,728809e7-8bd0-4d33-977f-6706513992ef,1,"Great product, highly recommend!",2024-05-29
+1570,PROD-3369,0781bc51-6bce-4fcb-985d-53851f908378,2,"Not what I expected, but okay.",2021-02-26
+1571,PROD-3797,f38eae45-5d5c-44c4-8efd-6df620ad1a8f,4,Good value for money.,2021-11-17
+1572,PROD-5217,4b212bf9-974d-426b-855c-55dbb4a7241b,1,Product arrived damaged.,2024-04-11
+1573,PROD-5217,67c4dc44-c0d2-47c3-b28e-6943b923565b,3,"Amazing product, exceeded expectations!",2022-01-04
+1574,PROD-4909,553485b6-9594-4f96-a8a0-2b80943450ae,3,Love it! Will buy again.,2023-04-27
+1575,PROD-3575,9382068b-8da8-414a-8d39-704e28c613cb,2,Excellent quality and fast shipping.,2022-03-06
+1576,PROD-4607,15551434-d566-4211-be30-6dbfc8cb8806,3,,2024-06-25
+1577,PROD-3070,3b1c4376-417f-4a5f-bfe6-0a46e552d0ff,5,Product arrived damaged.,2025-01-17
+1578,PROD-8906,c478fe26-48d5-41b4-9183-73e6b367a342,3,Good value for money.,2023-08-01
+1579,PROD-3301,b4d9de39-be05-423e-a82e-88a7d4701815,5,"Great product, highly recommend!",2022-02-09
+1580,PROD-2728,259c7f83-90d4-4f73-8796-b15733a5ae1b,1,Product arrived damaged.,2023-12-13
+1581,PROD-4433,fccaadf4-3102-42e6-8b8e-9d0a5d738199,4,"Great product, highly recommend!",2024-05-24
+1582,PROD-8785,acd55398-3fee-48ea-b1d8-02365cb48ae2,1,"Fast delivery, good packaging.",2022-11-20
+1583,PROD-4041,36f485b4-efcf-438b-a317-283498e0ba3a,3,Good value for money.,2022-03-29
+1584,PROD-3807,d816f98f-241f-4d07-bea4-91fdb4a59424,1,"Fast delivery, good packaging.",2023-11-18
+1585,PROD-7909,ee24cc5b-a1e0-4816-a1cd-72b55dd16524,4,"Fast delivery, good packaging.",2024-08-23
+1586,PROD-8971,94ee209f-e896-4941-8f7a-54b51ed92cc4,4,"Amazing product, exceeded expectations!",2022-11-29
+1587,PROD-1178,1febcd3f-cb01-4e60-8a73-d3a335eadfb0,3,"Great product, highly recommend!",2024-04-18
+1588,PROD-4584,1facda33-ae5c-474f-a3c6-0de97f3aac85,1,"Poor quality, would not buy again.",2022-11-18
+1589,PROD-1096,5529866c-0145-4f03-bdbf-29e14cfc61a7,5,"Fast delivery, good packaging.",2021-12-27
+1590,PROD-7931,568378a4-da10-4083-96f4-81d38da0448a,4,Decent product for the price.,2024-06-27
+1591,PROD-1613,66892ae3-0124-4e74-a73c-9ab69806a65b,4,"Not what I expected, but okay.",2023-07-02
+1592,PROD-3846,94ef8a22-0521-4a88-9a5c-5e564bb179bc,4,"Amazing product, exceeded expectations!",2021-08-02
+1593,PROD-7054,a16800e2-bf0d-495e-9bdb-65082f059c7f,1,"Poor quality, would not buy again.",2025-04-21
+1594,PROD-9992,0d9a2c31-4af7-425e-8a06-a5bdca0e04c0,1,"Poor quality, would not buy again.",2025-06-13
+1595,PROD-9216,7afb6698-b3b1-45ee-b93d-1cdf5abec3d3,2,,2024-02-08
+1596,PROD-2266,23ea0efe-70b2-45af-9435-21d8eca9f620,3,"Great product, highly recommend!",2024-10-28
+1597,PROD-2100,5822700b-3b01-4d26-b52e-c906f8d3f974,3,Decent product for the price.,2021-10-27
+1598,PROD-2435,eb8cc7de-3111-417b-9cd9-9b09605e4b4e,4,"Poor quality, would not buy again.",2024-09-18
+1599,PROD-6169,dc709914-e5dc-4d25-93d7-2631ad22c361,3,Love it! Will buy again.,2022-02-17
+1600,PROD-6134,505058a5-c47f-4faf-a063-00e2ce0fed42,3,Good value for money.,2023-05-22
+1601,PROD-3690,35cb77a5-9644-42e0-ac2e-3170ea5129e6,4,"Fast delivery, good packaging.",2022-06-10
+1602,PROD-9106,790a3cea-5525-42b3-9f90-e6a1b2ed0159,4,Product arrived damaged.,2024-10-22
+1603,PROD-9182,61edad0f-5c2c-4bf2-8586-863c3f90ab64,4,Love it! Will buy again.,2023-11-13
+1604,PROD-3728,7039943d-0dd0-4d84-8c00-8d8470f169af,3,Product arrived damaged.,2022-10-07
+1605,PROD-1785,9a096e03-4cd7-40ed-9372-9336d8251886,5,Good value for money.,2025-03-19
+1606,PROD-4728,0f0c4645-f48e-4ddb-8e6d-1d522216f03b,4,,2025-07-20
+1607,PROD-6593,c6e9f966-a075-44cf-bdc1-13c2419d35b6,4,,2021-11-06
+1608,PROD-1834,90588a78-b3d4-47d7-abc9-fb7d56cab800,1,Product arrived damaged.,2023-07-06
+1609,PROD-7018,e6de21b3-e36a-4be8-962f-102a46e6cd62,5,"Fast delivery, good packaging.",2024-01-07
+1610,PROD-9383,c26b2c3b-4ba3-4c28-8c5e-730adbc33445,3,Excellent quality and fast shipping.,2023-07-20
+1611,PROD-7647,6e05dcf1-cfbf-4aec-962a-88e5f6c05238,1,"Not what I expected, but okay.",2022-07-25
+1612,PROD-4586,21bf30d8-3c19-4d2a-9b34-3115b592bcf1,1,Decent product for the price.,2025-02-25
+1613,PROD-7690,7eff7e12-49a4-4be9-aa29-1b8122da7369,5,Product arrived damaged.,2021-10-29
+1614,PROD-9383,51e80d16-fa77-4aff-9040-bc664302858c,3,Excellent quality and fast shipping.,2023-06-18
+1615,PROD-8876,d73bc5a0-7416-4db2-a473-d077f17dd224,3,"Fast delivery, good packaging.",2021-01-06
+1616,PROD-9500,1e1b2d45-7ab4-47f2-a580-e4d4b70b1f19,4,,2024-04-21
+1617,PROD-1035,0157fdca-1d55-4df0-8115-83aae29747ab,3,Good value for money.,2025-07-01
+1618,PROD-5754,83ff74ce-bafe-4017-86c1-25f97b548acb,4,"Amazing product, exceeded expectations!",2023-03-18
+1619,PROD-3413,e438dd50-6fce-44cf-a51c-1f43b4530fde,2,Decent product for the price.,2024-11-28
+1620,PROD-5078,1f8f6cba-f911-41f9-a922-d3407842830b,2,,2021-04-13
+1621,PROD-5276,56a4faf7-7ab7-4b1e-8715-d9b774a516d6,2,,2025-01-25
+1622,PROD-8156,1bd6fc65-8295-4f51-b40e-b1dfa73b57cb,2,"Amazing product, exceeded expectations!",2025-05-09
+1623,PROD-2106,26b76395-9573-4363-a757-b72dac34f312,2,"Amazing product, exceeded expectations!",2023-03-09
+1624,PROD-2857,0ad9e83c-5fb6-49a3-a03d-c0a414f9a907,2,Good value for money.,2021-11-13
+1625,PROD-7931,80ec3837-ddc3-4053-bbfd-27b27c3a9481,1,"Great product, highly recommend!",2024-02-06
+1626,PROD-5137,8fdeda46-9a77-4711-8ffe-e6943f2845b0,4,,2023-11-03
+1627,PROD-4584,94d52bd8-5d46-462c-afc4-cf9bc3341bbe,3,,2024-04-17
+1628,PROD-2137,5fc170b6-a81d-4fe6-aa8f-2777f2a5b105,2,"Not what I expected, but okay.",2024-12-16
+1629,PROD-6410,bc0a454e-680f-445b-bcdc-3841c390a5e3,3,,2023-03-07
+1630,PROD-6567,250b8684-9d8d-4566-9926-3254cef73b39,1,Love it! Will buy again.,2024-01-11
+1631,PROD-2285,a8cb3d1b-020b-41b3-bbee-dd25eab85b63,1,"Amazing product, exceeded expectations!",2023-10-03
+1632,PROD-7525,16bb57e5-27a0-4978-9942-0a43fa3ccf70,2,Decent product for the price.,2024-08-31
+1633,PROD-9401,7f564529-a1d6-4f66-a843-1bde913e1697,2,"Great product, highly recommend!",2022-02-19
+1634,PROD-9033,0d1428a8-439a-4cbe-b432-007782ee7b7f,3,Good value for money.,2025-08-09
+1635,PROD-7291,e4f31b87-305b-477c-8363-3807e0c059f6,2,,2023-04-11
+1636,PROD-8194,1facda33-ae5c-474f-a3c6-0de97f3aac85,2,"Not what I expected, but okay.",2024-04-19
+1637,PROD-4270,0e397d9f-92e0-417e-87b0-f2e723f6fdb6,4,,2024-01-03
+1638,PROD-5526,cce623be-bf52-47ca-95e6-e9dc8bd733e2,5,"Fast delivery, good packaging.",2025-11-09
+1639,PROD-1651,3d1b7265-0b95-467b-adcd-f7946cca136e,4,"Great product, highly recommend!",2025-02-17
+1640,PROD-1651,a71a4059-f954-4fc4-9729-8718b0505854,1,Decent product for the price.,2021-04-01
+1641,PROD-4156,6e314bf2-b311-44fe-9b7f-c0c01d5491f6,3,Decent product for the price.,2021-07-23
+1642,PROD-8008,1ed0a403-9a3a-43ad-994f-355afa65d9d6,2,Excellent quality and fast shipping.,2023-07-01
+1643,PROD-7647,ede181d0-743d-46f9-81df-1c252f8d8687,3,,2024-04-25
+1644,PROD-1978,c3f7db76-fe5f-430d-ad2c-10810a43df0b,4,"Poor quality, would not buy again.",2022-08-05
+1645,PROD-5702,445b854c-4d70-4229-9fba-34584f184d32,5,"Fast delivery, good packaging.",2021-06-18
+1646,PROD-2871,474e0379-f682-476b-8ba0-2eb889af5441,4,Excellent quality and fast shipping.,2023-10-29
+1647,PROD-8844,e4f31b87-305b-477c-8363-3807e0c059f6,4,Decent product for the price.,2022-01-17
+1648,PROD-5044,e7afe8d5-eac0-429c-854e-50f02a65ffa6,3,"Fast delivery, good packaging.",2024-12-20
+1649,PROD-4795,3be66393-e06d-4f05-a9b5-d47c898ac5b4,3,"Great product, highly recommend!",2025-02-22
+1650,PROD-3198,f2afa3fd-0e78-42dd-81b4-cdef67998854,3,Product arrived damaged.,2023-06-15
+1651,PROD-8020,90588a78-b3d4-47d7-abc9-fb7d56cab800,5,"Not what I expected, but okay.",2022-08-18
+1652,PROD-2190,399a9800-58fb-4dac-b4c2-accad01d3e75,4,"Poor quality, would not buy again.",2021-05-18
+1653,PROD-8220,c45642f9-d82c-498a-9107-abe630d6ff42,4,Product arrived damaged.,2023-01-11
+1654,PROD-7150,04da8d8d-eddd-4baf-aaa0-8b05e7781571,1,"Poor quality, would not buy again.",2021-08-11
+1655,PROD-1425,16b7d570-f3f9-42c0-92f6-7b9b846a2146,5,Product arrived damaged.,2023-10-23
+1656,PROD-6605,996ca77a-63af-4582-9084-ba10b84fd75f,4,Excellent quality and fast shipping.,2024-12-22
+1657,PROD-4115,31f7d987-14d0-42dc-89df-313ad640b1d0,5,"Not what I expected, but okay.",2021-06-18
+1658,PROD-6045,37473ca0-437a-44d4-bc68-166ccb392f36,2,Excellent quality and fast shipping.,2025-01-01
+1659,PROD-4079,95078607-5d3f-4be2-ba4c-0e26ac3eef89,5,,2023-12-10
+1660,PROD-1591,c757837a-0e7b-49a9-a76e-a627b48ea896,2,Good value for money.,2022-10-06
+1661,PROD-6815,b7edfafd-c703-429f-92c3-421140579f36,1,"Great product, highly recommend!",2023-08-03
+1662,PROD-9031,1d2a7c85-31b9-4afd-ac30-5bc5f6a406f0,1,Excellent quality and fast shipping.,2025-10-30
+1663,PROD-5454,0b12bc0b-2606-45d8-ad03-eadf886393fa,1,"Poor quality, would not buy again.",2025-01-11
+1664,PROD-2767,9638796a-a9e6-4d6a-8a8b-2841ffe5c77b,5,"Poor quality, would not buy again.",2025-05-18
+1665,PROD-8674,6914f541-1223-4409-9588-4604d85f2a9f,4,,2023-09-17
+1666,PROD-2535,96bf9b9d-f2b3-4adb-b2f6-ce571e62eb33,3,Good value for money.,2025-02-12
+1667,PROD-2369,7647a87a-35df-4b9a-a331-2b26c66a05e9,4,Decent product for the price.,2021-01-15
+1668,PROD-8961,8abb6bd3-73ec-4667-bc43-3fbbfa3212f3,4,Product arrived damaged.,2024-04-21
+1669,PROD-8107,cb7e5d07-bbee-40a0-beb6-0eb5603814ab,5,Good value for money.,2021-07-22
+1670,PROD-4115,d3153f9e-fee3-46a7-960a-d0ad462422e7,3,"Amazing product, exceeded expectations!",2023-06-21
+1671,PROD-2804,db6535ed-0cee-4a12-962d-a717cf6a183f,4,,2025-08-05
+1672,PROD-8906,967d8d80-023c-4588-89b5-933ac52e1b7d,4,,2025-07-27
+1673,PROD-8367,8fe8d8be-76ca-4e20-b327-1ab833a08dc6,3,"Fast delivery, good packaging.",2025-01-13
+1674,PROD-3475,fc7ac5e8-4dce-434a-af84-a83b5e558989,4,"Poor quality, would not buy again.",2023-09-12
+1675,PROD-3979,1747bde7-5f57-46d3-862c-ee80308f8a24,1,Product arrived damaged.,2022-12-24
+1676,PROD-2120,754fb1a2-958b-489c-b4ea-b76e7f3b8518,5,,2025-02-19
+1677,PROD-7864,bd4700d9-da31-4c59-9a87-07c2f30b4708,2,Love it! Will buy again.,2023-06-12
+1678,PROD-3977,21cf5764-519a-47d4-bd44-820827da9576,3,"Not what I expected, but okay.",2021-05-25
+1679,PROD-2535,21be6c0f-43c8-4301-b48b-f1178781c065,1,"Poor quality, would not buy again.",2024-03-19
+1680,PROD-7525,10baf2dd-eff6-4577-922e-2a222d11e2b9,5,"Fast delivery, good packaging.",2023-12-20
+1681,PROD-2659,c89b0e76-d000-4938-b8e4-8eb5f6bfae3b,5,Product arrived damaged.,2023-09-26
+1682,PROD-5864,b82327b3-c333-4aa9-8dab-db4931f54590,3,"Poor quality, would not buy again.",2025-02-25
+1683,PROD-8002,776f3fb1-0c3d-4675-9fc0-c86ed633107b,2,"Great product, highly recommend!",2023-06-02
+1684,PROD-4115,ce99599c-8291-4d19-a3b6-84b59f1bca30,5,"Amazing product, exceeded expectations!",2024-11-18
+1685,PROD-5227,f9532bb2-ba7b-4799-ba91-86c6360221de,5,"Not what I expected, but okay.",2024-05-03
+1686,PROD-3740,52da141f-3e61-458b-89d7-6753a3d35207,4,,2024-10-23
+1687,PROD-4359,df82582a-1882-466d-b95d-0ad0d0cbdf59,5,Decent product for the price.,2025-05-27
+1688,PROD-7852,f6d6aa28-c6c8-4eed-8708-04ed380d1478,1,"Great product, highly recommend!",2023-02-18
+1689,PROD-7066,e5eba112-b2c0-4b73-8fb7-a46c704348b0,2,"Poor quality, would not buy again.",2023-04-30
+1690,PROD-4481,3b76c21e-982b-495b-81bc-2cd27eaf761e,4,Excellent quality and fast shipping.,2024-04-11
+1691,PROD-1087,f3e730c3-48bd-4ef9-b53a-589198d4e00c,2,,2025-11-11
+1692,PROD-5270,8fbd36df-498e-4e00-9c4b-da5bcd716c40,2,"Great product, highly recommend!",2022-02-02
+1693,PROD-7317,cb898239-073b-4197-8f6b-b2cb06aa42dc,2,Love it! Will buy again.,2025-08-08
+1694,PROD-8932,31859477-6505-4dba-9707-0527b9ac7930,2,"Great product, highly recommend!",2021-06-11
+1695,PROD-7705,03fa1f03-a631-485e-9156-2658eb9b4643,1,,2023-11-08
+1696,PROD-9608,e0de975c-d552-4501-85cb-33a8ffa643cd,1,Decent product for the price.,2022-12-26
+1697,PROD-3846,cb916f0c-68e5-4395-9793-63c700a642ff,5,"Amazing product, exceeded expectations!",2022-12-04
+1698,PROD-4156,8e0911d1-7942-476c-9c26-4e0c13fc8665,3,"Amazing product, exceeded expectations!",2021-10-01
+1699,PROD-1834,9a4e9275-3d68-4eff-92ff-3102bdaa7945,3,"Not what I expected, but okay.",2024-03-12
+1700,PROD-7908,2b0743be-f169-4ab4-ad55-dfc79b9f1261,3,Good value for money.,2022-07-21
+1701,PROD-7742,1d35a8b1-c250-4701-a077-80a746e1b8e5,5,"Fast delivery, good packaging.",2022-06-03
+1702,PROD-2787,fb82bcf5-dc52-45df-9f9e-d042e976985a,5,Excellent quality and fast shipping.,2022-10-12
+1703,PROD-2486,b0e60bbd-15f2-435d-9a0e-c159f44a99cd,4,Love it! Will buy again.,2024-01-24
+1704,PROD-2983,3d39755a-1b47-48fb-90fa-89fd7e1652d6,5,"Fast delivery, good packaging.",2024-12-30
+1705,PROD-7719,b0864b81-7732-4b52-acbb-b1830a17fb24,2,"Amazing product, exceeded expectations!",2022-12-16
+1706,PROD-7301,824c90fe-16b1-4da6-84d8-d64627c83bd5,4,Love it! Will buy again.,2023-06-04
+1707,PROD-8735,1747bde7-5f57-46d3-862c-ee80308f8a24,2,,2022-02-21
+1708,PROD-1591,6505081c-90af-4627-9f33-f716f7020493,5,,2025-07-08
+1709,PROD-1022,21bf30d8-3c19-4d2a-9b34-3115b592bcf1,5,Decent product for the price.,2024-09-22
+1710,PROD-3808,e9e5cf84-ea64-4ee9-bbfe-02c1db1d6cbd,4,,2023-12-30
+1711,PROD-8002,3be8c465-ed6b-4627-8136-ee69cea9ec48,3,,2023-03-04
+1712,PROD-9401,8dfc2cee-0616-4c11-82c5-03e2a22dbfb4,1,Love it! Will buy again.,2024-06-12
+1713,PROD-4474,1c5e035f-dc33-42cd-8cd8-e5ae5f41fa22,1,,2025-08-11
+1714,PROD-8004,ddd53de6-4ecf-4cc6-b4d7-be22ce47b440,4,"Not what I expected, but okay.",2022-06-25
+1715,PROD-4075,3b76c21e-982b-495b-81bc-2cd27eaf761e,5,"Poor quality, would not buy again.",2024-07-22
+1716,PROD-7950,996ca77a-63af-4582-9084-ba10b84fd75f,2,Love it! Will buy again.,2022-02-06
+1717,PROD-1651,2b0743be-f169-4ab4-ad55-dfc79b9f1261,5,"Poor quality, would not buy again.",2021-10-09
+1718,PROD-4543,78aea106-064a-43f8-a915-0176564180d9,3,Good value for money.,2023-09-21
+1719,PROD-9718,33752358-01bd-4fcd-89c4-fe0da71ff959,4,Excellent quality and fast shipping.,2023-06-09
+1720,PROD-3424,2d2cae69-3613-48c8-bd00-1acf1539af86,5,"Great product, highly recommend!",2021-07-05
+1721,PROD-3690,7634694e-7e7e-409d-850a-9518de5d0453,1,"Not what I expected, but okay.",2024-09-03
+1722,PROD-9039,7392a661-7138-481d-8c61-4a7d9fcf62cc,4,Good value for money.,2024-05-27
+1723,PROD-4433,c1a2435d-1296-46a1-869d-0a98ebc03860,5,"Amazing product, exceeded expectations!",2025-10-20
+1724,PROD-1632,3d1b7265-0b95-467b-adcd-f7946cca136e,2,"Great product, highly recommend!",2022-01-20
+1725,PROD-6038,54812e0d-1572-4759-a1a1-88145f39cab6,4,"Not what I expected, but okay.",2021-07-26
+1726,PROD-1388,3f027ced-bbb5-4461-b92a-d687e5449e9d,1,,2025-10-29
+1727,PROD-3955,1cde8627-905f-42e3-94eb-55179d3850c5,1,Love it! Will buy again.,2021-03-26
+1728,PROD-7206,97cdcd9f-2bfb-420c-b68c-ff1e5a387925,3,,2025-06-20
+1729,PROD-8220,4256e6a7-c8bd-4e92-b100-b4425f3aba5c,3,,2022-07-09
+1730,PROD-2100,9341fea1-046b-47bd-bac9-3e36afdb68a0,2,"Not what I expected, but okay.",2021-03-15
+1731,PROD-2102,5af9a86c-f776-4b03-b31a-a1781dde7055,3,Decent product for the price.,2023-04-16
+1732,PROD-6283,37ec18c5-f4d3-4b89-a6a0-10ec2c5e0295,2,Love it! Will buy again.,2022-03-11
+1733,PROD-3178,4c767eda-7dd5-425a-a8ca-4a852f40cf2a,1,Product arrived damaged.,2021-11-15
+1734,PROD-6707,ba1cab86-3bdf-4a84-9a04-969b95d13d4e,2,Decent product for the price.,2021-09-20
+1735,PROD-7640,da171244-ef3a-416c-b021-c9883c186624,5,Good value for money.,2022-07-21
+1736,PROD-7018,20079932-410c-4363-885d-b9c5c0ea5683,1,,2023-10-10
+1737,PROD-1852,5aca0e1e-791c-4a68-8746-5e0565c7a484,5,,2023-12-16
+1738,PROD-8858,aa219ba8-e60c-40fa-a7d6-a63e9a16be5b,1,,2022-07-15
+1739,PROD-9495,4b9b972c-8c26-4b0d-8afc-fcc7711ef955,1,"Not what I expected, but okay.",2022-08-03
+1740,PROD-7587,02e1b2d7-5da6-4e8f-afb1-c8651d93a592,2,,2022-12-11
+1741,PROD-2435,7d2afa2d-d4d7-414f-a5f0-f36d9eb386f1,3,"Amazing product, exceeded expectations!",2021-01-30
+1742,PROD-8515,399a9800-58fb-4dac-b4c2-accad01d3e75,5,Excellent quality and fast shipping.,2025-02-19
+1743,PROD-5206,8fa45341-d603-418b-9d71-72a96030144c,2,Product arrived damaged.,2021-04-21
+1744,PROD-7058,11762ec4-eae2-44c5-97b7-2b1324c2efff,5,Love it! Will buy again.,2025-06-09
+1745,PROD-3807,1fcb5e39-e6c8-4be6-b03d-e1b4dcd26d86,2,"Poor quality, would not buy again.",2022-07-07
+1746,PROD-7132,1de192ae-c27f-4691-a640-c93fdb06d19a,2,Good value for money.,2021-02-19
+1747,PROD-8640,141a0944-02de-47bd-adc8-0d08b8c71199,1,"Fast delivery, good packaging.",2023-09-19
+1748,PROD-9608,c8a18e34-8aab-4b4c-b867-3bbcb9882f00,5,"Not what I expected, but okay.",2022-04-28
+1749,PROD-3977,8179eaf4-fa22-48c8-81ef-419ca1839c26,2,"Not what I expected, but okay.",2025-03-30
+1750,PROD-8276,858b0a10-b36d-4349-9602-059c9951a6fd,4,,2024-08-10
+1751,PROD-8276,566db090-012b-4355-adb6-c8dff607b324,4,"Amazing product, exceeded expectations!",2022-12-04
+1752,PROD-2595,4222ae4d-adf4-44a5-aee3-13a3c76d3701,4,Good value for money.,2023-06-16
+1753,PROD-6789,813b8afb-7641-42d3-b8c0-a18e47013f55,3,"Fast delivery, good packaging.",2022-04-07
+1754,PROD-3167,a96033b4-6faf-4951-8f01-b3b2afc1c89c,3,Product arrived damaged.,2021-08-07
+1755,PROD-5864,5474c5b3-6d22-44b4-84dd-a48dd2b6d48a,1,"Not what I expected, but okay.",2023-03-09
+1756,PROD-7523,55da6f7f-4185-42b9-b4c8-5e1cae234bd2,1,"Amazing product, exceeded expectations!",2024-10-31
+1757,PROD-1468,5bd5301e-aa00-4210-885f-0c9c419431f3,2,,2025-04-30
+1758,PROD-8642,e26f65ad-31ed-4fc0-8c2f-85bb466d7e37,2,Love it! Will buy again.,2022-06-30
+1759,PROD-1886,4aa20a93-7654-4c82-b8a3-09ccbc0d1722,1,"Not what I expected, but okay.",2021-05-22
+1760,PROD-6006,fb82bcf5-dc52-45df-9f9e-d042e976985a,1,Excellent quality and fast shipping.,2022-06-06
+1761,PROD-8409,c25f6556-6ab0-4b0a-869d-665ab3d5a7e9,2,,2022-05-27
+1762,PROD-4123,e14f12dd-8d66-4031-b6e7-44227e788c71,4,"Not what I expected, but okay.",2023-08-26
+1763,PROD-8409,fe288ebd-24fb-40ca-bc89-7e4c32c07dd9,5,Love it! Will buy again.,2024-08-11
+1764,PROD-2650,174a7dcd-0c37-485b-b3f7-50d05ca6a742,5,"Not what I expected, but okay.",2022-08-13
+1765,PROD-3301,91afa83a-159a-44c2-ab7c-a92f8f916717,4,Excellent quality and fast shipping.,2022-03-17
+1766,PROD-5498,e14a2422-1fc7-4e79-bc20-6ae84d312187,5,Good value for money.,2025-08-30
+1767,PROD-1284,f1345699-817f-40a6-9f36-d0888ab2610d,5,"Great product, highly recommend!",2022-03-29
+1768,PROD-9216,01ecb7b6-0df3-4207-b814-d880f83fffb4,1,,2024-05-14
+1769,PROD-9051,d92ba304-479f-4252-a2fc-d542ed58c99a,4,"Amazing product, exceeded expectations!",2024-05-12
+1770,PROD-5596,923601b0-1dd1-4691-8f21-fe067ba621d7,3,"Amazing product, exceeded expectations!",2023-08-05
+1771,PROD-7705,967d8d80-023c-4588-89b5-933ac52e1b7d,1,"Poor quality, would not buy again.",2025-07-01
+1772,PROD-4927,1541c460-1126-4c40-af61-27c60273634b,1,Decent product for the price.,2024-10-11
+1773,PROD-5355,5f6b940b-a7f9-47ef-9106-985acafea3fd,1,,2023-03-13
+1774,PROD-8194,6a9d9fc1-b419-4207-a879-2c52da2a588f,3,Love it! Will buy again.,2021-07-01
+1775,PROD-8140,cb3ac72a-72f2-4969-b76a-2fa0946fbf36,3,"Poor quality, would not buy again.",2022-01-24
+1776,PROD-9750,dcce01ed-9ae0-4666-9ab9-fcc930c5269d,2,Decent product for the price.,2022-07-01
+1777,PROD-9750,4b991e18-8fe7-4910-acec-48655d52ad81,2,"Not what I expected, but okay.",2025-03-14
+1778,PROD-7218,f65a00b2-061b-47bb-82bd-cb59f2b28455,4,Love it! Will buy again.,2021-07-10
+1779,PROD-9051,106dc787-be98-47ae-a57a-80b3c9255e3c,2,,2025-04-06
+1780,PROD-7180,3be8c465-ed6b-4627-8136-ee69cea9ec48,1,,2021-04-26
+1781,PROD-7923,1452fd06-b496-4957-b526-b5e7fd646723,2,"Not what I expected, but okay.",2023-06-24
+1782,PROD-9907,e4e53ee0-016f-4f00-ab66-8d0909494b3a,5,Excellent quality and fast shipping.,2022-10-16
+1783,PROD-1886,fd835398-f339-4ae1-9ac8-2b4d1f419e14,5,"Great product, highly recommend!",2025-10-02
+1784,PROD-1455,41512834-3fe3-4725-92e1-be3266e21488,4,Product arrived damaged.,2022-10-17
+1785,PROD-8471,274bdb37-8804-4b0b-ac6e-bbb46821e084,1,"Great product, highly recommend!",2024-05-17
+1786,PROD-4687,3f027ced-bbb5-4461-b92a-d687e5449e9d,2,Product arrived damaged.,2025-03-18
+1787,PROD-4687,8daa7988-725a-4cb7-b2b1-13180f687741,1,"Great product, highly recommend!",2021-03-31
+1788,PROD-8236,7054be77-c8b7-4456-82c6-762c6efa995a,1,,2023-05-17
+1789,PROD-5871,c5cae66a-9221-48cd-b547-f21acba3e947,2,"Amazing product, exceeded expectations!",2023-11-20
+1790,PROD-1965,aab6547c-a1a1-47bb-9739-463e14ea512e,4,,2023-09-02
+1791,PROD-3301,ecfef3cb-f76c-4d61-96f6-cf21a5e502d6,3,"Poor quality, would not buy again.",2023-04-05
+1792,PROD-5659,4d12c4b2-d8b2-40ab-a1df-7dd0475a677d,4,Good value for money.,2023-09-09
+1793,PROD-8698,67f72382-b0cd-43e7-89fa-3c5309d33582,3,"Fast delivery, good packaging.",2024-09-01
+1794,PROD-7640,a3de986f-53c1-4915-bbbe-0ac18baa0884,3,"Poor quality, would not buy again.",2025-07-04
+1795,PROD-1432,d2c1a139-3c74-4f29-869f-0c0f116b813b,2,Excellent quality and fast shipping.,2022-01-12
+1796,PROD-7962,ee2b078e-cf2c-4305-b75d-c2b70b693876,4,"Amazing product, exceeded expectations!",2024-08-21
+1797,PROD-5276,5b9caf02-cd47-4a37-804a-a661503c58a2,4,Product arrived damaged.,2022-08-07
+1798,PROD-7874,6c7c3df9-22a6-413b-9d64-67d564b5159e,1,"Amazing product, exceeded expectations!",2022-08-31
+1799,PROD-7742,6629168c-ca50-4a2f-816e-ed08cd7da111,2,"Amazing product, exceeded expectations!",2021-09-05
+1800,PROD-1852,1fcb5e39-e6c8-4be6-b03d-e1b4dcd26d86,4,Excellent quality and fast shipping.,2022-10-05
+1801,PROD-2169,1747bde7-5f57-46d3-862c-ee80308f8a24,1,Product arrived damaged.,2023-01-21
+1802,PROD-3205,573afc74-c297-4a28-a394-2db906371398,4,Decent product for the price.,2024-03-11
+1803,PROD-3475,9745f03d-f43b-4e2f-a24e-c2144cba9f01,3,,2025-08-01
+1804,PROD-7258,827d7d3c-f6ae-4e23-9ae3-928366c92b91,5,Decent product for the price.,2022-11-02
+1805,PROD-7742,85faffd5-53ce-4351-a3e3-a582c5408f27,1,"Great product, highly recommend!",2025-05-28
+1806,PROD-7113,bd4700d9-da31-4c59-9a87-07c2f30b4708,2,,2022-03-25
+1807,PROD-3036,1c5b4c33-08ef-4a6a-88f2-baec59facdf3,3,"Not what I expected, but okay.",2022-01-09
+1808,PROD-1397,e14f12dd-8d66-4031-b6e7-44227e788c71,4,,2022-07-12
+1809,PROD-5270,53e741f0-df41-48f1-816f-f8627cb7d023,2,Good value for money.,2021-01-18
+1810,PROD-9495,b71aebd3-5d0f-42ad-a327-56f20a9b0c7b,2,"Not what I expected, but okay.",2022-10-30
+1811,PROD-4370,4d7e37a2-a635-4c83-bf75-b5483e61d689,3,"Amazing product, exceeded expectations!",2022-12-25
+1812,PROD-7000,9879495a-919b-408f-9fae-7f7c7db75023,5,,2023-01-25
+1813,PROD-8266,b737282d-1f89-4a3d-9d56-71f50ee68a07,2,"Fast delivery, good packaging.",2024-08-06
+1814,PROD-2573,db36d08f-a55c-4795-bf6b-f38db8e42b71,4,Decent product for the price.,2023-04-27
+1815,PROD-8812,cb3ac72a-72f2-4969-b76a-2fa0946fbf36,1,"Poor quality, would not buy again.",2021-10-22
+1816,PROD-7523,aa629b53-d5b6-4b41-9c8b-6f06e4d37228,3,Excellent quality and fast shipping.,2021-04-28
+1817,PROD-8101,c290e361-3f73-47d5-9706-9ef451100338,4,"Great product, highly recommend!",2024-01-22
+1818,PROD-1353,1b831e3c-4a71-4505-82fa-8f8e5506590c,4,"Not what I expected, but okay.",2022-01-02
+1819,PROD-8138,b1153ab1-1f9f-47ec-b500-e4e767d71021,2,Good value for money.,2021-02-03
+1820,PROD-1254,073e6275-3c31-4105-ab13-bddecc92a562,2,"Amazing product, exceeded expectations!",2024-07-31
+1821,PROD-2167,81dc67f6-68b1-44ba-9747-b3236475172a,3,,2022-01-25
+1822,PROD-7313,7f564529-a1d6-4f66-a843-1bde913e1697,2,Love it! Will buy again.,2024-07-30
+1823,PROD-3743,4d12c4b2-d8b2-40ab-a1df-7dd0475a677d,1,,2024-10-11
+1824,PROD-8478,967d8d80-023c-4588-89b5-933ac52e1b7d,3,Love it! Will buy again.,2023-03-19
+1825,PROD-9992,31859477-6505-4dba-9707-0527b9ac7930,5,"Poor quality, would not buy again.",2021-02-22
+1826,PROD-8281,01e78fc3-4e4a-4043-8dff-86151b9fc215,4,,2024-08-16
+1827,PROD-9718,967d8d80-023c-4588-89b5-933ac52e1b7d,3,Excellent quality and fast shipping.,2024-05-20
+1828,PROD-7705,dd708012-9521-4194-9608-62f2fac9df35,5,"Fast delivery, good packaging.",2024-01-08
+1829,PROD-4586,57c24c17-1bcd-4fcc-a2fc-f0c7fad5b01f,3,,2023-10-19
+1830,PROD-2873,4e511352-c3e5-491d-b05d-6ae8d003b4c4,5,"Great product, highly recommend!",2021-04-14
+1831,PROD-7350,7647a87a-35df-4b9a-a331-2b26c66a05e9,5,"Not what I expected, but okay.",2022-09-29
+1832,PROD-4853,6a6c4b1b-707e-4e2b-9c13-3e9c331ed12e,4,Decent product for the price.,2023-02-12
+1833,PROD-9119,54766539-dade-4950-811d-8ffc62bca77d,5,Excellent quality and fast shipping.,2023-06-03
+1834,PROD-9955,f01228c6-5343-4734-a60b-c8af36d77763,1,,2024-03-03
+1835,PROD-9119,37473ca0-437a-44d4-bc68-166ccb392f36,2,Product arrived damaged.,2023-04-17
+1836,PROD-9495,d81d0032-1ac7-417d-999c-616a21c27fa6,3,,2021-02-03
+1837,PROD-5411,a34c9ad7-7996-4f15-b060-b16b9af871a3,3,Love it! Will buy again.,2022-01-06
+1838,PROD-3205,20f7354d-e4ee-4c76-896e-83b7195d6c04,4,"Not what I expected, but okay.",2024-03-15
+1839,PROD-4805,7d362250-ac93-4893-b4df-54af764fe7b6,2,Decent product for the price.,2023-02-18
+1840,PROD-1630,827d7d3c-f6ae-4e23-9ae3-928366c92b91,2,Excellent quality and fast shipping.,2025-07-12
+1841,PROD-1254,31131a1e-1537-48f3-b902-ede9197bc405,2,"Amazing product, exceeded expectations!",2023-07-07
+1842,PROD-3159,bb47a7ef-08d9-4278-be60-af8e3e07f3de,2,"Fast delivery, good packaging.",2022-05-17
+1843,PROD-8906,fd2a412f-2190-4a4f-bafc-4a95165b1b09,3,,2025-08-23
+1844,PROD-1526,04da8d8d-eddd-4baf-aaa0-8b05e7781571,5,,2024-05-25
+1845,PROD-2587,ee2b078e-cf2c-4305-b75d-c2b70b693876,4,"Great product, highly recommend!",2025-01-30
+1846,PROD-1785,f9752c4d-2e06-409b-b665-81fd41c08083,4,"Not what I expected, but okay.",2022-01-30
+1847,PROD-9182,8fdeda46-9a77-4711-8ffe-e6943f2845b0,2,"Poor quality, would not buy again.",2024-07-30
+1848,PROD-8735,cb916f0c-68e5-4395-9793-63c700a642ff,4,Decent product for the price.,2023-03-26
+1849,PROD-9401,e90cf9f1-89e3-4aa3-ad2c-6617cb377b27,3,Good value for money.,2022-09-03
+1850,PROD-1978,f3664b04-fad5-4e4a-bc6f-066688bd8ef7,4,Good value for money.,2024-01-25
+1851,PROD-1347,8fd96168-6c73-41e6-adad-a359064591ed,5,Decent product for the price.,2021-12-12
+1852,PROD-4607,7028a9b9-6ca5-4b4f-b781-b333b1f7222d,5,Decent product for the price.,2025-04-01
+1853,PROD-5529,0863b205-ca86-4444-8481-cbcbcbb38c9c,5,,2023-12-05
+1854,PROD-3369,17863f21-11ba-4016-ae64-b18e8d7ca145,5,"Not what I expected, but okay.",2022-07-11
+1855,PROD-9750,4cb91f92-4306-4fcc-9430-9a8d8d76cc6b,5,"Poor quality, would not buy again.",2021-02-08
+1856,PROD-1087,ee2d851f-8296-4a39-81a5-e716d66bda9e,5,"Amazing product, exceeded expectations!",2021-06-20
+1857,PROD-3525,80b1fd15-95d6-4f60-9fb8-daacb5f3e6b8,4,Love it! Will buy again.,2024-12-19
+1858,PROD-3050,40a235de-70b4-4e39-99a1-dd4cb6c93e5d,1,Excellent quality and fast shipping.,2024-09-28
+1859,PROD-8812,c3d710d7-c55c-446e-8a55-76d1cab774e8,1,Product arrived damaged.,2024-01-12
+1860,PROD-5309,2382447b-a008-4ebb-b218-89597197d350,2,Good value for money.,2024-01-21
+1861,PROD-7317,479f11dc-adf4-4d53-ae95-91f1c6f41d4b,1,Good value for money.,2023-03-21
+1862,PROD-1632,de3d43a0-1d2b-4fb6-a247-f1cd4f56865d,2,"Poor quality, would not buy again.",2023-08-19
+1863,PROD-7058,242a7c00-212a-4cde-8358-5486d48fbf03,1,,2021-10-04
+1864,PROD-3728,1f5f290c-8678-40ff-826f-7ac9422977fa,2,"Fast delivery, good packaging.",2023-10-09
+1865,PROD-7292,844117a2-6d80-4ff2-b3c1-3c318252738b,2,,2024-06-03
+1866,PROD-6795,ac7dfa6d-3d61-46f5-9279-5b6b96219feb,1,Good value for money.,2025-05-09
+1867,PROD-8735,d3ad7421-f3be-4d49-8696-af861107cd06,2,"Not what I expected, but okay.",2025-06-26
+1868,PROD-4325,a3de986f-53c1-4915-bbbe-0ac18baa0884,4,Excellent quality and fast shipping.,2021-07-16
+1869,PROD-2266,2f54fe5d-9f1a-4796-af0a-504133b36b6f,3,"Not what I expected, but okay.",2021-03-05
+1870,PROD-8078,42a1b7bc-5d03-4fbf-b60e-152e8e095075,2,Excellent quality and fast shipping.,2024-04-02
+1871,PROD-2535,f3405ed3-efca-46fb-8c9b-6492a2da62b0,2,Excellent quality and fast shipping.,2021-05-30
+1872,PROD-3753,bd4700d9-da31-4c59-9a87-07c2f30b4708,2,Decent product for the price.,2024-07-28
+1873,PROD-4115,399a9800-58fb-4dac-b4c2-accad01d3e75,2,,2021-05-17
+1874,PROD-4982,66892ae3-0124-4e74-a73c-9ab69806a65b,1,Love it! Will buy again.,2024-02-08
+1875,PROD-5044,63729323-a3ad-4b91-bed4-bcb9f1ca85d4,2,"Fast delivery, good packaging.",2021-04-04
+1876,PROD-1087,878a1cef-31be-467d-85a6-7b92635d7b9f,1,Product arrived damaged.,2024-05-03
+1877,PROD-1748,3f027ced-bbb5-4461-b92a-d687e5449e9d,4,"Not what I expected, but okay.",2021-03-13
+1878,PROD-7045,56a4faf7-7ab7-4b1e-8715-d9b774a516d6,2,Love it! Will buy again.,2022-12-14
+1879,PROD-1719,997d0f10-9fd0-4bdf-b99e-bb6fb6354d93,2,Good value for money.,2024-09-20
+1880,PROD-4268,cdea0095-ad7b-4bf6-91f1-1cab728ee4d8,4,,2022-10-18
+1881,PROD-8243,c16b49a3-a11a-4add-88b0-57eb9205047c,5,,2024-11-12
+1882,PROD-1939,20079932-410c-4363-885d-b9c5c0ea5683,1,,2021-08-04
+1883,PROD-1468,bd756203-c7fd-4f49-98d8-e4918ddafbd5,1,"Fast delivery, good packaging.",2023-02-10
+1884,PROD-7864,469bd400-296a-44ac-991b-c8caf12bb6a0,2,,2021-12-23
+1885,PROD-4562,26176cef-9b51-4e36-b1f4-81b858f6d3ef,3,Product arrived damaged.,2022-05-04
+1886,PROD-4687,4222ae4d-adf4-44a5-aee3-13a3c76d3701,5,,2023-09-13
+1887,PROD-1716,8b315ecb-6874-4e44-a00f-1fb7b38ab560,1,"Amazing product, exceeded expectations!",2022-08-07
+1888,PROD-7484,561271b5-8f11-469e-b33f-4a052311a019,3,Decent product for the price.,2024-06-21
+1889,PROD-9784,09953f64-23b2-4caa-a27e-eefea10a97a0,4,,2021-04-30
+1890,PROD-5790,31859477-6505-4dba-9707-0527b9ac7930,5,"Fast delivery, good packaging.",2021-01-23
+1891,PROD-2857,23b47caa-561e-45f3-87ab-ed204c2c2b7c,2,Product arrived damaged.,2022-01-17
+1892,PROD-3743,17591f80-d72c-43ee-9b02-5c4cfc32dced,3,"Great product, highly recommend!",2021-04-06
+1893,PROD-4685,10baf2dd-eff6-4577-922e-2a222d11e2b9,5,"Great product, highly recommend!",2025-10-30
+1894,PROD-7909,858b0a10-b36d-4349-9602-059c9951a6fd,2,"Poor quality, would not buy again.",2024-07-08
+1895,PROD-5596,1add5abb-5c37-45bd-8e8e-eeec800d5d4f,1,"Not what I expected, but okay.",2025-09-11
+1896,PROD-7138,8bb414af-99b4-4fd1-aeb5-4efadd04b83c,1,Decent product for the price.,2024-09-26
+1897,PROD-9125,2f276c2e-53dc-4068-ba57-da583d06cc9e,1,"Amazing product, exceeded expectations!",2025-10-30
+1898,PROD-9594,fde3bcd7-1498-4a86-af30-5a4aa0ee9449,2,"Not what I expected, but okay.",2022-06-28
+1899,PROD-4369,51941ee8-f790-4f4e-8389-bb8b6b32e2a3,5,Excellent quality and fast shipping.,2021-10-12
+1900,PROD-8004,1febcd3f-cb01-4e60-8a73-d3a335eadfb0,3,"Not what I expected, but okay.",2024-12-27
+1901,PROD-6854,01928fd4-b311-4ec9-a677-fb1d3615d9cd,2,"Amazing product, exceeded expectations!",2021-10-30
+1902,PROD-3722,bd756203-c7fd-4f49-98d8-e4918ddafbd5,1,"Not what I expected, but okay.",2021-06-30
+1903,PROD-7045,566db090-012b-4355-adb6-c8dff607b324,1,Decent product for the price.,2023-08-16
+1904,PROD-8172,b71aebd3-5d0f-42ad-a327-56f20a9b0c7b,3,"Not what I expected, but okay.",2023-12-20
+1905,PROD-5157,5822700b-3b01-4d26-b52e-c906f8d3f974,2,"Not what I expected, but okay.",2023-03-03
+1906,PROD-6261,4efd8cc6-fa12-44fb-9d2d-16f5c9f6a844,1,Good value for money.,2025-03-15
+1907,PROD-8079,81dc67f6-68b1-44ba-9747-b3236475172a,4,"Fast delivery, good packaging.",2023-11-02
+1908,PROD-7045,273129fe-2030-4e5d-a122-7e13ff482bdd,4,"Fast delivery, good packaging.",2025-06-16
+1909,PROD-1632,7180e668-89f6-4d17-b7a7-9a3729456dd1,5,Decent product for the price.,2025-02-18
+1910,PROD-3128,6939f02d-ee90-4d3f-b1ab-bb20f33a7b73,5,"Great product, highly recommend!",2022-01-03
+1911,PROD-3903,37949dc0-17a9-4dec-aaf1-55871280979c,3,Excellent quality and fast shipping.,2023-11-05
+1912,PROD-3318,1da30313-2cad-47cc-8873-9e2c25047069,3,,2021-12-13
+1913,PROD-9174,ea671a1c-892a-4003-927e-f5d693a59e80,2,,2021-02-02
+1914,PROD-8220,6008d5d1-0b15-4951-8554-7b30c456fe76,1,Love it! Will buy again.,2024-03-20
+1915,PROD-8079,c3d710d7-c55c-446e-8a55-76d1cab774e8,4,,2025-07-11
+1916,PROD-2641,1eceaf65-f28e-415a-b319-b650d06b13f1,3,Excellent quality and fast shipping.,2024-08-05
+1917,PROD-3248,fe42751b-b6db-40b1-a05e-867617697a6a,3,,2021-01-25
+1918,PROD-4805,b4d9de39-be05-423e-a82e-88a7d4701815,2,Good value for money.,2024-05-30
+1919,PROD-2476,666be604-f225-42ce-9d87-50797e56ea0a,1,"Great product, highly recommend!",2024-09-23
+1920,PROD-4098,b6dfa799-ff33-4d30-84bf-095f7d95d119,4,"Amazing product, exceeded expectations!",2025-06-17
+1921,PROD-8140,37949dc0-17a9-4dec-aaf1-55871280979c,5,"Poor quality, would not buy again.",2023-10-25
+1922,PROD-5407,37949dc0-17a9-4dec-aaf1-55871280979c,5,"Poor quality, would not buy again.",2023-04-26
+1923,PROD-8276,f01228c6-5343-4734-a60b-c8af36d77763,4,"Great product, highly recommend!",2022-04-22
+1924,PROD-3512,b8c0989d-54fa-4ca1-848e-aec955cf9f0b,5,"Poor quality, would not buy again.",2023-06-13
+1925,PROD-4608,2e863b73-8855-4ead-af40-4cd66e08c9b9,4,"Great product, highly recommend!",2025-02-11
+1926,PROD-8138,e96ac05d-b012-4f35-81ae-71a6c460bb40,2,"Great product, highly recommend!",2024-08-25
+1927,PROD-3979,01ecb7b6-0df3-4207-b814-d880f83fffb4,3,,2022-08-26
+1928,PROD-9500,c25f6556-6ab0-4b0a-869d-665ab3d5a7e9,3,Product arrived damaged.,2022-04-21
+1929,PROD-5411,6c728012-e04b-4a52-a7da-61ba6dbf0cd7,1,Good value for money.,2023-10-16
+1930,PROD-5407,1f8f6cba-f911-41f9-a922-d3407842830b,4,"Not what I expected, but okay.",2023-07-20
+1931,PROD-5718,5f980b20-ad80-4758-8448-d7bf22ec14f0,4,Excellent quality and fast shipping.,2025-01-24
+1932,PROD-9169,50f58c96-0eb2-4ccf-878a-6137b78bbf81,2,Love it! Will buy again.,2021-02-22
+1933,PROD-1330,bf9471be-bcd1-44b5-8904-ac06f6cff651,5,Excellent quality and fast shipping.,2021-09-25
+1934,PROD-7258,004555a4-052f-458f-a76d-f57b1a81b447,1,Good value for money.,2025-03-19
+1935,PROD-3518,da8d17da-dbed-4c66-a3cf-ad053114b190,2,"Poor quality, would not buy again.",2021-02-26
+1936,PROD-7442,2d91ca84-f500-4b75-bdde-f36f535ab61c,2,Decent product for the price.,2023-12-30
+1937,PROD-9789,c801fd9b-d505-480d-91d7-61d09996f478,5,Love it! Will buy again.,2021-03-22
+1938,PROD-9327,f20f7955-bb7a-4978-98d8-6294cb9492c4,2,"Poor quality, would not buy again.",2021-03-26
+1939,PROD-8961,392f8657-a642-40b1-b64f-dde2bb4318bb,1,Good value for money.,2024-10-13
+1940,PROD-1432,b1a27720-9b7b-416c-ac96-dfd8f89a14c3,3,"Fast delivery, good packaging.",2025-07-01
+1941,PROD-8266,1b831e3c-4a71-4505-82fa-8f8e5506590c,1,"Fast delivery, good packaging.",2021-04-11
+1942,PROD-3979,274bdb37-8804-4b0b-ac6e-bbb46821e084,3,Product arrived damaged.,2022-12-22
+1943,PROD-6202,26176cef-9b51-4e36-b1f4-81b858f6d3ef,4,Love it! Will buy again.,2023-06-12
+1944,PROD-5267,83de9f1c-cf27-49ec-bb60-d8e3782390e3,5,Decent product for the price.,2022-02-04
+1945,PROD-5508,a4dc1975-185f-4550-9b16-26625bef74f9,1,"Not what I expected, but okay.",2025-05-28
+1946,PROD-3198,ac6e29b9-7fe7-470b-98c8-6720bb5f8168,1,"Fast delivery, good packaging.",2025-02-20
+1947,PROD-2638,474e0379-f682-476b-8ba0-2eb889af5441,1,"Poor quality, would not buy again.",2024-07-23
+1948,PROD-7317,dc7a460a-3e4a-4e64-86e9-424cbb48cf42,1,Excellent quality and fast shipping.,2024-01-16
+1949,PROD-6616,137870e3-0f1c-4c46-aec9-334fe0c6916c,1,Love it! Will buy again.,2021-05-08
+1950,PROD-4348,31131a1e-1537-48f3-b902-ede9197bc405,1,,2025-09-26
+1951,PROD-9031,c45642f9-d82c-498a-9107-abe630d6ff42,3,,2023-04-14
+1952,PROD-8053,dfa0fac9-e0fa-4640-b4eb-2fa504592834,4,"Fast delivery, good packaging.",2023-06-19
+1953,PROD-7948,b0f267ea-11aa-45d2-8866-7aab7d1c31fc,1,Love it! Will buy again.,2025-10-29
+1954,PROD-4644,1facda33-ae5c-474f-a3c6-0de97f3aac85,3,Love it! Will buy again.,2023-03-29
+1955,PROD-4098,6efe9959-999d-42a4-9f54-27ea6438ac2d,1,"Fast delivery, good packaging.",2021-03-21
+1956,PROD-7313,9f2894b4-5fbb-4ca5-ad71-09d837c6a87c,1,"Fast delivery, good packaging.",2023-05-15
+1957,PROD-2650,55bb14d6-7783-4e0c-a616-5c4359b6825d,1,"Fast delivery, good packaging.",2023-08-14
+1958,PROD-8973,731178af-c1a5-45c7-8b50-6417251800d7,1,"Not what I expected, but okay.",2021-11-09
+1959,PROD-3087,687a038b-b4c6-4dcd-9caa-932c9e79e0ad,5,"Great product, highly recommend!",2022-05-31
+1960,PROD-3803,7f6aacf0-6998-4237-9e66-5da618e0f706,2,"Poor quality, would not buy again.",2023-07-15
+1961,PROD-3318,92609450-b1b4-42f3-a223-e426e4628df5,2,"Fast delivery, good packaging.",2023-08-01
+1962,PROD-5012,0c17e6e4-a0f4-4ea3-ba46-4c81fa488b7a,3,Excellent quality and fast shipping.,2025-02-01
+1963,PROD-6006,8555a615-b044-4705-af0f-99cb6f109c92,5,"Amazing product, exceeded expectations!",2024-07-26
+1964,PROD-5760,7054be77-c8b7-4456-82c6-762c6efa995a,2,Product arrived damaged.,2022-07-03
+1965,PROD-7218,b036a720-8547-4b1a-9512-e1c369d7fd9a,5,"Fast delivery, good packaging.",2025-05-25
+1966,PROD-7258,5f71fc76-1f4b-4be2-a3d1-c7b0e87cd64b,5,"Fast delivery, good packaging.",2021-12-24
+1967,PROD-3525,0038985a-5a68-4d6f-b1de-37a8740810f9,2,Love it! Will buy again.,2024-05-29
+1968,PROD-9391,534eafbe-883b-4742-9d9d-d1a208aeead3,2,Excellent quality and fast shipping.,2024-07-11
+1969,PROD-5939,4c325cdd-6f6b-46b6-9f8e-ad40e64621ee,4,,2024-07-08
+1970,PROD-5407,dac16205-540a-452e-8575-827ade914ba3,3,"Great product, highly recommend!",2025-07-29
+1971,PROD-9501,f4cdbdfb-800e-408d-835d-4d1d2d7a28b9,5,Product arrived damaged.,2023-04-02
+1972,PROD-1459,687a038b-b4c6-4dcd-9caa-932c9e79e0ad,2,,2024-05-26
+1973,PROD-8652,e5eba112-b2c0-4b73-8fb7-a46c704348b0,3,,2023-02-26
+1974,PROD-7275,71247662-69f2-42fd-9962-74088ef61a01,3,"Poor quality, would not buy again.",2021-10-05
+1975,PROD-2787,8179eaf4-fa22-48c8-81ef-419ca1839c26,2,Love it! Will buy again.,2024-02-16
+1976,PROD-9230,d5b832e2-8ae6-4017-8067-f9ff1f007d96,4,,2024-10-18
+1977,PROD-2146,93578223-120b-472d-a756-5e7e10c23a0c,2,Love it! Will buy again.,2021-06-08
+1978,PROD-1425,dec1eed3-746d-419a-b5c4-a441ef0f63b9,5,Decent product for the price.,2024-09-16
+1979,PROD-2920,ad869918-d3d7-41de-a978-80c9c0c0985a,2,,2021-11-15
+1980,PROD-7931,6e05dcf1-cfbf-4aec-962a-88e5f6c05238,3,Excellent quality and fast shipping.,2025-08-28
+1981,PROD-6089,6cd711b5-ba61-4a91-ac37-921f3869c867,3,"Great product, highly recommend!",2023-03-11
+1982,PROD-1202,a4dc1975-185f-4550-9b16-26625bef74f9,1,Good value for money.,2023-04-22
+1983,PROD-3753,8f67ba59-c8de-4125-be0f-14ee0ec9f675,2,"Poor quality, would not buy again.",2025-05-16
+1984,PROD-3177,0781bc51-6bce-4fcb-985d-53851f908378,3,,2021-09-30
+1985,PROD-1153,4d7e37a2-a635-4c83-bf75-b5483e61d689,4,,2022-02-06
+1986,PROD-3563,b290f646-a08a-4bdd-99b3-1b967865cf1c,3,"Not what I expected, but okay.",2023-05-02
+1987,PROD-2804,c5cae66a-9221-48cd-b547-f21acba3e947,2,,2023-12-18
+1988,PROD-8674,ab156484-ed7d-42a2-a515-ae01379aa5da,2,Excellent quality and fast shipping.,2022-02-04
+1989,PROD-1513,bfad5072-efcc-4462-8fb7-0158f0bb5a35,1,"Poor quality, would not buy again.",2022-07-20
+1990,PROD-2535,7eff7e12-49a4-4be9-aa29-1b8122da7369,3,,2025-01-07
+1991,PROD-1248,bf9471be-bcd1-44b5-8904-ac06f6cff651,3,Excellent quality and fast shipping.,2022-07-09
+1992,PROD-1834,31ff4fbc-f1ea-4881-a709-9c2556068a1a,2,Good value for money.,2021-06-08
+1993,PROD-5864,e90cf9f1-89e3-4aa3-ad2c-6617cb377b27,3,"Poor quality, would not buy again.",2024-03-25
+1994,PROD-4562,8c893240-9332-4f62-837e-15e31aae137f,5,"Amazing product, exceeded expectations!",2023-09-07
+1995,PROD-8350,5f980b20-ad80-4758-8448-d7bf22ec14f0,2,,2025-07-23
+1996,PROD-6283,f846b0ef-b227-4802-94a3-f3d373327f45,5,Product arrived damaged.,2025-01-11
+1997,PROD-6164,c3d710d7-c55c-446e-8a55-76d1cab774e8,3,Decent product for the price.,2022-05-02
+1998,PROD-7588,d81d0032-1ac7-417d-999c-616a21c27fa6,3,Good value for money.,2021-11-27
+1999,PROD-7588,e6de21b3-e36a-4be8-962f-102a46e6cd62,1,Decent product for the price.,2022-07-14
+2000,PROD-2875,c3e3f839-d8e1-4b31-b262-29286113c8fa,5,"Not what I expected, but okay.",2022-05-31

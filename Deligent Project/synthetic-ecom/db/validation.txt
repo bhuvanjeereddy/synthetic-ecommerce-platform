@@ -1,0 +1,171 @@
+# Database Validation Queries
+# Run these after ingestion to verify data integrity
+# Usage: sqlite3 db/ecom.db < db/validation.txt
+
+-- ============================================================================
+-- 1. Row Count Validation (should match CSV row counts)
+-- ============================================================================
+SELECT 'Row Counts' as check_type;
+SELECT 'customers' as table_name, COUNT(*) as row_count FROM customers
+UNION ALL
+SELECT 'products', COUNT(*) FROM products
+UNION ALL
+SELECT 'orders', COUNT(*) FROM orders
+UNION ALL
+SELECT 'order_items', COUNT(*) FROM order_items
+UNION ALL
+SELECT 'reviews', COUNT(*) FROM reviews;
+
+-- Expected: customers=1000, products=500, orders=3000, order_items~6005, reviews=2000
+
+-- ============================================================================
+-- 2. Foreign Key Integrity Check - Orders to Customers
+-- ============================================================================
+SELECT 'FK Check: Orders -> Customers' as check_type;
+SELECT COUNT(*) as orphaned_orders
+FROM orders o
+LEFT JOIN customers c ON o.customer_id = c.customer_id
+WHERE c.customer_id IS NULL;
+-- Expected: 0
+
+-- ============================================================================
+-- 3. Foreign Key Integrity Check - Order Items to Orders
+-- ============================================================================
+SELECT 'FK Check: Order Items -> Orders' as check_type;
+SELECT COUNT(*) as orphaned_order_items
+FROM order_items oi
+LEFT JOIN orders o ON oi.order_id = o.order_id
+WHERE o.order_id IS NULL;
+-- Expected: 0
+
+-- ============================================================================
+-- 4. Foreign Key Integrity Check - Order Items to Products
+-- ============================================================================
+SELECT 'FK Check: Order Items -> Products' as check_type;
+SELECT COUNT(*) as orphaned_order_items
+FROM order_items oi
+LEFT JOIN products p ON oi.product_id = p.product_id
+WHERE p.product_id IS NULL;
+-- Expected: 0
+
+-- ============================================================================
+-- 5. Foreign Key Integrity Check - Reviews to Products
+-- ============================================================================
+SELECT 'FK Check: Reviews -> Products' as check_type;
+SELECT COUNT(*) as orphaned_reviews
+FROM reviews r
+LEFT JOIN products p ON r.product_id = p.product_id
+WHERE p.product_id IS NULL;
+-- Expected: 0
+
+-- ============================================================================
+-- 6. Foreign Key Integrity Check - Reviews to Customers
+-- ============================================================================
+SELECT 'FK Check: Reviews -> Customers' as check_type;
+SELECT COUNT(*) as orphaned_reviews
+FROM reviews r
+LEFT JOIN customers c ON r.customer_id = c.customer_id
+WHERE c.customer_id IS NULL;
+-- Expected: 0
+
+-- ============================================================================
+-- 7. Order Total Amount Validation (sum of order_items should match orders.total_amount within 0.01)
+-- ============================================================================
+SELECT 'Order Total Amount Validation' as check_type;
+SELECT 
+    COUNT(*) as total_orders,
+    SUM(CASE WHEN ABS(o.total_amount - item_totals.sum_line_total) > 0.01 THEN 1 ELSE 0 END) as mismatched_orders,
+    MAX(ABS(o.total_amount - item_totals.sum_line_total)) as max_difference
+FROM orders o
+JOIN (
+    SELECT order_id, SUM(line_total) as sum_line_total
+    FROM order_items
+    GROUP BY order_id
+) item_totals ON o.order_id = item_totals.order_id;
+-- Expected: mismatched_orders = 0, max_difference <= 0.01
+
+-- ============================================================================
+-- 8. Sanity Check: Top 5 Customers by Order Count
+-- ============================================================================
+SELECT 'Top 5 Customers by Order Count' as check_type;
+SELECT 
+    c.customer_id,
+    c.first_name || ' ' || c.last_name as customer_name,
+    c.country,
+    COUNT(o.order_id) as order_count,
+    SUM(o.total_amount) as total_spent
+FROM customers c
+JOIN orders o ON c.customer_id = o.customer_id
+GROUP BY c.customer_id, c.first_name, c.last_name, c.country
+ORDER BY order_count DESC
+LIMIT 5;
+
+-- ============================================================================
+-- 9. Sanity Check: Top 5 Products by Sales Volume
+-- ============================================================================
+SELECT 'Top 5 Products by Sales Volume' as check_type;
+SELECT 
+    p.product_id,
+    p.name,
+    p.category,
+    SUM(oi.quantity) as total_quantity_sold,
+    SUM(oi.line_total) as total_revenue
+FROM products p
+JOIN order_items oi ON p.product_id = oi.product_id
+GROUP BY p.product_id, p.name, p.category
+ORDER BY total_quantity_sold DESC
+LIMIT 5;
+
+-- ============================================================================
+-- 10. Sanity Check: Order Status Distribution
+-- ============================================================================
+SELECT 'Order Status Distribution' as check_type;
+SELECT 
+    status,
+    COUNT(*) as order_count,
+    ROUND(COUNT(*) * 100.0 / (SELECT COUNT(*) FROM orders), 2) as percentage
+FROM orders
+GROUP BY status
+ORDER BY order_count DESC;
+
+-- ============================================================================
+-- 11. Sanity Check: Average Order Value by Country
+-- ============================================================================
+SELECT 'Average Order Value by Country' as check_type;
+SELECT 
+    c.country,
+    COUNT(DISTINCT o.order_id) as order_count,
+    ROUND(AVG(o.total_amount), 2) as avg_order_value,
+    ROUND(SUM(o.total_amount), 2) as total_revenue
+FROM customers c
+JOIN orders o ON c.customer_id = o.customer_id
+GROUP BY c.country
+ORDER BY total_revenue DESC
+LIMIT 5;
+
+-- ============================================================================
+-- 12. Sanity Check: Product Category Revenue
+-- ============================================================================
+SELECT 'Product Category Revenue' as check_type;
+SELECT 
+    p.category,
+    COUNT(DISTINCT p.product_id) as product_count,
+    COUNT(oi.order_item_id) as items_sold,
+    ROUND(SUM(oi.line_total), 2) as total_revenue
+FROM products p
+JOIN order_items oi ON p.product_id = oi.product_id
+GROUP BY p.category
+ORDER BY total_revenue DESC;
+
+-- ============================================================================
+-- 13. Sanity Check: Review Rating Distribution
+-- ============================================================================
+SELECT 'Review Rating Distribution' as check_type;
+SELECT 
+    rating,
+    COUNT(*) as review_count,
+    ROUND(COUNT(*) * 100.0 / (SELECT COUNT(*) FROM reviews), 2) as percentage
+FROM reviews
+GROUP BY rating
+ORDER BY rating DESC;
+

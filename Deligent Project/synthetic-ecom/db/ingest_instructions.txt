@@ -1,0 +1,143 @@
+# Database Ingestion Instructions
+# Database: ecom.db
+# Location: db/ecom.db
+
+# ============================================================================
+# OPTION 1: Using sqlite3 CLI
+# ============================================================================
+
+# Step 1: Create database and schema
+sqlite3 db/ecom.db < db/schema.sql
+
+# Step 2: Import CSV files in dependency order (using transactions)
+sqlite3 db/ecom.db <<EOF
+.mode csv
+.headers on
+BEGIN TRANSACTION;
+.import --skip 1 ../data/customers.csv customers
+COMMIT;
+EOF
+
+sqlite3 db/ecom.db <<EOF
+.mode csv
+.headers on
+BEGIN TRANSACTION;
+.import --skip 1 ../data/products.csv products
+COMMIT;
+EOF
+
+sqlite3 db/ecom.db <<EOF
+.mode csv
+.headers on
+BEGIN TRANSACTION;
+.import --skip 1 ../data/orders.csv orders
+COMMIT;
+EOF
+
+sqlite3 db/ecom.db <<EOF
+.mode csv
+.headers on
+BEGIN TRANSACTION;
+.import --skip 1 ../data/order_items.csv order_items
+COMMIT;
+EOF
+
+sqlite3 db/ecom.db <<EOF
+.mode csv
+.headers on
+BEGIN TRANSACTION;
+.import --skip 1 ../data/reviews.csv reviews
+COMMIT;
+EOF
+
+# Step 3: Verification queries
+sqlite3 db/ecom.db "SELECT COUNT(*) as customer_count FROM customers;"
+sqlite3 db/ecom.db "SELECT COUNT(*) as product_count FROM products;"
+sqlite3 db/ecom.db "SELECT COUNT(*) as order_count FROM orders;"
+sqlite3 db/ecom.db "SELECT COUNT(*) as order_item_count FROM order_items;"
+sqlite3 db/ecom.db "SELECT COUNT(*) as review_count FROM reviews;"
+
+
+# ============================================================================
+# OPTION 2: Using Python with pandas
+# ============================================================================
+
+# Create a Python script: db/ingest.py
+# Then run: python3 db/ingest.py
+
+# Alternatively, one-liner approach (run from project root):
+python3 -c "
+import sqlite3
+import pandas as pd
+from pathlib import Path
+
+# Create database
+conn = sqlite3.connect('db/ecom.db')
+cursor = conn.cursor()
+
+# Read and execute schema
+with open('db/schema.sql', 'r') as f:
+    schema = f.read()
+    cursor.executescript(schema)
+
+# Import CSVs in order
+tables = [
+    ('data/customers.csv', 'customers'),
+    ('data/products.csv', 'products'),
+    ('data/orders.csv', 'orders'),
+    ('data/order_items.csv', 'order_items'),
+    ('data/reviews.csv', 'reviews')
+]
+
+for csv_file, table_name in tables:
+    print(f'Importing {csv_file} into {table_name}...')
+    df = pd.read_csv(csv_file)
+    df.to_sql(table_name, conn, if_exists='append', index=False)
+    print(f'  Imported {len(df)} rows')
+
+conn.commit()
+conn.close()
+print('Ingestion complete!')
+"
+
+# Verification queries (Python)
+python3 -c "
+import sqlite3
+conn = sqlite3.connect('db/ecom.db')
+for table in ['customers', 'products', 'orders', 'order_items', 'reviews']:
+    count = conn.execute(f'SELECT COUNT(*) FROM {table}').fetchone()[0]
+    print(f'{table}: {count} rows')
+conn.close()
+"
+
+
+# ============================================================================
+# RECOMMENDED: Use the Python script approach
+# ============================================================================
+
+# From project root directory:
+cd /Users/govardhanreddy/Desktop/Deligent\ Project/synthetic-ecom
+python3 -c "
+import sqlite3
+import pandas as pd
+
+conn = sqlite3.connect('db/ecom.db')
+cursor = conn.cursor()
+
+# Execute schema
+with open('db/schema.sql', 'r') as f:
+    cursor.executescript(f.read())
+
+# Import data
+for csv, table in [('data/customers.csv', 'customers'), ('data/products.csv', 'products'), 
+                   ('data/orders.csv', 'orders'), ('data/order_items.csv', 'order_items'),
+                   ('data/reviews.csv', 'reviews')]:
+    df = pd.read_csv(csv)
+    df.to_sql(table, conn, if_exists='append', index=False)
+    print(f'{table}: {len(df)} rows imported')
+
+conn.commit()
+conn.close()
+print('Done!')
+"
+

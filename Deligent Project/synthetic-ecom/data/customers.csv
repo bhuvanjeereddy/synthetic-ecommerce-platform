@@ -1,0 +1,1001 @@
+customer_id,first_name,last_name,email,signup_date,country,loyalty_tier,dob,is_active
+f2ac3c43-ad6d-41f3-8ec8-64b076a92605,Patricia,Smith,customer671487@example.com,2023-01-31,Australia,bronze,1959-03-13,true
+6344ab35-2116-4935-b003-f4fbb01e78c6,Susan,Johnson,customer620176@example.com,2020-05-02,United Kingdom,bronze,1995-05-04,true
+76b48c7b-dcca-48a6-900b-8fabeda8f5c3,Christopher,Jackson,customer751800@example.com,2024-09-14,Australia,silver,1974-12-16,true
+6027895f-95ff-43bf-a744-f3634d8b4d9a,Betty,Garcia,customer796667@example.com,2024-09-27,France,bronze,1969-04-26,false
+1de192ae-c27f-4691-a640-c93fdb06d19a,John,Wilson,customer108175@example.com,2021-01-31,France,gold,2004-02-29,true
+421ee87c-b016-47ad-840b-cbfdf07e0ced,Joseph,Jackson,customer766179@example.com,2021-05-26,Japan,bronze,1976-04-20,false
+42a1b7bc-5d03-4fbf-b60e-152e8e095075,Michael,Williams,customer606397@example.com,2020-07-06,Australia,gold,1957-02-27,true
+e96ac05d-b012-4f35-81ae-71a6c460bb40,William,Thomas,customer399591@example.com,2024-02-03,Canada,bronze,1968-10-18,true
+8434311a-74ec-4c44-bcfc-9fa55d9fe551,Christopher,Garcia,customer639720@example.com,2022-09-29,Canada,silver,1974-03-21,true
+edd225c7-d6b3-4cdb-b2bb-0f7ea6d2cb31,David,Johnson,customer718870@example.com,2022-07-27,United States,gold,1985-12-28,true
+23fdad37-e137-47b1-8a4b-d9ad32e46c96,Charles,Hernandez,customer958492@example.com,2022-05-20,India,bronze,1991-03-02,true
+004555a4-052f-458f-a76d-f57b1a81b447,Lisa,Jackson,customer259607@example.com,2022-12-12,Mexico,silver,2002-05-09,true
+36f485b4-efcf-438b-a317-283498e0ba3a,Thomas,Taylor,customer146051@example.com,2021-01-07,United States,gold,1963-09-18,false
+e16657f2-63e1-4829-8d64-97fbe10981f7,John,Wilson,customer626380@example.com,2024-04-12,Mexico,platinum,1997-06-21,true
+20079932-410c-4363-885d-b9c5c0ea5683,Lisa,Brown,customer714328@example.com,2022-12-28,France,bronze,1989-01-02,true
+ef6c32f0-d8b2-494f-b864-00493e021386,Mark,Rodriguez,customer758168@example.com,2025-08-12,Canada,silver,1959-07-19,false
+dac16205-540a-452e-8575-827ade914ba3,Christopher,Moore,customer883554@example.com,2022-03-25,Canada,bronze,1964-06-29,true
+9f5cc8ea-b51e-472b-b86c-a2e4b51f8eea,David,Taylor,customer629038@example.com,2020-03-20,United Kingdom,platinum,1977-08-03,true
+e41fed05-b234-464c-bb48-e826ae88c403,Charles,Williams,customer921659@example.com,2020-12-16,India,gold,1997-10-16,true
+7999dcf0-8155-4509-a233-fa472fb70b2c,Jessica,Jackson,customer692798@example.com,2021-11-07,Germany,silver,2004-06-02,true
+4b67b74b-9ce8-4343-9dda-53b1f76a21e2,Sarah,Miller,customer975036@example.com,2023-06-30,Japan,platinum,1983-07-03,false
+4d38c267-b0d0-42e9-ad2f-5c66e1564c8c,Linda,Davis,customer127882@example.com,2020-09-19,France,bronze,1999-09-11,true
+d645f3d4-4d1b-46b9-87eb-a9da0349c723,John,Johnson,customer8540@example.com,2022-07-26,United Kingdom,platinum,1979-08-24,true
+09fee7ff-f1a1-48ac-95bf-7367e4e79c65,William,Taylor,customer250565@example.com,2022-05-27,Brazil,bronze,2001-03-25,true
+6f62da90-81b2-4288-ba90-ed2995503b5e,Jessica,Anderson,customer823733@example.com,2022-02-18,United Kingdom,bronze,1988-09-02,false
+6e314bf2-b311-44fe-9b7f-c0c01d5491f6,Margaret,Johnson,customer490710@example.com,2021-02-07,United States,silver,1980-06-10,true
+216fd99e-156f-4e89-bf0f-86cd838f6b50,Michael,Miller,customer261735@example.com,2025-01-11,Canada,silver,1974-12-28,true
+85416226-800b-4348-9131-8c7c6acced81,Betty,Jackson,customer465656@example.com,2021-02-05,United States,silver,1998-07-01,true
+a3de986f-53c1-4915-bbbe-0ac18baa0884,Matthew,Davis,customer972366@example.com,2021-11-12,Japan,silver,1969-03-06,true
+1ce075a5-d647-4eff-915f-adda98bd36c2,Richard,Smith,customer173634@example.com,2024-05-18,Germany,platinum,1990-10-27,false
+7a56bfcc-93db-4fd4-b381-96a34b3e78b8,Michael,Martinez,customer163316@example.com,2022-06-10,United States,silver,1998-08-23,true
+c801fd9b-d505-480d-91d7-61d09996f478,Mary,Johnson,customer329838@example.com,2025-05-06,Brazil,platinum,1997-08-25,true
+ede181d0-743d-46f9-81df-1c252f8d8687,Jennifer,Williams,customer893697@example.com,2020-10-05,Australia,silver,2001-02-09,true
+b8fc4981-0690-4b17-8417-27ae50531367,John,Anderson,customer650468@example.com,2025-11-11,France,platinum,1968-04-29,false
+75341989-c6b1-433a-b395-52db0bb7df91,William,Wilson,customer251280@example.com,2021-06-20,Germany,silver,1956-07-05,true
+b3a9485f-2efd-4808-834d-06035c9b0e18,Charles,Brown,customer652332@example.com,2020-10-27,Brazil,bronze,1973-10-17,false
+4568ac5c-1429-41b3-80db-6c87db38c11a,John,Davis,customer924653@example.com,2024-02-22,Germany,bronze,1998-09-26,true
+c1a1b77c-343e-42be-aa7b-2f3b531e5147,Anthony,Jackson,customer701305@example.com,2023-05-11,United Kingdom,platinum,1962-01-18,true
+f3e730c3-48bd-4ef9-b53a-589198d4e00c,Sarah,Jones,customer779480@example.com,2023-01-20,Germany,silver,1980-10-05,false
+46c2695c-3deb-4c0d-9c25-a934aa5b2bb7,Jessica,Rodriguez,customer530959@example.com,2020-07-27,United Kingdom,silver,1974-10-28,true
+517b7bf8-d6a2-4008-9e56-19a2f0d4bcda,Matthew,Jones,customer350759@example.com,2022-12-08,Canada,gold,1999-06-30,true
+f9532bb2-ba7b-4799-ba91-86c6360221de,John,Jones,customer118308@example.com,2020-05-27,France,silver,1963-04-15,true
+1487836d-5e8a-4292-83bc-e0c3a18f1015,Barbara,Johnson,customer324232@example.com,2024-01-05,Australia,silver,1959-03-23,false
+8f6e0406-75bd-4bb6-88b7-4d4f6e7587e8,Lisa,Jones,customer651810@example.com,2022-08-27,Canada,platinum,1965-11-19,true
+5529866c-0145-4f03-bdbf-29e14cfc61a7,Lisa,Hernandez,customer189073@example.com,2024-08-13,Australia,bronze,1959-09-13,true
+bae7570e-06b9-4af1-bde2-b4b76d6cd9a1,Jessica,Davis,customer901300@example.com,2022-03-28,India,bronze,1970-06-02,true
+cb3ac72a-72f2-4969-b76a-2fa0946fbf36,David,Rodriguez,customer418821@example.com,2020-10-11,Germany,bronze,1995-09-14,false
+5a0c1f2e-2b74-427c-b8a0-df59fb3f6464,James,Brown,customer985861@example.com,2022-12-05,Canada,silver,1973-10-25,true
+9e41689b-2001-466b-a47b-e99d08e9a23a,Susan,Lopez,customer626550@example.com,2023-07-08,Japan,silver,1995-11-19,true
+8fd96168-6c73-41e6-adad-a359064591ed,Mary,Anderson,customer268095@example.com,2020-01-07,Brazil,platinum,1998-04-22,true
+7d2afa2d-d4d7-414f-a5f0-f36d9eb386f1,Susan,Williams,customer382913@example.com,2023-09-14,Mexico,bronze,1961-03-07,false
+2f98b290-9e26-4dd8-a777-ef0c94164603,Elizabeth,Anderson,customer532756@example.com,2023-08-29,Japan,silver,1999-09-27,false
+2fa540d2-5600-4fae-b8c0-4f95e4aaf712,Richard,Garcia,customer698229@example.com,2023-05-17,Japan,silver,1950-01-14,true
+d33dc0d8-57e7-42f7-9074-0cd1298b1167,Betty,Martin,customer451770@example.com,2023-08-12,India,silver,1969-03-04,true
+55db3064-078d-4e24-bc51-adb1a49cdc2e,John,Martinez,customer691855@example.com,2025-10-12,Mexico,bronze,1971-01-27,true
+dd708012-9521-4194-9608-62f2fac9df35,Michael,Jones,customer846742@example.com,2020-04-10,United States,bronze,1992-08-17,true
+ead112d0-d43b-435d-aaa8-18668d95ec77,Susan,Martin,customer478538@example.com,2022-03-07,Japan,silver,1971-11-21,true
+943cda3b-653d-405c-a037-1dd8aafea4f5,Matthew,Brown,customer937021@example.com,2024-10-07,Australia,bronze,1996-06-20,true
+7f0ee2b7-c0a6-40d4-a200-9f964edaf75d,Margaret,Brown,customer963037@example.com,2025-02-12,Canada,gold,1997-08-26,false
+a5bb75b4-114a-47a2-9b87-5e50d187f5e5,Matthew,Thomas,customer997188@example.com,2025-08-29,Japan,gold,1999-02-25,true
+0781bc51-6bce-4fcb-985d-53851f908378,Margaret,Taylor,customer780779@example.com,2025-01-17,Germany,gold,1974-11-17,false
+1c2e0312-7f26-414f-93db-75217165b62c,Linda,Rodriguez,customer658193@example.com,2024-12-06,United Kingdom,gold,1971-01-14,false
+ba833149-05cf-44ee-9349-75d320b7c663,Sarah,Williams,customer937406@example.com,2021-07-20,Canada,bronze,1963-09-17,true
+85af5d7f-b41e-48b7-b452-0549468ca25c,Susan,Hernandez,customer436020@example.com,2025-03-23,Japan,bronze,1987-09-11,true
+459cd90a-6bad-4e72-b911-cc3c60244d2e,Mark,Martin,customer899348@example.com,2024-04-07,India,bronze,1981-07-23,false
+437dff1a-baa9-4df6-ad7f-c0a0b8691797,Mark,Anderson,customer895905@example.com,2022-06-22,India,bronze,1989-02-06,false
+416a0aab-4e7c-4a0b-93f8-c5cf089ae61d,Nancy,Wilson,customer353457@example.com,2021-11-07,India,platinum,2005-10-29,false
+fe1891d1-9f91-4e26-a7be-e7f7787750f8,Charles,Smith,customer621644@example.com,2020-12-09,Japan,bronze,1991-06-03,false
+51920a68-5c7b-41f8-8a55-af9476263149,David,Miller,customer398519@example.com,2025-02-05,France,bronze,1984-01-06,false
+d96f3013-7316-4df2-a9e5-d5bf9d83556a,Anthony,Williams,customer265525@example.com,2025-04-10,United States,gold,1954-09-03,false
+2057fc6d-b27a-4d0c-ab5b-1ad7411065ab,Christopher,Williams,customer236113@example.com,2020-06-13,United States,platinum,1967-11-20,true
+f38ec237-f9f0-461f-91b0-effe122355bf,Robert,Taylor,customer251132@example.com,2021-04-13,Mexico,platinum,1991-09-21,false
+96bf9b9d-f2b3-4adb-b2f6-ce571e62eb33,Karen,Lee,customer176939@example.com,2021-04-14,Canada,platinum,1959-09-13,false
+e2dea711-b606-4333-8c83-acb325786ba9,Nancy,Wilson,customer604766@example.com,2024-06-12,Australia,bronze,1971-10-15,false
+b0e60bbd-15f2-435d-9a0e-c159f44a99cd,Nancy,Lee,customer892597@example.com,2021-05-10,Mexico,gold,1981-02-24,false
+04f1eea4-bb6c-4cd7-9270-1fb18abc4bd9,Thomas,Hernandez,customer73306@example.com,2020-02-21,Japan,gold,1959-06-21,false
+f9cef018-2ec1-4873-a1e8-7844ccfcbf1c,Mark,Thomas,customer667459@example.com,2021-09-18,Japan,bronze,1996-10-22,false
+15551434-d566-4211-be30-6dbfc8cb8806,Betty,Jackson,customer646830@example.com,2025-06-03,India,silver,2003-02-26,true
+ce99599c-8291-4d19-a3b6-84b59f1bca30,Sandra,Williams,customer872084@example.com,2023-02-16,India,bronze,1991-09-10,false
+1b831e3c-4a71-4505-82fa-8f8e5506590c,James,Taylor,customer353737@example.com,2023-08-24,Canada,silver,1981-10-31,false
+e7fbe752-05d5-436b-91f5-3d961a0552d3,Mark,Lee,customer294243@example.com,2023-02-05,Brazil,bronze,1967-02-21,true
+c3f7db76-fe5f-430d-ad2c-10810a43df0b,Susan,Taylor,customer756053@example.com,2022-09-11,India,silver,1994-01-13,true
+f846b0ef-b227-4802-94a3-f3d373327f45,Elizabeth,Davis,customer98573@example.com,2024-07-14,Australia,bronze,2002-03-05,false
+18d9646a-c737-4a2c-bf12-f82b87e03dff,Lisa,Jackson,customer447173@example.com,2023-09-16,France,gold,1974-04-22,true
+ecde32e1-5b9e-4e89-a917-2fe7bda1dbd0,Lisa,Miller,customer127516@example.com,2023-07-16,United Kingdom,gold,1966-08-11,false
+3227d7ec-3025-45d3-a753-7537be42ffff,Lisa,Martin,customer290930@example.com,2023-03-05,United Kingdom,gold,1976-07-30,true
+85cfb88a-835a-4a4d-8314-cc62e89cf4c5,James,Jackson,customer317950@example.com,2021-06-02,Germany,bronze,1954-11-22,true
+58f6d999-b38d-4147-a1a8-f23375847620,Margaret,Taylor,customer669854@example.com,2021-02-24,United States,silver,1992-02-11,false
+0f0c4645-f48e-4ddb-8e6d-1d522216f03b,Mary,Rodriguez,customer194319@example.com,2025-05-10,United Kingdom,gold,1985-12-13,true
+8fbd36df-498e-4e00-9c4b-da5bcd716c40,Robert,Martin,customer160097@example.com,2023-05-29,United Kingdom,platinum,1960-08-17,false
+f46043ed-b475-46c1-b8d7-5238a3cc07df,Karen,Lee,customer636770@example.com,2022-07-13,Brazil,bronze,1989-09-20,false
+cb898239-073b-4197-8f6b-b2cb06aa42dc,Charles,Lee,customer321214@example.com,2020-09-03,Mexico,platinum,1958-11-26,true
+c5f75995-01f2-464a-b545-fcb84df8c913,Michael,Rodriguez,customer656900@example.com,2020-11-28,Canada,bronze,1999-07-10,true
+7fb02330-9a7b-4ee1-af48-479188abbd17,Susan,Thomas,customer3805@example.com,2025-04-08,Germany,bronze,1975-11-06,false
+4d7e37a2-a635-4c83-bf75-b5483e61d689,Nancy,Davis,customer75637@example.com,2022-12-19,Mexico,silver,1967-10-01,true
+ba737ff0-463e-498f-97cc-45ee8f502016,Robert,Rodriguez,customer680094@example.com,2021-08-05,United Kingdom,bronze,1977-08-06,false
+5af9a86c-f776-4b03-b31a-a1781dde7055,Patricia,Thomas,customer461485@example.com,2023-05-30,Japan,platinum,1994-11-25,false
+cea1c70f-3983-4d77-a012-685edd46dabd,Karen,Johnson,customer85349@example.com,2024-11-04,France,silver,1952-04-27,true
+c8a18e34-8aab-4b4c-b867-3bbcb9882f00,Anthony,Martin,customer708053@example.com,2020-03-25,Germany,silver,1965-09-19,false
+8268c308-cf2a-46aa-acc0-a22dda268eab,William,Garcia,customer961571@example.com,2024-11-20,India,platinum,1992-03-02,false
+f0199573-2696-4416-8efc-23223ae0d535,Nancy,Brown,customer337653@example.com,2021-10-20,France,silver,1994-06-14,false
+f3405ed3-efca-46fb-8c9b-6492a2da62b0,Matthew,Jackson,customer854085@example.com,2020-05-30,India,bronze,1972-08-23,false
+b818ad47-7070-49f8-a4cf-a4f60b3f9ac8,Thomas,Smith,customer907924@example.com,2025-03-07,Japan,bronze,1996-07-06,false
+669254f7-197a-4b01-9713-2a107c9dbf50,Joseph,Johnson,customer656788@example.com,2022-04-13,Germany,silver,1975-11-04,false
+f94331ae-0fd4-4023-a59f-c6934f677944,James,Lee,customer128324@example.com,2022-09-07,Canada,bronze,1951-03-25,true
+97e418bd-5245-42eb-ab3c-be927b691dba,Anthony,Brown,customer236615@example.com,2025-03-05,United Kingdom,silver,1963-10-25,false
+d3f69262-a900-482b-9650-8a5827299e18,Daniel,Rodriguez,customer534590@example.com,2024-08-28,India,platinum,1971-11-13,true
+e90cf9f1-89e3-4aa3-ad2c-6617cb377b27,Michael,Lee,customer403219@example.com,2025-09-12,Canada,gold,1974-10-14,false
+eb8cc7de-3111-417b-9cd9-9b09605e4b4e,Sandra,Moore,customer357385@example.com,2022-12-30,United States,bronze,1976-10-14,false
+8439c7b2-e84a-4c1b-9047-cfaf6f819249,Robert,Thomas,customer908291@example.com,2025-06-06,France,bronze,1998-10-03,false
+573afc74-c297-4a28-a394-2db906371398,Michael,Davis,customer912843@example.com,2024-04-17,Australia,gold,1986-11-08,true
+03fa1f03-a631-485e-9156-2658eb9b4643,Jessica,Wilson,customer781879@example.com,2024-04-30,Canada,silver,1953-04-28,false
+d92ba304-479f-4252-a2fc-d542ed58c99a,Patricia,Thomas,customer912946@example.com,2021-02-12,Brazil,platinum,1951-05-18,false
+273129fe-2030-4e5d-a122-7e13ff482bdd,Christopher,Jones,customer914239@example.com,2020-11-02,India,gold,1973-10-11,false
+34e1c7c9-52e8-463c-9316-134fae0c8d4b,John,Hernandez,customer682403@example.com,2024-04-05,France,silver,1993-10-11,true
+fd644c74-b333-43d6-8fc7-c948620e2035,John,Davis,customer648453@example.com,2023-03-23,Australia,gold,1988-12-07,true
+8b315ecb-6874-4e44-a00f-1fb7b38ab560,Jennifer,Martinez,customer466230@example.com,2020-04-28,United States,bronze,1955-01-13,false
+5fc170b6-a81d-4fe6-aa8f-2777f2a5b105,Robert,Davis,customer452607@example.com,2024-08-14,Mexico,silver,1966-02-26,true
+09953f64-23b2-4caa-a27e-eefea10a97a0,Margaret,Wilson,customer640098@example.com,2022-09-13,India,platinum,1962-11-03,false
+e383f025-b62d-42a0-9340-03f37cf7888f,William,Smith,customer482894@example.com,2025-03-20,Germany,silver,1964-03-04,true
+bf9471be-bcd1-44b5-8904-ac06f6cff651,Barbara,Martin,customer992151@example.com,2023-05-10,Japan,silver,1990-12-26,true
+ff76d394-973f-4ea2-b20d-c8d2feb5e1eb,Margaret,Taylor,customer404380@example.com,2021-03-12,Australia,bronze,1982-03-16,false
+c192916c-94ac-4e3e-b844-df17181a2287,Anthony,Wilson,customer24005@example.com,2023-01-29,United States,silver,1954-05-27,false
+036b75e2-5a1e-4ad5-9a2d-861b3f92d513,Mark,Martinez,customer874294@example.com,2022-07-31,Mexico,gold,1969-08-25,false
+864cf41b-5b74-4110-ae84-436ff2a380d9,Matthew,Jones,customer711687@example.com,2021-02-01,United States,bronze,1989-07-19,true
+401598e7-6a7d-436c-a6aa-011ecc56b1b6,Lisa,Jones,customer383584@example.com,2021-01-04,Germany,bronze,1987-04-12,true
+0dbcd892-854e-48d8-be16-06d560e9bdcf,Sarah,Lopez,customer825718@example.com,2025-08-17,Germany,gold,1973-01-20,false
+791982f1-beaf-4526-b5e7-57c29a3cb2b3,Elizabeth,Hernandez,customer846664@example.com,2021-04-16,India,platinum,1962-08-18,true
+754fb1a2-958b-489c-b4ea-b76e7f3b8518,Nancy,Wilson,customer902922@example.com,2024-02-07,United Kingdom,gold,1951-04-02,true
+16ce4965-cec2-4384-ab35-02b53627c667,Barbara,Rodriguez,customer477877@example.com,2024-04-09,France,bronze,1970-12-23,false
+813b8afb-7641-42d3-b8c0-a18e47013f55,Karen,Davis,customer960715@example.com,2020-09-15,India,platinum,1977-02-10,true
+781b2f8e-5d89-42bd-b85d-1212161ff777,Mary,Johnson,customer147566@example.com,2023-05-31,India,bronze,1971-01-24,true
+285ed641-6d83-4506-bcca-780047bda47b,Joseph,Lopez,customer408524@example.com,2024-09-12,Mexico,gold,1963-11-12,true
+db36d08f-a55c-4795-bf6b-f38db8e42b71,Jessica,Lee,customer875190@example.com,2024-07-29,Germany,bronze,1983-03-30,false
+f1345699-817f-40a6-9f36-d0888ab2610d,Linda,Lopez,customer997729@example.com,2021-02-10,France,silver,1982-03-07,true
+1d3784bd-edb6-4b17-82bd-6ed257cf93cf,Michael,Brown,customer290282@example.com,2025-02-05,United Kingdom,silver,2003-07-29,true
+23b47caa-561e-45f3-87ab-ed204c2c2b7c,David,Davis,customer826013@example.com,2021-05-30,Mexico,bronze,1999-09-21,true
+c89b0e76-d000-4938-b8e4-8eb5f6bfae3b,Margaret,Davis,customer853547@example.com,2023-09-07,Canada,gold,2003-06-21,true
+6939f02d-ee90-4d3f-b1ab-bb20f33a7b73,Robert,Jones,customer901104@example.com,2022-10-23,Canada,bronze,1952-04-24,false
+58e20929-e446-4016-9445-ef4b751c6abd,Betty,Davis,customer829358@example.com,2023-08-19,United States,bronze,1954-09-14,false
+50f58c96-0eb2-4ccf-878a-6137b78bbf81,Patricia,Williams,customer552640@example.com,2025-05-04,India,gold,1996-01-17,false
+f0fd7e13-cf78-41d5-8c3b-fda3e266a19f,Linda,Lee,customer529313@example.com,2020-06-26,Brazil,bronze,1952-10-17,true
+b37555cd-0022-4a5b-ad3a-5376e5df584e,Margaret,Wilson,customer503248@example.com,2024-10-12,United Kingdom,silver,1989-10-17,true
+308825dc-5e5b-450c-ac79-a950236ee880,David,Lee,customer85714@example.com,2021-08-30,United Kingdom,bronze,2002-07-08,false
+2b514d56-82f8-4fa6-976f-5fa9a3c973d5,Karen,Moore,customer400407@example.com,2023-04-22,India,silver,1988-08-05,true
+52cb7f2a-c025-4a7f-a5a4-6ab81e501517,Patricia,Jackson,customer736869@example.com,2022-05-30,Japan,silver,1970-07-02,false
+9e803fd0-a122-49ec-bc94-f5174cd745d1,Susan,Brown,customer419098@example.com,2023-07-04,Japan,bronze,1972-11-13,true
+b82327b3-c333-4aa9-8dab-db4931f54590,Sandra,Taylor,customer721184@example.com,2020-10-01,United Kingdom,gold,1958-05-13,false
+edc9cb25-5dad-48b5-9653-37270057a9c9,Robert,Jackson,customer852201@example.com,2020-09-02,Mexico,platinum,2000-05-23,true
+fbffc00b-909e-4233-80a9-20da89e32288,Barbara,Anderson,customer431764@example.com,2020-07-29,Germany,silver,1981-07-19,true
+162d3ee0-33a6-41dd-b3da-7b5dd10b2196,Nancy,Taylor,customer163246@example.com,2022-07-07,United Kingdom,bronze,1999-11-27,false
+c166627e-123c-422e-9892-eb4735b42296,Linda,Anderson,customer602987@example.com,2020-04-17,Mexico,platinum,1973-12-29,true
+8555a615-b044-4705-af0f-99cb6f109c92,Daniel,Martinez,customer287544@example.com,2023-10-23,France,bronze,1962-11-08,false
+2babc0cb-cd22-4931-a04b-9b554acd490d,Robert,Smith,customer73965@example.com,2021-01-10,Brazil,bronze,1987-09-01,true
+6091f847-13a4-4e7a-9fad-fa671823a4d0,Elizabeth,Hernandez,customer389028@example.com,2020-12-13,United States,bronze,2005-06-06,true
+ac8d584c-8a34-4a58-ae38-1b71b883802b,William,Thomas,customer86544@example.com,2024-10-02,India,silver,1987-02-27,true
+c68f6764-eb3f-4030-ab0c-93f85d843be6,Susan,Brown,customer362939@example.com,2023-03-06,Mexico,silver,1977-09-02,true
+bbbfdc3f-cc63-4041-802c-e592173044dd,Karen,Johnson,customer415463@example.com,2020-02-01,Australia,bronze,1968-12-13,false
+d9a81196-066b-45ad-a1e4-3547864450df,David,Brown,customer304507@example.com,2020-02-01,India,gold,1965-10-06,true
+8c60c54b-9c7e-4f66-907d-e710542cdc2e,Sarah,Lopez,customer525563@example.com,2020-10-22,Japan,gold,1953-10-18,false
+fd835398-f339-4ae1-9ac8-2b4d1f419e14,John,Hernandez,customer966908@example.com,2024-10-24,Mexico,silver,1987-06-22,false
+da8d17da-dbed-4c66-a3cf-ad053114b190,David,Garcia,customer22869@example.com,2025-02-27,France,bronze,1959-07-01,false
+1bd6fc65-8295-4f51-b40e-b1dfa73b57cb,John,Wilson,customer550414@example.com,2023-06-24,France,bronze,1965-01-31,true
+5e983a96-6407-4daa-9ff2-dd8c39d44b86,Patricia,Moore,customer664984@example.com,2025-09-19,Australia,platinum,1981-05-06,true
+a3b8e5b3-78b9-4da7-b0d3-a716013667f8,Patricia,Jones,customer248745@example.com,2022-11-14,Australia,bronze,1963-09-19,true
+29d93b7a-9c40-4e1b-af4e-fc3b8413be86,Matthew,Taylor,customer186751@example.com,2025-03-15,Mexico,gold,1990-04-10,false
+1c51f1f3-a3d3-4d33-a925-d545f7aa8c35,Christopher,Hernandez,customer907228@example.com,2021-09-10,India,bronze,1989-09-03,false
+61f0b948-f5d8-4bee-912b-099251e23ab2,Mary,Lopez,customer621148@example.com,2025-09-09,United Kingdom,bronze,1990-07-18,true
+b5aa9a9f-26f3-4e69-8703-694f02719aa9,Anthony,Martinez,customer387649@example.com,2020-11-10,United Kingdom,silver,1995-06-29,true
+67f72382-b0cd-43e7-89fa-3c5309d33582,Sandra,Martin,customer472579@example.com,2022-02-10,France,silver,1994-12-24,true
+c478d7dc-83d8-4364-a671-a0d91c93ffe3,Patricia,Hernandez,customer473407@example.com,2020-12-11,Brazil,silver,1953-07-06,false
+259c7f83-90d4-4f73-8796-b15733a5ae1b,Thomas,Moore,customer461767@example.com,2021-10-12,France,bronze,1975-05-19,false
+55b8ae27-3f92-499c-86cc-8c6a6c5e5621,Karen,Johnson,customer712875@example.com,2023-10-02,United Kingdom,bronze,2000-01-22,false
+6b5f75fe-fe14-4892-9733-3b4bd5fb0a6f,Lisa,Lee,customer265236@example.com,2021-09-07,France,bronze,1962-09-09,false
+6008d5d1-0b15-4951-8554-7b30c456fe76,Daniel,Wilson,customer688923@example.com,2021-06-12,Mexico,gold,1957-08-08,false
+6d2b76a5-65e0-4894-9e69-0d49e975c73a,Betty,Hernandez,customer675751@example.com,2021-06-07,Brazil,bronze,1987-12-27,true
+beac17bb-4f7c-46bd-a350-a6a5625e0280,Elizabeth,Garcia,customer381211@example.com,2022-05-27,France,platinum,1993-08-17,true
+b9ec1c1b-f78d-4d69-ae39-fb8175c0fb12,John,Martinez,customer163471@example.com,2021-02-18,Brazil,gold,1997-03-28,true
+22d8e58f-847e-4bd6-bf3c-4a9b980ea8f9,Mark,Lee,customer354123@example.com,2021-06-20,Mexico,bronze,1964-07-22,true
+b1bb8720-bd14-4350-9218-238f46839643,Joseph,Johnson,customer757215@example.com,2024-08-09,France,silver,1971-04-24,false
+2801528e-be2e-4735-a093-908ed7628cd7,Lisa,Thomas,customer789939@example.com,2022-08-16,Brazil,bronze,1992-01-29,true
+63729323-a3ad-4b91-bed4-bcb9f1ca85d4,Nancy,Martin,customer386709@example.com,2024-12-09,India,gold,1984-04-05,false
+94ef8a22-0521-4a88-9a5c-5e564bb179bc,Anthony,Miller,customer170930@example.com,2021-07-20,Germany,bronze,1993-02-11,true
+4aa20a93-7654-4c82-b8a3-09ccbc0d1722,Margaret,Moore,customer746957@example.com,2021-05-25,Germany,bronze,1964-05-20,true
+76e5b163-60fb-4b7e-b08b-c0c500a3f5b5,Susan,Williams,customer872415@example.com,2022-06-28,India,gold,1952-05-23,false
+1541c460-1126-4c40-af61-27c60273634b,Barbara,Davis,customer527392@example.com,2024-04-30,United Kingdom,bronze,1952-07-12,true
+e12f969b-e3b9-4273-8dbb-396637bb4f15,Daniel,Hernandez,customer880940@example.com,2021-08-21,Canada,bronze,1992-05-21,true
+878a1cef-31be-467d-85a6-7b92635d7b9f,Daniel,Taylor,customer796702@example.com,2025-01-11,Mexico,bronze,1957-02-09,true
+9a6a02fb-4d3a-47ad-aae0-e32bec01fc49,Anthony,Jones,customer227130@example.com,2024-09-29,United Kingdom,gold,1971-04-27,true
+c290e361-3f73-47d5-9706-9ef451100338,Susan,Lee,customer251021@example.com,2025-02-15,United Kingdom,bronze,1994-11-04,true
+d4487f22-9911-41be-bb29-d42dd6e2d333,Thomas,Martin,customer663652@example.com,2022-09-17,Canada,bronze,1950-02-21,true
+5f6b940b-a7f9-47ef-9106-985acafea3fd,Susan,Garcia,customer599384@example.com,2020-12-16,Brazil,platinum,1956-01-27,true
+a5cdb738-0b3f-435d-81bc-6e75ac38bbb8,Margaret,Taylor,customer410420@example.com,2020-06-27,Japan,platinum,1972-10-03,false
+0cdae95d-ec71-4111-8901-34d438acf0dc,John,Lopez,customer827823@example.com,2022-09-14,United Kingdom,gold,1979-10-31,false
+9792819d-a408-4610-9960-b2e8009c7d8f,David,Garcia,customer573536@example.com,2025-03-18,India,silver,1962-02-05,true
+3ac17f5e-203f-4c65-9bd8-798fbf2a4bfb,Joseph,Johnson,customer814894@example.com,2023-04-16,Australia,bronze,1967-11-24,false
+67c00a57-b636-4138-a437-f79b7269c90a,Elizabeth,Moore,customer979710@example.com,2024-06-19,Brazil,silver,1953-04-14,true
+1d35a8b1-c250-4701-a077-80a746e1b8e5,Barbara,Johnson,customer301009@example.com,2023-09-21,Germany,bronze,1983-01-07,false
+dc709914-e5dc-4d25-93d7-2631ad22c361,Joseph,Wilson,customer780414@example.com,2023-10-20,Canada,silver,1994-08-20,false
+69cf60ed-1af7-4280-b990-c176679bad59,John,Anderson,customer841064@example.com,2020-11-19,Japan,silver,1966-03-11,false
+983b5890-4edc-476e-a2c8-de6b0838249e,John,Hernandez,customer108581@example.com,2023-04-25,Germany,silver,1988-03-24,false
+445b854c-4d70-4229-9fba-34584f184d32,Joseph,Johnson,customer369623@example.com,2023-12-15,Mexico,platinum,1974-08-19,true
+c4174290-88bd-43d3-980c-39c44a346a35,Nancy,Wilson,customer79686@example.com,2024-01-28,Brazil,gold,1964-05-09,true
+93cf52ac-3734-4fc8-b649-2390cc573a0c,Karen,Thomas,customer890894@example.com,2020-05-22,Canada,bronze,1982-11-12,true
+3d39755a-1b47-48fb-90fa-89fd7e1652d6,Robert,Thomas,customer635487@example.com,2024-02-28,France,silver,1956-11-24,false
+0157fdca-1d55-4df0-8115-83aae29747ab,David,Rodriguez,customer418368@example.com,2022-10-19,United Kingdom,bronze,1966-09-10,false
+6dc1111a-80f4-4249-b797-00854236a585,Sarah,Brown,customer958918@example.com,2022-12-08,Germany,gold,1969-04-02,false
+00ae0393-4ef7-40bb-8ba9-0134915a788a,Sandra,Taylor,customer728691@example.com,2022-03-30,United Kingdom,bronze,1956-08-23,false
+bdcc40ec-48a5-4c47-a379-723cd2f344a0,Betty,Hernandez,customer93055@example.com,2023-11-24,United Kingdom,silver,1976-01-19,true
+8bb414af-99b4-4fd1-aeb5-4efadd04b83c,Daniel,Garcia,customer747385@example.com,2024-01-20,Brazil,bronze,1968-01-12,true
+bf1de1be-7691-4337-acbf-53fbc9d66914,Jessica,Smith,customer829766@example.com,2024-01-18,Brazil,silver,1991-12-07,true
+cfc8bbc7-3284-4068-be1a-c8d4a938ab19,Mark,Williams,customer642674@example.com,2020-09-26,Germany,bronze,1992-12-10,false
+63777282-edf1-47f6-9f5a-3ee33d1809c5,Charles,Williams,customer864333@example.com,2021-05-28,France,silver,1990-05-15,false
+158d9403-fc2e-4d4a-acdb-b1d3759ee8f9,Mark,Jackson,customer135568@example.com,2022-01-15,Canada,silver,1954-12-21,true
+ba3c3a72-6e07-470b-92df-2b64af749e4d,Jennifer,Garcia,customer319897@example.com,2023-08-14,Australia,bronze,1996-07-21,true
+bab1b535-3996-477f-be98-f119795df709,Michael,Jackson,customer263778@example.com,2023-01-29,Canada,silver,2005-02-14,true
+c5cae66a-9221-48cd-b547-f21acba3e947,Charles,Jones,customer621556@example.com,2021-12-02,Mexico,gold,2004-04-16,true
+632f2426-933d-4a23-a29d-67521357b045,Margaret,Smith,customer866322@example.com,2020-11-28,United States,platinum,2001-09-29,true
+63d15374-1f8c-4ee3-b1f2-7c88cc763716,Charles,Anderson,customer805214@example.com,2020-05-04,India,gold,1998-12-12,false
+ced144c2-2e9d-495b-9fc1-87288677bdd4,Linda,Wilson,customer507404@example.com,2023-05-03,India,bronze,1955-05-18,false
+30def84b-067e-42e8-86d6-dd2f61de34f9,Joseph,Miller,customer508774@example.com,2023-10-25,Mexico,bronze,1978-08-25,false
+74aefa24-fd7b-48f3-b8d7-c6624d6e1598,Robert,Lopez,customer419084@example.com,2025-10-10,Brazil,bronze,1971-09-09,false
+37ec18c5-f4d3-4b89-a6a0-10ec2c5e0295,Linda,Jones,customer472435@example.com,2021-01-31,United States,bronze,1984-06-18,false
+049d4dc6-c33a-4bb7-9ec8-c95d71b30a1e,Margaret,Garcia,customer261330@example.com,2023-09-03,Mexico,gold,1967-01-12,false
+95078607-5d3f-4be2-ba4c-0e26ac3eef89,Joseph,Taylor,customer540728@example.com,2023-06-17,India,bronze,1985-04-12,true
+566db090-012b-4355-adb6-c8dff607b324,Charles,Lopez,customer226595@example.com,2020-07-18,United States,bronze,2003-08-10,false
+593d65f0-af34-44fc-8987-8564f3fc6a5f,Sarah,Smith,customer300628@example.com,2021-03-16,Japan,bronze,1973-09-23,false
+e6de72c1-e011-438b-919a-5c408ada3c45,Mary,Wilson,customer384713@example.com,2020-07-28,Mexico,silver,1982-07-11,true
+8dd72bc7-ef0f-4640-a797-edca74dd19ae,Thomas,Thomas,customer406116@example.com,2023-02-19,Mexico,silver,1960-08-29,true
+58fe06c6-5361-45e4-86a4-94a5c362dc1e,Barbara,Hernandez,customer414037@example.com,2024-02-06,Canada,bronze,1995-09-04,true
+914cace2-cf3d-46d9-af7e-75dfc22b28fe,Mary,Jones,customer48504@example.com,2023-09-26,India,silver,1963-05-13,true
+1c786f00-d969-4dde-a78e-b1ed89b28987,Sandra,Lee,customer344897@example.com,2023-07-28,Canada,bronze,2005-04-23,false
+aa742d53-8bd5-478f-93d1-f529b6e7fd22,David,Moore,customer623565@example.com,2025-09-18,Brazil,silver,2000-07-02,true
+2382447b-a008-4ebb-b218-89597197d350,David,Brown,customer387251@example.com,2024-09-02,Mexico,bronze,1952-05-23,false
+8ae5660a-2d95-44c9-9619-bfc5d55cd6ce,Betty,Martin,customer688436@example.com,2022-07-21,United States,silver,1965-04-19,false
+0deda9ab-2d8f-4bc7-8343-b6b2726c23ac,Anthony,Davis,customer155954@example.com,2020-05-09,Mexico,platinum,1959-11-11,false
+afef6947-d962-4199-b9b2-d99fd1c8467e,Susan,Jones,customer329930@example.com,2024-08-18,Australia,silver,2004-11-09,true
+df82582a-1882-466d-b95d-0ad0d0cbdf59,Robert,Moore,customer741058@example.com,2022-04-29,Brazil,bronze,1992-12-01,false
+d5b832e2-8ae6-4017-8067-f9ff1f007d96,Joseph,Jackson,customer182594@example.com,2023-11-03,Brazil,bronze,1973-09-19,true
+5db289a8-897e-4c8f-888a-cd0ecaabb83d,William,Jackson,customer259494@example.com,2023-05-07,Australia,platinum,1976-09-13,true
+6cd711b5-ba61-4a91-ac37-921f3869c867,Daniel,Taylor,customer724769@example.com,2023-07-22,India,bronze,1974-07-14,false
+5f71fc76-1f4b-4be2-a3d1-c7b0e87cd64b,Richard,Lopez,customer940272@example.com,2021-08-22,Germany,bronze,1957-02-02,false
+e74b93bc-7a8c-4035-8493-3c5bd03772b2,William,Taylor,customer688836@example.com,2022-05-26,Australia,gold,1974-04-29,false
+2f3b5ac1-594d-4aff-9f39-319ea8226901,Patricia,Lee,customer144941@example.com,2022-09-07,Australia,bronze,1997-08-23,true
+375f4354-7539-4d22-9b63-921a7ca390d8,Patricia,Anderson,customer56040@example.com,2023-09-14,India,bronze,1962-05-02,true
+e0b8664f-9267-4189-a145-1ec1e944772f,Sandra,Garcia,customer578086@example.com,2024-07-24,India,silver,1967-11-23,false
+3b9a5e39-247c-4019-b927-a09b4444b293,Elizabeth,Johnson,customer337768@example.com,2021-01-01,Mexico,bronze,1953-05-07,true
+332cebc7-41e2-4668-8522-06d308f0a916,Mark,Garcia,customer439184@example.com,2020-05-28,Japan,gold,1966-09-19,false
+923601b0-1dd1-4691-8f21-fe067ba621d7,Mary,Smith,customer920331@example.com,2023-05-07,Mexico,silver,1980-01-22,false
+e20a204e-3e64-4a77-a073-c39a233dc3c9,Robert,Moore,customer933456@example.com,2025-04-01,Germany,bronze,1960-02-09,false
+99d06ea4-3188-4c14-89db-7dcf6474309e,William,Garcia,customer680776@example.com,2020-02-27,France,gold,2000-12-09,true
+553485b6-9594-4f96-a8a0-2b80943450ae,Karen,Wilson,customer185019@example.com,2024-10-17,Brazil,bronze,1985-12-17,true
+5bd5301e-aa00-4210-885f-0c9c419431f3,Jessica,Hernandez,customer148442@example.com,2022-10-13,United States,bronze,1971-02-17,false
+479f11dc-adf4-4d53-ae95-91f1c6f41d4b,Elizabeth,Martin,customer346637@example.com,2020-02-16,Germany,silver,1971-03-15,true
+16f7549a-9e43-41dc-8e7b-fd50baad2302,Joseph,Martinez,customer124967@example.com,2021-10-16,Japan,silver,1977-11-25,false
+21129b61-2aec-4143-af74-178d2f467793,Karen,Davis,customer386397@example.com,2022-06-16,Canada,silver,1990-10-26,false
+e9e5cf84-ea64-4ee9-bbfe-02c1db1d6cbd,Daniel,Jackson,customer437045@example.com,2025-04-12,Brazil,gold,1969-08-05,true
+cb916f0c-68e5-4395-9793-63c700a642ff,Joseph,Moore,customer552033@example.com,2024-01-21,United Kingdom,platinum,1960-01-25,true
+106dc787-be98-47ae-a57a-80b3c9255e3c,Mark,Moore,customer575251@example.com,2022-04-08,Mexico,silver,1964-10-05,false
+c513502c-9b02-4285-876a-472f1b1fac8e,Nancy,Miller,customer122886@example.com,2025-06-25,United Kingdom,gold,1989-12-19,false
+3daa8c67-422e-4bb9-95b6-0b52d16fd520,Thomas,Anderson,customer139353@example.com,2025-02-14,Mexico,bronze,1991-06-26,false
+b290f646-a08a-4bdd-99b3-1b967865cf1c,James,Wilson,customer759414@example.com,2022-11-08,United States,gold,2001-11-19,true
+637f607f-00f6-4059-ad70-a29c61524729,Barbara,Williams,customer445278@example.com,2020-09-03,United Kingdom,platinum,1992-05-08,true
+4222ae4d-adf4-44a5-aee3-13a3c76d3701,Jennifer,Jones,customer429728@example.com,2024-09-17,France,platinum,1984-04-25,false
+31f7d987-14d0-42dc-89df-313ad640b1d0,John,Jackson,customer394892@example.com,2021-06-28,France,bronze,1998-03-14,true
+098b1f55-4433-48f8-90d3-2c1407d2447f,Linda,Smith,customer764214@example.com,2020-04-03,Germany,silver,1998-11-05,false
+64852ccf-91a3-44e6-b7da-533c180c0626,Linda,Davis,customer864355@example.com,2025-03-01,France,bronze,1966-11-29,true
+51050bc7-9ef5-4914-83c4-d6b494a261a5,Betty,Anderson,customer34782@example.com,2020-03-05,Australia,bronze,1959-01-20,false
+bbaa0e22-b9bc-4995-aaf9-d4d1133649b0,Nancy,Johnson,customer627822@example.com,2022-09-29,United States,silver,1971-01-09,true
+e0de975c-d552-4501-85cb-33a8ffa643cd,Thomas,Martinez,customer147942@example.com,2022-08-17,Mexico,bronze,2003-08-23,false
+28997d8f-d922-4748-8e96-b32bebadc773,Elizabeth,Jones,customer249411@example.com,2025-11-05,Australia,silver,1974-09-08,true
+8c893240-9332-4f62-837e-15e31aae137f,Charles,Garcia,customer995595@example.com,2024-10-15,Brazil,silver,1980-11-24,false
+7eff7e12-49a4-4be9-aa29-1b8122da7369,Thomas,Hernandez,customer824975@example.com,2024-09-01,Japan,bronze,1983-10-10,false
+cce623be-bf52-47ca-95e6-e9dc8bd733e2,Margaret,Davis,customer253673@example.com,2023-05-16,Canada,gold,1955-03-04,false
+6558af55-df50-4c1f-a197-a0bd33895de2,Thomas,Jones,customer585357@example.com,2024-05-09,Australia,bronze,1979-08-19,false
+ad813745-afee-4ffe-acae-eff54c567671,Barbara,Williams,customer889283@example.com,2022-02-19,United States,bronze,2004-04-10,true
+23ea0efe-70b2-45af-9435-21d8eca9f620,Betty,Martin,customer198303@example.com,2022-06-07,India,bronze,1979-11-15,true
+996628b9-e6c1-4525-8a0c-b2cabba2aea3,Sandra,Miller,customer223096@example.com,2021-04-25,India,platinum,2004-03-23,false
+23d853cb-a0f6-4d1e-86ce-fe9fd7add2c6,Linda,Jackson,customer960579@example.com,2023-08-10,Germany,bronze,1997-11-16,false
+9638796a-a9e6-4d6a-8a8b-2841ffe5c77b,Barbara,Moore,customer275267@example.com,2025-07-29,India,bronze,1992-02-14,false
+c45642f9-d82c-498a-9107-abe630d6ff42,Michael,Lopez,customer959745@example.com,2023-07-05,Japan,bronze,1969-11-07,true
+073db6de-33cc-4642-9429-0db735a2e0d9,Sarah,Martin,customer274441@example.com,2024-09-06,Germany,bronze,1979-08-06,true
+776f3fb1-0c3d-4675-9fc0-c86ed633107b,Sarah,Hernandez,customer524555@example.com,2022-11-20,India,platinum,1994-01-05,false
+52e01ce4-05ba-497b-8de9-d4508a5c5cb3,Robert,Jackson,customer178487@example.com,2025-06-23,Canada,platinum,1998-08-21,true
+bccaaaac-e4c8-4077-b253-e221621633ca,Mary,Williams,customer550395@example.com,2020-07-17,United States,silver,1970-10-06,true
+fddd43d6-8014-42a6-ab30-d80103a36cf7,James,Miller,customer159366@example.com,2025-09-02,India,bronze,2005-06-06,false
+b6d316b3-2d46-4db9-a6da-099a7a64a11f,Jessica,Smith,customer692309@example.com,2020-01-28,Brazil,silver,1951-01-24,true
+f880e28d-bf45-4e1c-b4f6-5dedb32d10cd,William,Jackson,customer758273@example.com,2023-03-20,United States,silver,1988-08-18,true
+ce3cfc07-4db4-4b54-978a-538fa58e2a55,Sandra,Brown,customer113214@example.com,2021-09-01,Australia,bronze,1997-03-25,false
+acd55398-3fee-48ea-b1d8-02365cb48ae2,Betty,Wilson,customer281310@example.com,2020-11-19,France,platinum,1991-03-07,true
+5b6b8637-f053-48e5-be43-3613acbdfc3b,Nancy,Williams,customer315546@example.com,2020-05-09,United Kingdom,silver,1983-11-03,true
+dd7a94bd-c445-42cc-80b6-f5ab43708ede,James,Garcia,customer668678@example.com,2020-12-04,India,gold,1979-09-21,true
+d9350327-cddb-4ebd-bde2-8b9c49d6c0dd,Thomas,Johnson,customer939256@example.com,2022-07-30,Australia,platinum,2000-11-06,true
+71247662-69f2-42fd-9962-74088ef61a01,John,Rodriguez,customer970051@example.com,2020-05-14,Canada,platinum,1978-03-20,true
+ba1cab86-3bdf-4a84-9a04-969b95d13d4e,Charles,Jones,customer218221@example.com,2024-06-19,United Kingdom,bronze,2000-08-05,false
+5474c5b3-6d22-44b4-84dd-a48dd2b6d48a,Mark,Jackson,customer710922@example.com,2023-09-20,Japan,gold,1962-07-22,true
+fc902f76-679b-4279-b16a-deb7c3c4c452,Lisa,Lopez,customer526119@example.com,2020-08-07,United Kingdom,silver,1956-10-26,false
+4b991e18-8fe7-4910-acec-48655d52ad81,David,Smith,customer812131@example.com,2023-01-24,India,silver,1981-12-03,false
+66892ae3-0124-4e74-a73c-9ab69806a65b,Jennifer,Martin,customer453825@example.com,2024-04-05,United Kingdom,gold,1976-07-01,true
+1e1b2d45-7ab4-47f2-a580-e4d4b70b1f19,William,Jones,customer87023@example.com,2024-04-05,Canada,gold,1978-05-30,true
+ff90b083-845b-4e60-a69d-7b3242d82daa,Elizabeth,Thomas,customer6447@example.com,2024-01-14,Germany,bronze,1957-10-31,false
+b8ee53e7-7b38-485b-876e-859ec8eb9c1f,Sarah,Moore,customer585041@example.com,2024-07-29,United Kingdom,bronze,1981-10-02,false
+6a0e8227-9f42-4d5d-8600-c344b95b377b,Richard,Smith,customer906674@example.com,2023-04-10,Japan,bronze,1957-08-07,true
+8abb6bd3-73ec-4667-bc43-3fbbfa3212f3,Thomas,Garcia,customer600743@example.com,2024-04-08,Canada,bronze,1977-01-06,true
+dc7a460a-3e4a-4e64-86e9-424cbb48cf42,Jennifer,Anderson,customer67340@example.com,2023-02-04,Japan,bronze,1956-11-25,true
+de226c18-ab2a-4010-afca-899b4db77a1a,Christopher,Taylor,customer756917@example.com,2022-03-11,India,bronze,1977-05-02,true
+c3d710d7-c55c-446e-8a55-76d1cab774e8,David,Lee,customer415913@example.com,2024-04-05,France,silver,1988-08-19,true
+3ef2f8f6-8a67-4212-ac12-6bf6cfe588bf,David,Lee,customer316029@example.com,2022-04-02,India,bronze,1985-09-23,false
+3d6a1ffa-78b3-4a5f-b6a9-e8decdd86e32,Daniel,Taylor,customer771571@example.com,2022-09-19,France,bronze,1985-04-02,true
+c3d56502-6fd6-489c-897a-5e51d4b03e8e,Sarah,Garcia,customer621995@example.com,2020-04-20,India,platinum,1968-10-22,false
+6a6c4b1b-707e-4e2b-9c13-3e9c331ed12e,Daniel,Williams,customer872662@example.com,2024-08-02,India,bronze,1977-03-03,true
+4cd1d271-8fb0-4e83-8c7c-2cddcf28f14d,Susan,Wilson,customer750979@example.com,2020-10-29,India,platinum,1992-12-29,false
+bc0a454e-680f-445b-bcdc-3841c390a5e3,Mary,Lopez,customer571053@example.com,2020-12-14,United Kingdom,gold,1981-11-06,true
+55bb14d6-7783-4e0c-a616-5c4359b6825d,Christopher,Wilson,customer591579@example.com,2023-09-20,Japan,bronze,1958-11-06,true
+1b69b853-d7cf-4cdd-8a9c-6ce87ee8ae97,Barbara,Wilson,customer468432@example.com,2025-03-11,Mexico,silver,1963-07-11,true
+702e1145-af4a-4712-b515-484a52e8290d,Patricia,Martinez,customer507222@example.com,2024-08-30,United Kingdom,bronze,1962-09-17,false
+1ee8b1c9-b0b5-414b-a4e8-115667e86090,Betty,Miller,customer478450@example.com,2025-11-04,India,bronze,1958-10-04,false
+a9814f7e-ff9d-49ea-a703-8de03b2d9f4b,John,Martinez,customer335400@example.com,2020-07-02,United Kingdom,bronze,1980-10-11,true
+21cf5764-519a-47d4-bd44-820827da9576,Lisa,Davis,customer976094@example.com,2025-10-14,Canada,silver,1979-09-11,false
+73a58ecc-68e7-4391-8bae-3104904ea994,Betty,Wilson,customer244118@example.com,2022-01-25,Canada,silver,1988-10-08,true
+a135b300-4e5e-444e-9dc8-2f074eb54586,Charles,Anderson,customer472413@example.com,2024-05-11,United States,gold,1968-06-18,true
+5aca0e1e-791c-4a68-8746-5e0565c7a484,Patricia,Jackson,customer606393@example.com,2022-02-04,France,bronze,1991-01-19,false
+181db233-1c79-4f37-9e08-27fc1aebabec,Christopher,Hernandez,customer554349@example.com,2024-05-10,Mexico,bronze,1960-04-01,false
+1e9ca494-fac1-444f-bea7-37e4a51c3127,Jennifer,Martinez,customer648351@example.com,2020-12-13,Canada,bronze,1971-05-28,true
+d1580146-ce09-4257-93e8-bf17ec2baffd,Daniel,Jones,customer392439@example.com,2025-09-23,Japan,silver,1962-05-15,false
+89224624-4859-41b7-bb27-7f4612386adb,Jessica,Jackson,customer195776@example.com,2021-12-10,Brazil,bronze,1975-11-30,false
+f5b7d34c-c049-4c98-86b7-c6cfb0545224,Joseph,Lee,customer883885@example.com,2020-08-07,France,platinum,1993-06-23,false
+37949dc0-17a9-4dec-aaf1-55871280979c,Thomas,Taylor,customer589861@example.com,2024-08-02,India,silver,1989-10-27,true
+3ace6098-0931-45de-8c4b-7482c0e0d05d,James,Davis,customer593862@example.com,2023-04-11,United States,bronze,1998-03-26,false
+6c728012-e04b-4a52-a7da-61ba6dbf0cd7,Lisa,Taylor,customer594127@example.com,2025-09-23,United Kingdom,silver,1974-01-13,false
+da171244-ef3a-416c-b021-c9883c186624,Anthony,Johnson,customer569373@example.com,2024-12-12,Brazil,bronze,1988-02-22,true
+40a235de-70b4-4e39-99a1-dd4cb6c93e5d,Margaret,Johnson,customer313170@example.com,2025-01-16,Germany,bronze,1957-10-21,true
+f2afa3fd-0e78-42dd-81b4-cdef67998854,Betty,Davis,customer814308@example.com,2022-05-09,Mexico,silver,2004-10-01,true
+41c91690-2e7d-41c5-b7d4-a69e723fbecb,Robert,Miller,customer647081@example.com,2022-04-27,United States,silver,1997-10-02,true
+212b931a-f2a4-45db-827f-2d079c8d885e,Daniel,Martinez,customer340375@example.com,2023-03-31,Mexico,bronze,1996-02-25,true
+158fe9f3-2938-42a5-b086-db7f77115545,Matthew,Anderson,customer143175@example.com,2020-08-30,Germany,gold,1961-05-20,true
+2ae6eb22-6a26-4889-baee-822b731a7c97,Robert,Hernandez,customer262805@example.com,2022-10-10,Japan,silver,2001-10-21,false
+e4311794-7a6c-43e0-a5e5-18e2ce39cd70,Joseph,Williams,customer394396@example.com,2021-01-16,Japan,silver,1974-12-17,false
+c8ce018b-8b90-4b32-84ae-cca2481e40e3,Jessica,Hernandez,customer477782@example.com,2020-01-11,United Kingdom,gold,1991-02-17,false
+01ff636e-8011-4544-8f0f-9d385aceab27,John,Jackson,customer892401@example.com,2024-06-17,Australia,platinum,1969-01-02,false
+cf4e123c-3ed3-45c3-b10f-07f8653646ef,Elizabeth,Hernandez,customer869581@example.com,2021-06-18,Mexico,gold,1980-11-02,true
+a7f5538e-f93a-4732-9513-30448553e168,Patricia,Thomas,customer49174@example.com,2020-03-07,United Kingdom,platinum,1964-03-04,true
+20f7354d-e4ee-4c76-896e-83b7195d6c04,Michael,Jones,customer449580@example.com,2023-05-21,Canada,gold,1974-08-02,true
+d30ed431-d4c2-4ee8-a73e-5ff6787fb0eb,William,Williams,customer378943@example.com,2024-03-03,Canada,bronze,1977-05-29,true
+a3470c74-395c-4258-b187-b053f3e2c8f0,Christopher,Williams,customer451081@example.com,2021-01-24,United States,bronze,1956-12-28,true
+a96033b4-6faf-4951-8f01-b3b2afc1c89c,Nancy,Thomas,customer545676@example.com,2020-02-08,United States,silver,1960-10-26,false
+1facda33-ae5c-474f-a3c6-0de97f3aac85,Robert,Taylor,customer728744@example.com,2020-10-17,Australia,bronze,1959-03-11,false
+336cc2cf-de09-4352-b978-1b815f708689,Elizabeth,Jones,customer924783@example.com,2024-04-16,Canada,silver,1962-10-26,true
+ced6ca71-fc89-4981-a805-3b708ef1a1d6,James,Lee,customer591653@example.com,2021-11-03,India,bronze,1969-02-11,true
+5ebb07ea-8bf3-4bec-a94a-e84e75151cd6,Susan,Lee,customer965578@example.com,2024-12-17,Australia,bronze,1959-01-06,true
+b6dfa799-ff33-4d30-84bf-095f7d95d119,Lisa,Wilson,customer619213@example.com,2023-12-10,Japan,bronze,1962-07-18,true
+54256ed9-7e73-4093-9b42-f99820910686,Sarah,Lee,customer261221@example.com,2023-03-13,United States,gold,1977-01-23,true
+999dc566-04c0-41c2-94aa-b1a1a309dcac,Richard,Martinez,customer785170@example.com,2020-08-11,Australia,silver,1960-02-12,true
+1a63c84e-bc17-4c7e-bb26-c3da501d8613,Mark,Smith,customer554948@example.com,2024-01-19,France,bronze,2000-12-28,true
+fb82bcf5-dc52-45df-9f9e-d042e976985a,Jessica,Williams,customer800776@example.com,2020-03-09,Mexico,bronze,1973-07-10,true
+93578223-120b-472d-a756-5e7e10c23a0c,Betty,Wilson,customer995763@example.com,2025-09-06,Germany,silver,1994-12-14,false
+e97c5ab1-f9d8-4438-9ad3-a94a07fa5efd,Richard,Williams,customer736901@example.com,2021-09-17,Germany,bronze,1957-02-02,true
+94ee209f-e896-4941-8f7a-54b51ed92cc4,Robert,Jackson,customer848312@example.com,2023-08-31,Japan,silver,1955-12-07,false
+592ec4b1-8ed7-4550-be8b-0a0ecfaf765f,Margaret,Davis,customer766416@example.com,2020-08-25,Australia,bronze,1988-12-24,true
+6914f541-1223-4409-9588-4604d85f2a9f,Nancy,Garcia,customer325314@example.com,2021-05-04,United States,gold,1951-01-07,false
+a9d99d5f-70ff-4994-9182-3b048fe2a9ef,Thomas,Rodriguez,customer549410@example.com,2021-11-14,France,bronze,1974-02-10,true
+4df7d615-35d3-4bbc-aa5e-86aee341a85a,Mark,Smith,customer809903@example.com,2023-10-04,Japan,bronze,1955-09-24,true
+ef411c49-b4dc-4427-8c9c-2781387e9718,Joseph,Moore,customer521248@example.com,2024-01-15,United States,silver,2000-11-09,true
+e4f1d598-4b9c-4ef9-9d08-993bc240127b,Matthew,Brown,customer268508@example.com,2021-04-17,Australia,gold,1950-03-26,true
+2d5cb8ac-deea-4154-9847-3784acd5d493,James,Davis,customer905846@example.com,2020-07-07,India,bronze,1963-06-19,true
+ccc97ed4-a97b-4a03-84cb-e535a51b0c41,Betty,Anderson,customer580720@example.com,2022-07-08,France,bronze,1978-09-14,true
+35c72142-8a9b-41bd-b73e-deefa0ff6051,Barbara,Brown,customer600298@example.com,2025-08-18,United States,bronze,1996-04-09,false
+620278b6-4615-4ceb-ac97-8618d0d0f89d,Mark,Thomas,customer73274@example.com,2023-03-02,Germany,bronze,1999-08-15,false
+61ed2186-4028-4466-9f00-baf3b173c807,Elizabeth,Martin,customer211418@example.com,2023-05-29,Mexico,bronze,1983-01-15,false
+b4d9de39-be05-423e-a82e-88a7d4701815,Matthew,Miller,customer811143@example.com,2022-10-01,Canada,bronze,1986-10-15,true
+c645f7d6-a792-4373-94f0-e58d6bbc2d24,Barbara,Smith,customer568851@example.com,2023-10-04,United States,gold,1983-10-04,false
+98289c15-d768-4bf0-bd16-097c4c365546,Michael,Moore,customer109998@example.com,2022-09-02,Japan,silver,1955-05-17,true
+f20f7955-bb7a-4978-98d8-6294cb9492c4,William,Williams,customer747221@example.com,2020-06-28,Australia,gold,1996-08-18,false
+bfad5072-efcc-4462-8fb7-0158f0bb5a35,Lisa,Williams,customer481728@example.com,2021-01-26,Brazil,bronze,1985-05-19,true
+d42285f6-713c-4d72-b075-b8adc01ce5c3,Mary,Anderson,customer596403@example.com,2021-06-19,Australia,bronze,1978-04-06,false
+d08e19e2-28dd-4641-a422-0d2ca3140119,Anthony,Hernandez,customer735764@example.com,2023-07-26,India,bronze,1956-09-13,true
+6a465fec-1b5a-479e-8144-eef8fbba3c27,Matthew,Martin,customer818823@example.com,2021-03-22,Canada,bronze,1990-05-02,false
+cfedbebf-e702-4fdc-a4b8-796d5240f12c,Sarah,Lopez,customer127601@example.com,2022-04-30,India,bronze,1973-10-10,true
+4d12c4b2-d8b2-40ab-a1df-7dd0475a677d,Betty,Martinez,customer166271@example.com,2020-06-14,Australia,gold,1979-05-30,true
+acbcbb8d-abfd-487b-b8d7-6fb2bc98229c,Richard,Moore,customer374023@example.com,2020-07-19,Germany,bronze,1965-08-07,true
+35b17331-dd79-41f2-979f-94ca4d14c5f6,Margaret,Thomas,customer425035@example.com,2022-10-20,United Kingdom,silver,1962-07-17,true
+8daa7988-725a-4cb7-b2b1-13180f687741,Matthew,Davis,customer871708@example.com,2021-06-19,Australia,gold,1983-05-25,true
+0706ea01-721c-4cc1-b45e-6865337ea7c8,Charles,Rodriguez,customer611610@example.com,2020-11-03,United States,platinum,1967-09-28,false
+351ec45c-f31c-4db5-ae2b-e4d63587658b,Robert,Williams,customer849611@example.com,2023-09-20,United Kingdom,bronze,1991-05-11,true
+fc10c6ae-7529-4d94-8964-5e14c948582a,Charles,Anderson,customer970022@example.com,2024-06-05,India,bronze,1988-04-11,true
+92b318fe-231b-4f01-bc10-b6915d151c06,Jennifer,Rodriguez,customer953426@example.com,2023-02-20,India,gold,1953-02-09,true
+8506a7b6-c107-4446-a7f2-bd56b4dff790,Elizabeth,Taylor,customer679720@example.com,2024-08-14,Brazil,silver,1957-11-14,true
+3478a1ed-ee86-45ce-a127-e96ac3fd749a,Michael,Moore,customer440599@example.com,2022-10-17,Brazil,gold,1984-04-25,false
+b6b9fea4-4fb4-4ab4-9249-47b23a2d7b42,Sarah,Taylor,customer503985@example.com,2023-11-10,Mexico,silver,1984-11-04,true
+250b8684-9d8d-4566-9926-3254cef73b39,Karen,Davis,customer335367@example.com,2020-04-30,Germany,bronze,1992-04-26,true
+3305ea62-a2fd-400b-918d-69fee940b35e,Patricia,Davis,customer168378@example.com,2022-09-14,Germany,silver,1955-01-07,true
+4256e6a7-c8bd-4e92-b100-b4425f3aba5c,Margaret,Wilson,customer604656@example.com,2023-12-24,Canada,bronze,2003-02-27,false
+8c71c0d2-c5bf-4863-8984-0c440f2c8612,Charles,Smith,customer959377@example.com,2023-12-11,Mexico,silver,2000-07-08,false
+887d436e-eb85-4ea7-9a14-9dce3172ad17,Elizabeth,Garcia,customer569458@example.com,2025-07-01,United States,bronze,1970-11-14,true
+e19fbbc8-e4e3-4a34-9515-2e7136129a35,Jessica,Smith,customer553021@example.com,2023-09-20,Mexico,bronze,1961-09-15,true
+229abd4a-f140-4385-98c3-f1a0453bf25c,Betty,Hernandez,customer964411@example.com,2020-08-31,United States,bronze,1962-09-16,false
+dc299489-3ce3-4bc7-8a12-0b62e9954898,Barbara,Wilson,customer77054@example.com,2021-02-17,France,bronze,1962-03-30,false
+37b5eeb3-5f0d-4926-90fe-53cdf047cb6c,Christopher,Taylor,customer831307@example.com,2023-07-23,Canada,gold,2000-06-01,false
+351645e7-5f60-4d94-bb6f-3ef5a4988091,Nancy,Martin,customer235081@example.com,2021-12-19,Japan,bronze,1976-06-03,true
+cb901d61-f28c-4d46-91c9-f3b56a41e0f5,Daniel,Martin,customer995876@example.com,2024-05-22,Mexico,bronze,2004-01-17,true
+05a4cbf3-8cf1-41bc-8fa7-472081ee9fa2,Charles,Brown,customer671718@example.com,2025-07-25,Canada,bronze,1956-12-24,false
+3685f0b9-93a3-4158-8940-2b2460e03812,Christopher,Williams,customer177042@example.com,2023-10-07,India,bronze,1968-10-23,true
+2b0743be-f169-4ab4-ad55-dfc79b9f1261,William,Brown,customer368506@example.com,2020-01-06,United States,bronze,1987-08-26,false
+dcce01ed-9ae0-4666-9ab9-fcc930c5269d,Mark,Wilson,customer518033@example.com,2023-12-09,Brazil,bronze,1993-01-06,true
+b4029963-3d7d-4257-9ea2-13772c741627,Joseph,Williams,customer171557@example.com,2020-05-16,Germany,bronze,1973-06-05,true
+037d8db5-a828-4cf6-8aa5-4c500d323064,Jennifer,Wilson,customer359411@example.com,2021-10-21,United Kingdom,silver,1958-05-09,false
+1da30313-2cad-47cc-8873-9e2c25047069,James,Anderson,customer739726@example.com,2021-11-06,Mexico,gold,1964-02-04,true
+e4e53ee0-016f-4f00-ab66-8d0909494b3a,Michael,Miller,customer348177@example.com,2024-08-03,Brazil,gold,1998-06-16,false
+c16b49a3-a11a-4add-88b0-57eb9205047c,Linda,Brown,customer312847@example.com,2020-07-22,Japan,silver,1994-01-17,false
+8fe8d8be-76ca-4e20-b327-1ab833a08dc6,Susan,Williams,customer5000@example.com,2023-04-21,Mexico,silver,1958-09-14,true
+392f8657-a642-40b1-b64f-dde2bb4318bb,Christopher,Martinez,customer180130@example.com,2020-12-01,India,gold,1977-08-31,false
+d3153f9e-fee3-46a7-960a-d0ad462422e7,Mark,Rodriguez,customer513855@example.com,2021-01-08,Brazil,bronze,1983-04-15,false
+4e511352-c3e5-491d-b05d-6ae8d003b4c4,Joseph,Johnson,customer196646@example.com,2022-12-14,India,silver,1970-04-19,true
+9f51d30c-8a0d-4fb2-92f1-4dd14f8b42eb,Matthew,Brown,customer159471@example.com,2020-12-17,France,gold,1987-02-21,true
+bee44a19-dfb0-47aa-81b8-9f81ca9b25cb,Mary,Wilson,customer581493@example.com,2025-11-10,Japan,platinum,1992-08-07,true
+88beb34e-fdfd-429b-a889-71bb6bc3c0af,Elizabeth,Williams,customer500397@example.com,2024-06-05,United States,silver,1996-05-14,true
+55da6f7f-4185-42b9-b4c8-5e1cae234bd2,Matthew,Thomas,customer127124@example.com,2021-12-09,Canada,platinum,1967-04-17,false
+d37ab173-e1cf-4326-b284-f8bffec932ac,Nancy,Anderson,customer83175@example.com,2022-04-07,Canada,gold,1973-02-19,true
+303c86df-f771-4751-992a-aba8ea3193d6,Richard,Jackson,customer92254@example.com,2024-06-15,Brazil,bronze,1974-10-12,true
+105f6f42-27c1-4903-92c0-3108add479e3,Daniel,Lee,customer825758@example.com,2025-11-10,Japan,bronze,1963-06-05,true
+1766de43-92b7-476f-86bb-ff849db97420,Patricia,Martin,customer970857@example.com,2021-02-17,Germany,gold,1980-11-06,false
+728809e7-8bd0-4d33-977f-6706513992ef,Christopher,Taylor,customer402650@example.com,2025-04-21,United States,bronze,1986-02-25,false
+dd68f8bb-6f77-4c53-a26d-e5a865692668,Richard,Hernandez,customer41666@example.com,2022-08-31,United States,gold,1974-02-04,true
+51548ba2-5530-4570-9aab-d41e019a3d57,Anthony,Martinez,customer355278@example.com,2023-06-27,Germany,gold,1958-10-24,true
+b74b2503-4b75-4bab-9b71-96d4f7666618,Elizabeth,Thomas,customer141913@example.com,2023-08-07,Germany,gold,2004-04-10,true
+793e7cdd-2b13-4612-b64a-420d9a3ad1b3,Michael,Anderson,customer464173@example.com,2025-06-07,Brazil,gold,1955-01-16,true
+b0f267ea-11aa-45d2-8866-7aab7d1c31fc,Elizabeth,Moore,customer69804@example.com,2024-07-10,Canada,gold,1997-01-13,true
+9341fea1-046b-47bd-bac9-3e36afdb68a0,Michael,Miller,customer183176@example.com,2020-08-24,Australia,bronze,1954-07-15,true
+eebdbfb1-4424-497a-8dde-8473d1e6bbe5,Barbara,Thomas,customer288286@example.com,2025-08-30,Japan,silver,1961-02-11,true
+e52f6c4d-4151-4384-b48e-fd10041870a9,Jessica,Lee,customer391559@example.com,2025-01-01,Canada,platinum,1992-07-30,false
+242a7c00-212a-4cde-8358-5486d48fbf03,Jennifer,Rodriguez,customer361971@example.com,2021-01-05,Germany,bronze,1954-06-15,true
+d2c1a139-3c74-4f29-869f-0c0f116b813b,Linda,Davis,customer899746@example.com,2022-04-26,Germany,silver,1996-01-19,true
+ffed93bd-6473-4256-b088-b959a7b10293,Matthew,Smith,customer819207@example.com,2025-04-25,Canada,silver,2003-12-07,true
+f89998db-74c9-4cc6-b603-efff55b6f29e,Karen,Martinez,customer265650@example.com,2023-02-01,Japan,gold,1981-04-14,true
+8f67ba59-c8de-4125-be0f-14ee0ec9f675,Elizabeth,Moore,customer490368@example.com,2024-06-14,Mexico,bronze,1995-11-22,false
+8d554aa6-6b07-42d1-b01d-bc8b6ff59fa6,Christopher,Lee,customer589730@example.com,2023-03-03,Germany,silver,1993-03-21,true
+8d322f93-406b-4272-90b1-a1c9257d7f19,Christopher,Hernandez,customer290913@example.com,2023-02-08,Germany,silver,1976-10-21,true
+2d91ca84-f500-4b75-bdde-f36f535ab61c,Mary,Lee,customer944390@example.com,2024-07-13,France,silver,1952-04-14,false
+a3404699-4c9d-4f60-976c-8e02d9e47359,Sandra,Anderson,customer273028@example.com,2024-07-15,Japan,gold,2002-04-22,true
+90588a78-b3d4-47d7-abc9-fb7d56cab800,Lisa,Davis,customer360836@example.com,2025-05-02,France,silver,1965-04-02,true
+8c462727-e3e5-4e41-bb32-0668780ab880,Patricia,Taylor,customer309054@example.com,2021-06-08,Germany,gold,2000-02-26,true
+78aea106-064a-43f8-a915-0176564180d9,Nancy,Hernandez,customer993921@example.com,2020-12-31,Australia,bronze,1977-07-20,false
+ea671a1c-892a-4003-927e-f5d693a59e80,William,Martin,customer390737@example.com,2023-04-19,India,gold,1992-03-19,true
+fc7ac5e8-4dce-434a-af84-a83b5e558989,Charles,Martin,customer666213@example.com,2020-10-18,India,gold,1994-11-25,false
+0968e1ee-1c14-407f-9cfc-dff18c4b2fbc,Elizabeth,Anderson,customer556575@example.com,2020-08-09,Canada,bronze,1967-12-21,false
+28cdb8fc-b1a9-4832-a74b-5b66c5844971,David,Garcia,customer151181@example.com,2020-11-27,India,bronze,1965-11-12,true
+65500cb4-e245-44ed-aee5-77e5ad708fa2,Joseph,Rodriguez,customer5942@example.com,2022-05-07,Canada,silver,1964-03-19,true
+61801614-40d3-4973-b5fd-c0a8bb47c890,Karen,Anderson,customer136691@example.com,2024-10-24,Japan,silver,1992-10-30,true
+1f54f853-46bf-46ce-b2b3-88848bb3614a,Michael,Lopez,customer560711@example.com,2020-02-27,France,gold,1997-08-22,true
+81440d68-95c1-4abf-bda1-821bcf382d36,Lisa,Davis,customer658128@example.com,2022-07-15,France,bronze,1959-03-20,false
+6cc1990f-e80d-482c-bb07-5a8d9d248df0,John,Johnson,customer176133@example.com,2023-05-06,Germany,silver,1996-09-04,false
+d10a940c-ddc6-479c-b0ec-51507c81b1c5,Mark,Jones,customer455730@example.com,2023-11-04,India,bronze,1966-11-27,false
+5181079c-05b7-4849-8764-0a9f2dac0571,Linda,Davis,customer21053@example.com,2021-06-21,Australia,gold,2002-11-27,true
+2f6bee51-0179-4650-a6ce-0bb7dc49e44c,Daniel,Johnson,customer385398@example.com,2024-03-16,Germany,gold,2005-11-26,true
+659e83e1-552a-41b1-8fc5-819e686be6d4,Nancy,Brown,customer51290@example.com,2020-03-21,United States,silver,1987-05-23,true
+1fff0696-7c3c-45af-af37-ec2ae544c2d2,William,Taylor,customer574867@example.com,2021-09-19,Australia,silver,1950-11-01,true
+35371f3c-29ce-4601-bc8f-65211faa17fa,Thomas,Rodriguez,customer695663@example.com,2021-07-15,Japan,gold,1959-05-31,true
+9a096e03-4cd7-40ed-9372-9336d8251886,Patricia,Brown,customer297439@example.com,2025-07-31,Australia,silver,1973-08-05,true
+1c5b4c33-08ef-4a6a-88f2-baec59facdf3,Daniel,Anderson,customer376308@example.com,2023-04-24,Canada,bronze,1994-07-13,false
+6acca89f-6ab1-414e-9f5a-d5e8cb5323e6,Linda,Smith,customer347663@example.com,2020-02-22,United Kingdom,platinum,2001-07-05,true
+01ecb7b6-0df3-4207-b814-d880f83fffb4,John,Moore,customer996566@example.com,2020-11-03,United Kingdom,platinum,1970-09-27,false
+01928fd4-b311-4ec9-a677-fb1d3615d9cd,Joseph,Johnson,customer277955@example.com,2021-02-12,Canada,gold,1976-01-26,false
+2e863b73-8855-4ead-af40-4cd66e08c9b9,Lisa,Brown,customer447688@example.com,2021-01-24,United States,bronze,1962-06-01,true
+f7fbce41-10e3-406b-b48c-a5a35dc27c48,Barbara,Thomas,customer345625@example.com,2023-01-03,United Kingdom,bronze,1980-09-30,false
+ad869918-d3d7-41de-a978-80c9c0c0985a,Joseph,Rodriguez,customer420692@example.com,2024-04-28,India,gold,1964-12-18,true
+9cfce0b2-0651-4bf1-bdb3-30f9bf347105,Margaret,Garcia,customer989248@example.com,2021-02-28,Japan,platinum,1993-04-21,false
+b0381d49-05db-46de-ad9a-6559bd789016,Karen,Wilson,customer191065@example.com,2024-01-08,Mexico,bronze,1961-09-21,false
+7c2aa352-1b18-49c8-a64e-a1afec2929cd,Mark,Anderson,customer119423@example.com,2024-12-10,United States,bronze,1978-03-11,true
+8660df34-5ae4-46cc-b13e-bd4eb6b70674,Nancy,Moore,customer911512@example.com,2022-07-06,France,silver,2005-06-19,true
+0038985a-5a68-4d6f-b1de-37a8740810f9,Lisa,Davis,customer694856@example.com,2025-05-27,France,silver,1984-07-12,true
+5b050474-b6b7-410a-a18a-ed046f2d0726,Christopher,Garcia,customer13210@example.com,2025-09-01,India,gold,1964-11-02,true
+01e78fc3-4e4a-4043-8dff-86151b9fc215,David,Davis,customer516530@example.com,2023-09-17,Germany,bronze,1969-12-24,false
+8a3f8a3b-3649-44da-9c79-ae8b21bc12b3,Anthony,Davis,customer423866@example.com,2020-11-18,India,silver,2001-05-30,false
+5e7eebc6-d67a-41ba-bf03-3b40b0d9979c,David,Brown,customer469784@example.com,2025-07-30,United States,bronze,1986-12-29,true
+1452fd06-b496-4957-b526-b5e7fd646723,James,Williams,customer576771@example.com,2023-06-01,Brazil,silver,1990-12-06,false
+c478fe26-48d5-41b4-9183-73e6b367a342,Mary,Davis,customer866401@example.com,2025-02-04,France,silver,2005-08-08,false
+1fcb5e39-e6c8-4be6-b03d-e1b4dcd26d86,Joseph,Brown,customer751689@example.com,2021-02-03,Australia,bronze,1981-11-11,false
+427acf8a-e0e4-4040-b628-a7d31189f51c,Thomas,Lopez,customer575295@example.com,2021-03-11,United States,gold,1994-03-06,false
+768d375b-eac9-471a-8ae0-f709938050ee,William,Lee,customer113157@example.com,2022-03-13,Australia,bronze,1985-04-01,true
+12670dfa-042a-4ce5-8e36-1f4d837aa668,David,Brown,customer752606@example.com,2024-08-24,United States,platinum,2002-10-29,false
+b1a27720-9b7b-416c-ac96-dfd8f89a14c3,Nancy,Martin,customer480605@example.com,2025-08-27,Canada,platinum,1950-05-23,true
+996ca77a-63af-4582-9084-ba10b84fd75f,Sandra,Anderson,customer581099@example.com,2025-06-01,Brazil,gold,1965-11-24,true
+8904e1a0-4acf-47b0-8b8e-e92db144f27c,Anthony,Jones,customer766979@example.com,2021-02-28,Japan,silver,2004-05-19,false
+4402c8d1-d584-4dd5-87a8-bec907b7bdea,Karen,Davis,customer440001@example.com,2023-01-25,Japan,platinum,1976-05-23,true
+6e05dcf1-cfbf-4aec-962a-88e5f6c05238,Susan,Lee,customer145892@example.com,2025-09-29,Germany,gold,1999-02-23,true
+6e9a3243-e3ae-4f1b-8bde-a074dbfd44fb,Michael,Lee,customer211647@example.com,2023-04-05,France,platinum,1961-11-26,true
+10858816-87af-4da5-88b2-908bc6328384,Sarah,Hernandez,customer529370@example.com,2021-04-17,France,silver,2002-04-15,false
+7b6f58ca-94a4-4aef-9661-8a9621bd6993,Lisa,Jackson,customer707995@example.com,2023-03-17,Japan,gold,1996-11-23,false
+7d362250-ac93-4893-b4df-54af764fe7b6,Mary,Johnson,customer153386@example.com,2022-03-29,Germany,gold,1964-06-09,false
+701c154e-7108-42dc-b65f-53bbfcaa0e01,Anthony,Johnson,customer154541@example.com,2023-04-23,Australia,gold,1952-11-24,false
+fc87f6e0-f466-46dc-a04e-0f43ec407452,Karen,Jackson,customer108458@example.com,2022-07-07,Brazil,bronze,1995-11-02,false
+9879495a-919b-408f-9fae-7f7c7db75023,Nancy,Johnson,customer727596@example.com,2024-04-11,Japan,silver,1978-01-19,true
+2d2cae69-3613-48c8-bd00-1acf1539af86,Lisa,Rodriguez,customer14595@example.com,2022-04-11,Mexico,gold,1989-10-01,false
+3b323ff9-bddb-4e83-86e3-a09d4dbb0eab,Charles,Jackson,customer792787@example.com,2022-03-15,Australia,bronze,1965-12-01,true
+5e86beb4-7279-41ca-a256-f73e587f3903,Jennifer,Moore,customer197059@example.com,2021-05-03,Japan,bronze,1975-01-15,true
+2cb7eaf1-6955-4551-8513-331a0f0e6c5f,Charles,Rodriguez,customer169746@example.com,2020-01-24,France,silver,1963-11-21,true
+6f56da16-d65b-4cd1-a578-06805d4bc8b9,David,Lee,customer974737@example.com,2020-07-27,Mexico,gold,1977-01-07,false
+2d69e26c-657d-48f1-8a14-b53593e2686b,Betty,Hernandez,customer77421@example.com,2022-06-19,Canada,silver,1995-04-27,false
+edaa142a-0a6b-4bcb-b812-a412f3c90bac,Barbara,Davis,customer97411@example.com,2022-05-23,France,bronze,1976-05-03,false
+ce4639dd-b794-44b2-b46c-90ed30a7988b,Anthony,Smith,customer589602@example.com,2021-04-14,France,silver,2005-01-21,true
+7e89ce77-60da-4985-93bd-f00147a87f4b,Nancy,Hernandez,customer42814@example.com,2024-04-11,United Kingdom,bronze,1998-06-20,true
+3be66393-e06d-4f05-a9b5-d47c898ac5b4,Thomas,Lopez,customer956604@example.com,2025-10-07,Brazil,silver,1953-12-07,true
+21be6c0f-43c8-4301-b48b-f1178781c065,Thomas,Williams,customer336872@example.com,2021-01-28,Canada,platinum,1998-04-07,true
+6cf75d60-a29b-48e0-9460-38d580b52dca,Nancy,Miller,customer222020@example.com,2024-10-03,United Kingdom,bronze,1989-01-17,true
+2ee34da3-0970-477f-96f8-a47acd139cb9,Nancy,Jones,customer784171@example.com,2020-04-07,India,gold,1953-05-26,true
+4efd8cc6-fa12-44fb-9d2d-16f5c9f6a844,Jennifer,Rodriguez,customer57904@example.com,2020-10-15,Mexico,gold,1973-03-16,false
+2257208c-3141-4502-8f48-a0906c645b48,Richard,Anderson,customer661830@example.com,2023-07-19,United States,bronze,1960-08-12,true
+692ca75a-f56a-44be-a225-88a3ebb630d7,Lisa,Martin,customer793682@example.com,2020-07-05,United Kingdom,bronze,1995-02-10,false
+26b76395-9573-4363-a757-b72dac34f312,John,Martinez,customer637030@example.com,2024-11-27,Japan,bronze,1952-10-06,true
+3f9a28e0-cebb-4bbd-99da-47fa067dc9cc,Lisa,Wilson,customer144006@example.com,2023-04-23,Canada,bronze,1983-06-23,true
+a71a4059-f954-4fc4-9729-8718b0505854,Margaret,Jackson,customer581412@example.com,2021-08-02,United Kingdom,bronze,2001-05-19,true
+dfa0fac9-e0fa-4640-b4eb-2fa504592834,Michael,Lopez,customer320491@example.com,2022-05-17,Japan,platinum,1995-12-26,true
+01ac6e2b-1e96-4431-a34d-51aced7486a5,Karen,Rodriguez,customer232512@example.com,2022-03-06,United Kingdom,bronze,2000-11-23,false
+2f54fe5d-9f1a-4796-af0a-504133b36b6f,Sarah,Williams,customer676990@example.com,2023-04-05,United Kingdom,bronze,1967-09-17,false
+7028a9b9-6ca5-4b4f-b781-b333b1f7222d,David,Lopez,customer998761@example.com,2021-06-09,Australia,bronze,2005-07-31,true
+1592b2b9-1a9f-434f-bdb1-470522893d24,David,Taylor,customer203897@example.com,2025-01-19,France,silver,1977-06-04,true
+92609450-b1b4-42f3-a223-e426e4628df5,Charles,Lopez,customer594024@example.com,2023-07-19,Japan,bronze,1978-02-06,true
+d81d0032-1ac7-417d-999c-616a21c27fa6,Lisa,Anderson,customer747794@example.com,2023-02-07,France,bronze,1979-09-30,false
+815b1858-bc60-432a-9523-d4cc921ddab4,Barbara,Martinez,customer467991@example.com,2025-06-17,Brazil,bronze,2004-06-03,true
+1520f387-6784-4d9b-b3af-1b8d64b6792c,Margaret,Jones,customer295247@example.com,2022-03-15,Germany,gold,1956-11-10,true
+f7c6ebf2-29fd-438d-8ae5-763097ed7114,Thomas,Smith,customer891856@example.com,2024-07-17,Mexico,bronze,1953-04-16,false
+83ff74ce-bafe-4017-86c1-25f97b548acb,Matthew,Jones,customer686672@example.com,2024-02-07,Japan,bronze,2002-11-24,false
+5f2aa9cd-a5d0-4a40-894b-8646a0aa7e2a,Joseph,Moore,customer141384@example.com,2025-09-21,United Kingdom,bronze,1995-01-20,true
+96c9a106-4abc-44aa-a064-530ec9d57779,Margaret,Lee,customer251484@example.com,2021-11-10,Brazil,bronze,1964-04-14,true
+1edc34b1-3d18-4687-89d4-2423f124492b,Lisa,Taylor,customer772667@example.com,2024-01-09,United States,bronze,1993-10-01,false
+f5d7604c-65db-4aa4-8a00-07c26bc0a707,Linda,Johnson,customer388380@example.com,2022-04-26,Brazil,platinum,1982-05-30,false
+f5938b82-90cd-405f-9a44-ec3380334612,Mary,Johnson,customer925374@example.com,2023-08-20,United Kingdom,gold,1996-10-10,false
+0e397d9f-92e0-417e-87b0-f2e723f6fdb6,Lisa,Rodriguez,customer876427@example.com,2021-12-13,Japan,silver,1982-10-10,true
+53e741f0-df41-48f1-816f-f8627cb7d023,William,Wilson,customer542760@example.com,2022-07-01,Brazil,silver,1980-12-15,false
+413c83d5-32d3-47db-aaf7-97d35d8340a2,Karen,Smith,customer931267@example.com,2025-08-17,Canada,silver,1970-08-20,true
+1d63a520-8bc0-4d87-adb5-ce32bb35b19f,William,Miller,customer675734@example.com,2021-09-07,Canada,bronze,2004-01-05,true
+7e2b953e-76b8-483b-86ee-55a93dac072b,Linda,Anderson,customer694223@example.com,2023-09-14,United Kingdom,silver,1992-12-15,true
+80b1fd15-95d6-4f60-9fb8-daacb5f3e6b8,Anthony,Anderson,customer679700@example.com,2020-04-01,Australia,bronze,2001-06-14,true
+8cf87c49-acdf-41af-8e94-34edc9caa1f2,Thomas,Johnson,customer661120@example.com,2021-08-24,United States,bronze,1966-02-25,false
+666be604-f225-42ce-9d87-50797e56ea0a,Charles,Smith,customer629471@example.com,2023-03-07,United Kingdom,bronze,2004-05-31,false
+8e0911d1-7942-476c-9c26-4e0c13fc8665,Linda,Anderson,customer179852@example.com,2021-08-07,Mexico,gold,1966-04-26,false
+b036a720-8547-4b1a-9512-e1c369d7fd9a,Lisa,Hernandez,customer176868@example.com,2025-01-31,Mexico,silver,1970-08-14,true
+627e9042-5eb8-4d69-90e8-edce7ed93d0f,James,Miller,customer114844@example.com,2025-11-11,Brazil,silver,1963-06-02,true
+02cd61df-a60f-4261-8ddc-336b1b6469b6,Mark,Lee,customer499985@example.com,2020-06-08,Brazil,silver,1960-07-17,true
+17431518-40e0-411f-96b7-75b6ab0dc61f,Robert,Lee,customer692423@example.com,2020-01-05,Japan,silver,1983-03-25,false
+3809b90b-db7b-4a9f-b411-08b8f005f2e7,Betty,Taylor,customer241633@example.com,2024-04-10,France,silver,2001-09-08,true
+02e1b2d7-5da6-4e8f-afb1-c8651d93a592,William,Taylor,customer141386@example.com,2022-08-10,United Kingdom,bronze,1998-10-12,true
+a34c9ad7-7996-4f15-b060-b16b9af871a3,Daniel,Smith,customer6735@example.com,2025-11-10,United Kingdom,silver,1983-08-24,false
+ce26ae14-9ea0-44b2-bf30-9c141d4882ef,Barbara,Brown,customer429705@example.com,2021-09-25,Japan,silver,1972-10-03,false
+57f0159e-4124-4770-9ace-fd3d120f0af6,Barbara,Lee,customer593099@example.com,2023-02-02,Japan,gold,1987-01-27,false
+bdc50258-ddb6-4504-83ec-d915a3e2ee75,Barbara,Jackson,customer188401@example.com,2025-06-04,Germany,platinum,2001-10-28,false
+2345c53a-6b5f-42a6-a4f9-90fdc4741880,Robert,Brown,customer772523@example.com,2022-07-30,India,gold,1964-07-07,false
+595c0443-dd31-4364-b897-94d968cd1641,David,Jackson,customer825265@example.com,2020-08-01,Canada,bronze,1950-06-23,true
+7375ec28-9810-4be5-8dc9-c26b95b9be11,Sandra,Lee,customer495580@example.com,2024-11-18,United Kingdom,bronze,1969-11-23,true
+50f1160c-b678-4057-b596-2220dc2cc4ed,Richard,Wilson,customer760687@example.com,2025-11-04,Germany,gold,2003-08-08,true
+e18ce026-81b9-4136-b86a-1c8fa35aacb6,Anthony,Garcia,customer812187@example.com,2025-07-17,India,bronze,1996-06-26,true
+fccaadf4-3102-42e6-8b8e-9d0a5d738199,Karen,Moore,customer823041@example.com,2025-10-13,Australia,silver,1953-03-27,true
+54812e0d-1572-4759-a1a1-88145f39cab6,John,Rodriguez,customer166092@example.com,2024-06-24,France,silver,1986-05-17,true
+a16800e2-bf0d-495e-9bdb-65082f059c7f,Daniel,Williams,customer773722@example.com,2021-01-04,Brazil,bronze,2000-02-29,false
+2c8be362-6a4c-4745-9f70-9182cab7940b,Anthony,Rodriguez,customer365354@example.com,2022-07-15,Mexico,platinum,1990-10-19,true
+b0b82a84-5bfa-4ab2-90f6-a03a15d0fe93,Jennifer,Anderson,customer274791@example.com,2025-09-04,United Kingdom,silver,1995-02-21,true
+204649fd-2384-49a0-a235-9118a086606c,Thomas,Rodriguez,customer842945@example.com,2022-10-21,India,platinum,2000-07-10,true
+23ea8c20-eddf-47be-9fbd-b7d46f301398,David,Thomas,customer795268@example.com,2025-03-02,Mexico,gold,1993-03-29,true
+2f55fe89-b084-4ca1-90f1-4c72130cbddd,Christopher,Davis,customer402261@example.com,2022-07-30,France,silver,1981-09-05,true
+d73bc5a0-7416-4db2-a473-d077f17dd224,Anthony,Rodriguez,customer735861@example.com,2022-10-13,Germany,bronze,1980-09-06,true
+2bb5f54c-13c6-4807-bff6-b93d18eee9d9,Jennifer,Taylor,customer977639@example.com,2023-07-09,France,bronze,2001-06-21,true
+3496565b-90c6-4e2e-8fb9-68fb64e94a08,Lisa,Miller,customer524238@example.com,2022-08-19,Australia,gold,1968-07-20,true
+0e16d840-ba8a-47fa-bb2e-27f6aed451c7,Karen,Lopez,customer877960@example.com,2021-09-30,United Kingdom,bronze,1957-01-15,false
+ed793af6-1340-44a6-a854-8252ca7001fc,James,Jackson,customer644644@example.com,2020-06-22,India,bronze,1978-04-19,false
+ac7dfa6d-3d61-46f5-9279-5b6b96219feb,Jennifer,Moore,customer515646@example.com,2023-02-21,Japan,bronze,2001-09-26,false
+37378b24-bdb9-437e-8c9c-a0574e3b4078,Sarah,Johnson,customer502554@example.com,2025-08-20,France,bronze,1965-09-06,true
+dec1eed3-746d-419a-b5c4-a441ef0f63b9,Thomas,Thomas,customer733162@example.com,2023-07-16,United States,bronze,1968-11-27,true
+605fe553-aef2-48aa-8a89-3f2214c7c2fa,Barbara,Lee,customer342244@example.com,2022-11-29,Canada,silver,1971-04-11,false
+c3c64429-328f-4293-974b-09ee527a05a6,Jennifer,Taylor,customer384699@example.com,2024-10-02,Australia,silver,1983-05-27,false
+ab156484-ed7d-42a2-a515-ae01379aa5da,Joseph,Garcia,customer294212@example.com,2021-06-21,Mexico,silver,1958-12-17,true
+34638ffa-2f69-4551-bd47-f9873d71c288,Susan,Wilson,customer583316@example.com,2022-03-14,Canada,gold,1963-06-02,true
+1f934a78-4779-4d07-aba1-89ece069cf63,Susan,Taylor,customer186186@example.com,2021-07-04,Brazil,silver,1978-04-29,false
+091a4313-71b6-404f-966a-a96bc31b4c49,Sarah,Martin,customer264165@example.com,2020-07-14,Japan,bronze,1964-08-27,true
+61edad0f-5c2c-4bf2-8586-863c3f90ab64,William,Taylor,customer854350@example.com,2021-01-29,India,gold,1973-04-22,false
+f38eae45-5d5c-44c4-8efd-6df620ad1a8f,James,Anderson,customer361857@example.com,2021-05-11,France,gold,2004-04-30,true
+c1e311e7-dbdb-49e2-8027-6cab82761dab,Elizabeth,Lopez,customer819213@example.com,2023-08-24,Brazil,silver,1990-02-05,false
+b7edfafd-c703-429f-92c3-421140579f36,Elizabeth,Thomas,customer644473@example.com,2021-08-16,Canada,silver,1980-04-08,false
+b71aebd3-5d0f-42ad-a327-56f20a9b0c7b,Sandra,Williams,customer891136@example.com,2020-11-20,Canada,bronze,1978-02-15,false
+50de3ddf-2a7d-4276-905f-d83b9511a791,William,Lee,customer745943@example.com,2024-06-07,Germany,gold,1982-08-01,false
+827d7d3c-f6ae-4e23-9ae3-928366c92b91,Jennifer,Garcia,customer435098@example.com,2020-04-04,Canada,gold,1972-07-29,true
+3014aafc-ba8c-482d-8c9c-5e0b21578712,Jennifer,Wilson,customer221800@example.com,2021-02-25,United Kingdom,bronze,1992-06-14,true
+9f2894b4-5fbb-4ca5-ad71-09d837c6a87c,Richard,Moore,customer809382@example.com,2020-12-06,United Kingdom,bronze,1963-12-07,true
+7ca6a45b-6742-414f-8cf3-b2dd7081f0eb,Mark,Wilson,customer977842@example.com,2023-06-21,Australia,bronze,1975-06-30,true
+e14f12dd-8d66-4031-b6e7-44227e788c71,Thomas,Garcia,customer138654@example.com,2020-04-27,United States,silver,1979-03-06,false
+d1a588fe-e8bd-4567-a9a4-bb2d3f4d0ebd,Sarah,Rodriguez,customer914203@example.com,2024-12-27,Canada,platinum,1998-05-20,false
+d1892471-bc1c-491c-a79d-c841092ce3ea,Lisa,Martin,customer662701@example.com,2024-11-16,Brazil,silver,1997-11-21,false
+3c5609e0-276b-41ae-80e0-dd4adb42f03a,Sarah,Davis,customer506048@example.com,2021-01-01,India,bronze,1986-12-25,false
+bf7772f2-dee7-434c-8e33-7c3ae0b7bc8c,James,Moore,customer12068@example.com,2021-07-12,France,bronze,1998-01-03,true
+21bf30d8-3c19-4d2a-9b34-3115b592bcf1,Jessica,Taylor,customer967879@example.com,2023-05-12,United States,gold,1976-04-12,true
+8392eaad-fa8d-4dbf-b501-b58d2141633e,Barbara,Miller,customer575842@example.com,2024-08-13,Brazil,silver,1972-06-02,false
+e26f65ad-31ed-4fc0-8c2f-85bb466d7e37,Richard,Davis,customer869668@example.com,2022-12-13,United Kingdom,silver,1971-06-29,false
+1019d011-d34a-4086-9904-476342c08f02,Christopher,Jackson,customer299505@example.com,2023-01-06,Japan,bronze,1956-02-22,false
+7f1fd213-74b9-4129-94a4-bba6828aebd5,Christopher,Thomas,customer116717@example.com,2025-01-28,Germany,gold,1994-02-20,true
+de3d43a0-1d2b-4fb6-a247-f1cd4f56865d,Mary,Jackson,customer160540@example.com,2020-03-31,Canada,platinum,1975-04-24,false
+bd8e2b8e-e9ef-47b7-995b-28a057a640b0,James,Davis,customer763427@example.com,2021-01-04,Canada,bronze,1969-06-26,false
+0c8fcadf-d95b-4020-bbdc-60c26cefbeda,Betty,Taylor,customer824892@example.com,2024-03-01,India,silver,1952-11-05,true
+2c416799-7cee-45a3-94d4-86d0755d597a,William,Wilson,customer59760@example.com,2020-10-19,Brazil,silver,1967-03-30,false
+965b899f-3cd0-4678-8441-c878d0d0901d,Richard,Smith,customer857949@example.com,2021-05-14,Australia,bronze,1989-09-27,true
+e97b9e5b-d85b-461c-9965-d813c2eec13a,Joseph,Brown,customer209855@example.com,2025-11-04,Australia,silver,1978-01-01,true
+3449ac10-5106-48ff-9a7e-bc83146c0edd,Lisa,Johnson,customer660726@example.com,2025-11-03,United Kingdom,bronze,1976-10-22,true
+1867bb65-c0a7-452f-ad42-a73379cf269e,Nancy,Miller,customer906610@example.com,2021-04-07,Australia,silver,1979-02-11,true
+5a1dd389-972e-4222-b487-90755ce0920f,William,Martin,customer833978@example.com,2021-05-05,Japan,gold,1950-10-20,false
+7054be77-c8b7-4456-82c6-762c6efa995a,Karen,Jones,customer722846@example.com,2024-03-01,United Kingdom,bronze,1994-11-07,true
+eef2e029-5478-484c-902f-55a4cec34da0,David,Johnson,customer649696@example.com,2020-09-01,France,silver,1998-02-13,true
+b1153ab1-1f9f-47ec-b500-e4e767d71021,Linda,Hernandez,customer512540@example.com,2023-11-23,India,gold,1951-12-01,false
+7be02d8b-bb2d-4909-b02f-9a9bd0a2dd0b,Robert,Rodriguez,customer760587@example.com,2020-06-10,India,gold,2000-02-26,false
+33ff3dd5-2ac6-4482-88a3-ac0954d7f846,Charles,Garcia,customer199994@example.com,2023-11-25,France,gold,1974-09-13,true
+327c3ad1-aea8-43ad-bc28-ce03776fb2cc,Thomas,Jones,customer73222@example.com,2025-01-14,Germany,gold,1998-08-04,true
+77e202eb-2dac-4b9d-aba1-3502a35970e9,Christopher,Moore,customer814608@example.com,2024-04-01,Canada,gold,2005-08-07,true
+7d1a4ff6-430c-4edf-a294-b67b90d85d5b,Lisa,Williams,customer337272@example.com,2024-05-06,Australia,silver,1994-08-21,true
+504e4f9d-5100-474c-9722-1ed54772d0e2,Elizabeth,Hernandez,customer643818@example.com,2024-08-05,France,bronze,1996-12-09,true
+a4cabade-d446-4648-b532-7ea2e92ff5a6,Robert,Garcia,customer876763@example.com,2020-05-08,Australia,bronze,1967-03-11,true
+c6114654-7ba1-412a-92e3-4c9e3e4a0fd1,Christopher,Wilson,customer599749@example.com,2025-06-29,Brazil,silver,2002-12-16,false
+f3664b04-fad5-4e4a-bc6f-066688bd8ef7,Karen,Williams,customer232444@example.com,2020-02-23,Australia,silver,1957-03-05,true
+fde3bcd7-1498-4a86-af30-5a4aa0ee9449,Sarah,Anderson,customer379458@example.com,2024-02-20,United States,gold,1973-11-06,true
+09e5ee89-6a26-4e3f-944e-f3c4ef4b3396,Elizabeth,Williams,customer875991@example.com,2022-06-03,Brazil,bronze,1970-09-22,true
+844117a2-6d80-4ff2-b3c1-3c318252738b,Thomas,Davis,customer203500@example.com,2022-01-02,Brazil,gold,1987-04-01,false
+d97879aa-cb80-463a-9b51-b25def4b8177,Joseph,Anderson,customer708256@example.com,2021-03-02,Canada,gold,1999-05-05,false
+997d0f10-9fd0-4bdf-b99e-bb6fb6354d93,Jennifer,Jackson,customer690472@example.com,2024-12-19,France,platinum,1999-05-09,false
+fed2f003-a220-44ff-9c16-bd70e0c50abb,Barbara,Anderson,customer886893@example.com,2024-10-29,France,silver,2000-07-10,false
+7f564529-a1d6-4f66-a843-1bde913e1697,Sarah,Rodriguez,customer803903@example.com,2024-01-14,India,silver,1985-08-16,true
+fe1d131a-e329-46cd-ae14-c7690abd5dcd,Elizabeth,Lee,customer37346@example.com,2020-03-07,Brazil,bronze,1977-01-29,true
+54766539-dade-4950-811d-8ffc62bca77d,Michael,Hernandez,customer233665@example.com,2020-03-29,Germany,platinum,1995-11-14,true
+e5dc2e07-61d6-4f74-9416-3f96b7554b80,Mary,Thomas,customer99867@example.com,2023-12-27,Canada,bronze,1982-12-07,true
+2e5badff-d095-42e4-8388-e8f442c1c976,William,Martinez,customer245312@example.com,2021-01-11,Mexico,bronze,1969-07-04,false
+c26b2c3b-4ba3-4c28-8c5e-730adbc33445,Jessica,Garcia,customer832420@example.com,2025-06-22,Mexico,gold,1958-07-22,false
+2b7bf7a4-60b8-43ff-9d5b-e04e9d54e469,Lisa,Martin,customer40186@example.com,2024-04-11,United Kingdom,gold,1980-01-01,false
+f4cdbdfb-800e-408d-835d-4d1d2d7a28b9,Sandra,Brown,customer437754@example.com,2022-07-17,Mexico,platinum,1984-04-25,true
+0a8b791d-4885-44f8-981b-b81a7f0b25a4,Mary,Hernandez,customer550855@example.com,2021-09-04,France,silver,1969-10-23,false
+bba6ce31-c9b5-429c-819f-ab4400ded27d,Matthew,Lee,customer468262@example.com,2025-08-29,United Kingdom,bronze,1975-12-31,true
+d19e495f-4622-4861-af0d-de959c9ce5bc,David,Williams,customer139610@example.com,2025-05-03,Mexico,gold,1999-03-06,true
+ec30bc08-38c6-43ed-a084-58dd57ef30cf,Thomas,Anderson,customer418885@example.com,2021-06-18,Canada,silver,1967-10-10,true
+83864970-13df-4225-ad53-36408d900b79,Karen,Moore,customer589426@example.com,2022-10-05,Australia,bronze,1988-08-01,true
+fe288ebd-24fb-40ca-bc89-7e4c32c07dd9,Nancy,Anderson,customer118996@example.com,2024-09-30,France,bronze,1978-10-10,true
+073e6275-3c31-4105-ab13-bddecc92a562,Elizabeth,Garcia,customer808069@example.com,2023-12-03,Mexico,gold,1989-09-03,false
+a8fd6965-8792-40dc-91bd-79764703a6a1,Sandra,Davis,customer48057@example.com,2022-03-28,France,bronze,1957-09-12,true
+652bb36c-e32e-4778-a898-6f383e88838e,Karen,Jones,customer255854@example.com,2023-03-24,United States,bronze,1959-12-26,false
+06b21482-73a5-4b48-9604-784a808d061f,David,Miller,customer24853@example.com,2022-05-17,Australia,silver,1973-03-16,true
+10baf2dd-eff6-4577-922e-2a222d11e2b9,Daniel,Smith,customer729834@example.com,2024-03-22,Mexico,platinum,1997-04-06,true
+e6de21b3-e36a-4be8-962f-102a46e6cd62,Mary,Martinez,customer179593@example.com,2022-04-02,Mexico,bronze,1991-09-18,true
+ee24cc5b-a1e0-4816-a1cd-72b55dd16524,Richard,Rodriguez,customer70832@example.com,2024-01-15,United Kingdom,bronze,1984-09-04,false
+55f84b0f-2cb2-479a-b3b0-2c1a742ad2ec,Daniel,Brown,customer534243@example.com,2023-07-16,India,gold,1997-09-09,true
+41512834-3fe3-4725-92e1-be3266e21488,Thomas,Thomas,customer209535@example.com,2020-03-29,United States,bronze,1997-06-30,false
+255dea67-b3bd-4613-9a76-a29d88ec77c6,Lisa,Garcia,customer413509@example.com,2020-03-16,France,silver,1981-11-19,true
+a29cac91-36ce-4a03-aa91-c1415643c4cf,William,Johnson,customer526600@example.com,2022-11-21,Japan,gold,1952-08-23,false
+a4dc1975-185f-4550-9b16-26625bef74f9,Robert,Hernandez,customer237540@example.com,2024-05-28,Canada,bronze,1984-04-16,true
+3a8cbc3e-09ea-49ca-ba75-d49b1afab95b,Linda,Martin,customer438605@example.com,2021-09-17,Japan,platinum,2004-04-23,true
+fd2a412f-2190-4a4f-bafc-4a95165b1b09,Christopher,Jones,customer217800@example.com,2022-04-08,Canada,bronze,1996-12-29,false
+37473ca0-437a-44d4-bc68-166ccb392f36,Matthew,Jones,customer954157@example.com,2021-10-09,France,bronze,1997-10-25,true
+97cdcd9f-2bfb-420c-b68c-ff1e5a387925,David,Jones,customer194079@example.com,2020-04-30,France,gold,1987-02-23,false
+078654a0-e152-4947-9e51-93843939e273,Lisa,Rodriguez,customer465523@example.com,2021-09-14,Australia,bronze,1966-07-29,true
+c57e0313-0d12-4f29-86f0-236af8a8b5c6,Karen,Rodriguez,customer642709@example.com,2022-08-03,Mexico,bronze,1952-05-04,false
+09c3514a-d943-4f04-befe-5f0fa5556a84,Thomas,Lee,customer141600@example.com,2025-04-04,France,bronze,1984-10-05,true
+b2fb958c-7e0d-45c4-9967-68133aa32ace,Michael,Davis,customer172742@example.com,2020-05-12,Japan,gold,1951-05-07,false
+87e5d319-391d-4fb0-8011-9d4117c102da,Lisa,Miller,customer234365@example.com,2022-04-17,United Kingdom,bronze,1989-05-30,false
+6367c2d3-476e-42f3-897b-06ab1482e09c,David,Thomas,customer722276@example.com,2022-10-07,Japan,silver,1953-10-02,false
+5f980b20-ad80-4758-8448-d7bf22ec14f0,David,Wilson,customer756185@example.com,2020-06-06,Brazil,bronze,1990-12-28,true
+0e6e7e18-f4b2-4ef9-b43f-8da92d088356,Linda,Moore,customer921418@example.com,2024-06-08,United States,silver,1996-04-21,true
+095c2e89-2308-468f-9779-fc1d0fc591fa,Elizabeth,Thomas,customer200072@example.com,2024-06-18,Germany,gold,1975-08-26,false
+3d30588d-45c7-4260-8384-a3ca808086bd,Karen,Johnson,customer309721@example.com,2025-10-18,Canada,silver,1990-07-11,true
+1f5f290c-8678-40ff-826f-7ac9422977fa,Patricia,Garcia,customer525977@example.com,2021-07-08,Japan,silver,1990-06-14,true
+dfc836b4-5a7d-4178-a00c-4bcc109b8219,Charles,Miller,customer476718@example.com,2025-02-05,United Kingdom,bronze,1964-09-17,true
+c2e5573f-4a04-4bde-b8bd-5f4949d13da2,Patricia,Thomas,customer96620@example.com,2024-01-26,United Kingdom,silver,1984-06-16,true
+b3e3c781-0d32-4a41-add2-b86d6d303926,Sarah,Wilson,customer398073@example.com,2020-06-28,Canada,platinum,2000-09-25,true
+67256582-4ebb-446c-bd9a-e9b9caff1849,Margaret,Jones,customer170999@example.com,2022-01-02,United States,silver,1977-10-08,false
+600f9d3c-13e4-461d-a1fc-53581542dab6,Christopher,Garcia,customer303808@example.com,2021-04-26,Canada,platinum,1950-04-26,false
+04b32454-ce78-4355-861a-bf2722d68441,Joseph,Taylor,customer13800@example.com,2025-08-04,Brazil,gold,2004-07-18,true
+73351fdb-a0b6-4a54-9eb2-4e0d1a756466,Charles,Taylor,customer228408@example.com,2025-02-01,Japan,silver,2003-12-09,true
+db6535ed-0cee-4a12-962d-a717cf6a183f,Sarah,Rodriguez,customer926020@example.com,2022-04-30,United States,bronze,1954-12-10,true
+15324c15-2be7-4bae-8757-f9f09d536e96,Margaret,Johnson,customer153436@example.com,2023-05-07,France,platinum,1954-05-26,true
+8ca5aa35-c8a4-49ef-9a66-3cbfcb12cbf3,Nancy,Martinez,customer170172@example.com,2021-12-27,India,gold,1982-04-25,true
+bd756203-c7fd-4f49-98d8-e4918ddafbd5,Elizabeth,Hernandez,customer806843@example.com,2024-02-18,Japan,gold,1988-05-03,true
+0c17e6e4-a0f4-4ea3-ba46-4c81fa488b7a,Jessica,Jones,customer308057@example.com,2021-05-14,Germany,bronze,1987-02-14,true
+137870e3-0f1c-4c46-aec9-334fe0c6916c,Mary,Brown,customer642784@example.com,2020-12-25,India,gold,2004-04-04,false
+c4984654-2089-4854-be99-71b175f8ee48,Karen,Hernandez,customer448798@example.com,2022-11-29,Brazil,silver,2005-11-30,true
+6cf0ec11-7ee0-4e59-85f7-1d2fb612078b,Charles,Taylor,customer645129@example.com,2025-10-29,India,silver,1966-02-21,true
+474e0379-f682-476b-8ba0-2eb889af5441,Elizabeth,Miller,customer744007@example.com,2020-01-07,United Kingdom,bronze,1960-07-31,true
+9d11a308-614d-4da6-ad72-f6fb0370df1d,Karen,Anderson,customer839403@example.com,2024-08-22,United States,bronze,2000-04-11,true
+b5f39c3f-8e84-4729-b3a4-b2d5d6adc99a,Christopher,Miller,customer12846@example.com,2023-02-27,Germany,gold,1977-08-12,false
+f8a86fa5-9ad4-4356-bc4e-7a5e149391e9,James,Brown,customer805291@example.com,2023-09-27,France,bronze,2001-01-15,true
+4b6f71d1-8bf4-4dff-bd4f-8f2013abd9fb,Jennifer,Miller,customer873460@example.com,2023-09-15,France,platinum,1992-12-25,true
+687a038b-b4c6-4dcd-9caa-932c9e79e0ad,Robert,Taylor,customer678015@example.com,2021-09-28,India,gold,1998-03-05,false
+073fdfef-195e-461b-a182-0a1e55724834,Anthony,Anderson,customer823072@example.com,2020-08-17,Brazil,bronze,1978-04-22,true
+967d8d80-023c-4588-89b5-933ac52e1b7d,Charles,Hernandez,customer219379@example.com,2023-12-19,United Kingdom,platinum,1975-03-01,false
+274bdb37-8804-4b0b-ac6e-bbb46821e084,Christopher,Jackson,customer394468@example.com,2021-11-10,Mexico,silver,1966-10-24,false
+596b4394-63ac-49e0-a9a7-03e743d9fea7,Margaret,Hernandez,customer740525@example.com,2020-05-09,Germany,silver,1994-08-05,false
+f0ace912-cf90-4435-9e45-450c8e2adc89,Anthony,Martinez,customer474858@example.com,2022-06-04,Brazil,bronze,1960-01-26,true
+b2c392a0-69a3-4440-8401-0762fdb9a199,Michael,Williams,customer816572@example.com,2024-12-22,Brazil,bronze,1993-04-20,true
+e5da195c-6572-4773-8f45-ed494d761545,David,Taylor,customer200451@example.com,2023-06-25,France,bronze,1958-10-25,true
+d3ad7421-f3be-4d49-8696-af861107cd06,Lisa,Johnson,customer216154@example.com,2025-02-24,Japan,gold,1996-11-11,false
+9745f03d-f43b-4e2f-a24e-c2144cba9f01,Mary,Lee,customer978626@example.com,2020-12-22,France,silver,1954-02-20,false
+4b0e7375-e061-4987-8495-6230468e1749,Charles,Martinez,customer24572@example.com,2022-05-09,France,bronze,1975-09-17,false
+f9f5a9b1-56ed-4b96-a154-79ab1158c3e9,Joseph,Brown,customer811326@example.com,2023-01-21,Canada,bronze,1960-04-08,true
+8179eaf4-fa22-48c8-81ef-419ca1839c26,Sarah,Moore,customer654205@example.com,2021-02-23,Australia,silver,1999-04-15,true
+4c767eda-7dd5-425a-a8ca-4a852f40cf2a,Daniel,Martinez,customer990098@example.com,2022-09-29,Canada,bronze,2005-01-07,false
+e8900a1a-a8c4-493c-a49d-6519acaafc77,Robert,Smith,customer54190@example.com,2025-04-12,United States,bronze,1954-10-29,true
+e35cb239-ecef-4669-b3ac-a07059e61d8f,Jennifer,Lee,customer411954@example.com,2024-12-31,Mexico,bronze,1979-10-25,true
+2f276c2e-53dc-4068-ba57-da583d06cc9e,Matthew,Thomas,customer968609@example.com,2021-06-23,United Kingdom,gold,1992-01-05,true
+f9752c4d-2e06-409b-b665-81fd41c08083,Nancy,Thomas,customer326469@example.com,2025-04-11,Australia,platinum,1962-11-23,false
+1febcd3f-cb01-4e60-8a73-d3a335eadfb0,Barbara,Wilson,customer958204@example.com,2022-01-21,France,gold,1979-02-19,true
+e36dcf22-a199-4262-a20c-e2ffa8868d14,Jessica,Brown,customer69540@example.com,2023-12-10,India,silver,1965-04-28,false
+d9287be8-e48a-4f0f-8316-169e786cae10,Charles,Jones,customer634801@example.com,2025-09-11,United Kingdom,silver,1959-08-07,true
+f6d6aa28-c6c8-4eed-8708-04ed380d1478,Elizabeth,Jackson,customer831924@example.com,2025-03-03,Japan,silver,1971-05-28,true
+11982360-6841-4b58-84d1-3ed71037fa45,Richard,Williams,customer506806@example.com,2023-10-27,Australia,gold,2003-01-07,false
+9c2a071a-8e13-4fc2-8d3a-014bb72841e2,Betty,Hernandez,customer595764@example.com,2022-08-25,Canada,silver,1956-12-27,false
+98930a9c-77c5-4174-bba0-c19804b1993f,Charles,Lee,customer120876@example.com,2025-03-11,France,silver,1989-12-10,false
+0d9a2c31-4af7-425e-8a06-a5bdca0e04c0,Karen,Brown,customer73988@example.com,2024-04-01,France,silver,1955-07-08,true
+5b153ed9-cf1e-4a33-b117-88852c231401,Robert,Martin,customer857721@example.com,2020-01-01,Canada,silver,1990-08-22,false
+0f7c9438-fcbb-4d80-8376-6f12ad596987,Charles,Thomas,customer646474@example.com,2022-03-12,Australia,silver,1978-05-28,false
+6d180cc3-3088-4de5-b80d-1a10182e41a5,Sandra,Anderson,customer964118@example.com,2023-11-11,United Kingdom,silver,2004-11-10,false
+97568ec4-2994-4153-b5a3-81a65dd33f78,Robert,Martinez,customer889811@example.com,2020-09-12,France,platinum,1954-10-07,true
+53502dac-2dbb-4b2f-8163-11c39588244e,Anthony,Lopez,customer588234@example.com,2021-03-25,Germany,gold,1971-02-08,false
+473e676f-dd42-4c41-9a3d-a21bcae9ed4e,David,Wilson,customer656584@example.com,2024-07-21,Japan,silver,1968-12-13,false
+9a4e9275-3d68-4eff-92ff-3102bdaa7945,Michael,Jackson,customer146824@example.com,2024-04-24,France,gold,1963-11-04,true
+51941ee8-f790-4f4e-8389-bb8b6b32e2a3,James,Williams,customer141800@example.com,2020-03-05,Canada,gold,1993-08-31,true
+1d2a7c85-31b9-4afd-ac30-5bc5f6a406f0,Robert,Anderson,customer89776@example.com,2025-02-10,Mexico,platinum,2005-11-30,false
+8db701ee-58ea-4984-8489-04253e0ad745,Anthony,Thomas,customer579866@example.com,2024-04-24,France,bronze,1988-02-09,false
+82457ede-b261-46ba-b25b-69bf1a34510c,Lisa,Davis,customer888938@example.com,2025-08-17,Germany,silver,1998-12-31,true
+62ab7dc8-8eda-4bcb-b278-f10a9c5c4a00,Charles,Taylor,customer40704@example.com,2024-02-18,United Kingdom,silver,1957-03-08,false
+f8465529-770c-430a-b477-0e1e782c3be4,Thomas,Williams,customer488521@example.com,2025-11-13,Mexico,bronze,1992-05-21,true
+7f6aacf0-6998-4237-9e66-5da618e0f706,Christopher,Jackson,customer718303@example.com,2023-07-03,Mexico,bronze,1980-10-27,true
+e14a2422-1fc7-4e79-bc20-6ae84d312187,Joseph,Moore,customer492644@example.com,2025-04-05,Mexico,gold,1987-10-09,false
+ead213ae-2a23-4ba4-997b-376cde534182,Jennifer,Johnson,customer304257@example.com,2023-05-30,Mexico,bronze,1992-06-13,true
+110ad381-33f6-4056-8c13-7db02a11cdf8,Elizabeth,Lee,customer689201@example.com,2020-04-21,Germany,silver,1961-05-18,false
+fe8f94e1-97e0-49bf-8a77-086300dbe6c5,Robert,Lee,customer265294@example.com,2023-02-24,Germany,gold,1951-04-11,true
+f7a7bfcf-5bc1-405a-beb0-6fc92a613018,Charles,Jones,customer955342@example.com,2025-01-03,France,gold,1973-06-09,true
+0a85e896-bc24-4d05-ade9-0acc93eaf0ac,Jennifer,Moore,customer509473@example.com,2020-05-15,France,platinum,1963-01-06,true
+af72ed54-bbdb-4171-a85c-97b756b52c33,Jessica,Anderson,customer879302@example.com,2024-04-18,Australia,silver,1965-01-03,false
+ee2b078e-cf2c-4305-b75d-c2b70b693876,Christopher,Rodriguez,customer57964@example.com,2021-04-20,United States,bronze,1985-10-10,false
+b2bc7ea4-8e4e-4791-bd86-9d9b101c6000,Matthew,Jackson,customer783395@example.com,2022-08-15,Japan,silver,1984-12-29,true
+1add5abb-5c37-45bd-8e8e-eeec800d5d4f,Margaret,Anderson,customer557208@example.com,2020-02-18,Germany,platinum,1990-04-07,false
+74badd8f-8b0e-44b0-8704-27a09ae042ce,Nancy,Johnson,customer557011@example.com,2021-02-02,Brazil,silver,1988-09-26,false
+7f10f4d1-a718-41ad-b098-e1b7e5c8d1c2,William,Rodriguez,customer352238@example.com,2021-02-06,Germany,silver,1985-02-03,true
+39f51f7b-9065-4e9d-b26b-90cc510a0e03,Nancy,Martin,customer770983@example.com,2022-03-09,Brazil,bronze,1966-02-21,true
+95982da8-b21a-4ebf-8ba4-5fd0e8889a9b,James,Williams,customer706483@example.com,2020-02-18,Japan,bronze,1959-04-28,false
+b3084a14-bd04-4c4e-996f-0032314f8f68,Lisa,Martinez,customer231074@example.com,2022-10-28,Australia,bronze,2005-07-27,true
+561271b5-8f11-469e-b33f-4a052311a019,Karen,Miller,customer985094@example.com,2021-05-13,United Kingdom,bronze,2004-04-01,true
+3d1b7265-0b95-467b-adcd-f7946cca136e,Patricia,Garcia,customer940525@example.com,2022-11-03,Germany,silver,1956-10-17,false
+f77a0088-66f7-479f-9850-2029b757c117,Susan,Hernandez,customer807731@example.com,2022-11-20,Canada,gold,1974-11-17,false
+7fd9318f-ae3a-410e-8d74-139eaee0673f,David,Johnson,customer408466@example.com,2022-11-23,Germany,bronze,1956-03-24,true
+a36dc4a9-bcb8-4c69-aea5-917faf6343bb,Richard,Garcia,customer640947@example.com,2025-07-08,United Kingdom,bronze,1988-09-09,true
+2cff7126-3abb-4964-8268-b691ba639478,Joseph,Rodriguez,customer957940@example.com,2021-02-27,United States,bronze,2001-04-04,false
+4c325cdd-6f6b-46b6-9f8e-ad40e64621ee,Mark,Taylor,customer20676@example.com,2021-09-01,United States,platinum,1985-01-12,false
+16b7d570-f3f9-42c0-92f6-7b9b846a2146,Richard,Martin,customer949560@example.com,2020-01-16,Brazil,gold,1994-01-08,false
+add6f0c2-dd94-412e-a032-78db7e4cd23c,Lisa,Williams,customer886049@example.com,2022-07-14,United States,bronze,1993-04-01,false
+92fee37f-b860-44eb-a3ef-7ceed0827f06,Nancy,Martinez,customer350636@example.com,2024-06-28,United States,silver,1958-02-18,false
+5abdabd5-80c6-427d-8ce6-d50e1b63c6fe,Anthony,Thomas,customer85365@example.com,2023-04-02,Australia,bronze,1953-07-12,true
+1929a778-fda1-4f04-9c5c-625c52de621c,Daniel,Wilson,customer314388@example.com,2021-03-13,France,silver,1989-04-17,true
+aab6547c-a1a1-47bb-9739-463e14ea512e,Michael,Smith,customer38432@example.com,2022-09-03,India,bronze,1998-06-30,false
+c62d3cd1-0f31-43b8-8285-c74823b9f012,Anthony,Thomas,customer560876@example.com,2020-03-08,United States,bronze,1980-04-19,true
+845112ad-920b-4164-aa61-9bd307bc9681,Patricia,Miller,customer426205@example.com,2025-11-12,India,platinum,1998-02-20,true
+d0d06a0c-dc8d-4e1c-bf46-38505884caf6,John,Johnson,customer970739@example.com,2021-08-02,India,silver,1992-04-10,true
+bb47a7ef-08d9-4278-be60-af8e3e07f3de,Daniel,Jones,customer255471@example.com,2020-02-28,Canada,silver,1977-07-28,true
+7039943d-0dd0-4d84-8c00-8d8470f169af,Karen,Garcia,customer479344@example.com,2020-09-18,United Kingdom,bronze,2003-05-19,true
+57765a05-811c-49f4-96e7-b885497f4d0f,Betty,Miller,customer67175@example.com,2024-10-11,France,gold,1986-01-25,true
+6efe9959-999d-42a4-9f54-27ea6438ac2d,Anthony,Miller,customer338211@example.com,2020-07-05,Mexico,bronze,1955-09-03,true
+0863b205-ca86-4444-8481-cbcbcbb38c9c,Susan,Garcia,customer795348@example.com,2024-02-24,Brazil,bronze,1971-11-10,true
+2dbb1cec-2236-4626-951f-642fe4ef9f2e,Patricia,Lee,customer140849@example.com,2024-03-20,Canada,bronze,1993-09-08,true
+59ebb96b-362d-4980-b30e-300c9b6e342a,Jennifer,Williams,customer8574@example.com,2023-03-08,Japan,silver,1992-09-14,true
+a4b877e2-58c0-4ca3-8738-c9663c0f1a99,Christopher,Rodriguez,customer151038@example.com,2025-11-12,India,silver,1965-08-29,true
+0395d7a7-cc60-43dd-95c4-77c646f7d8a9,Jennifer,Taylor,customer626236@example.com,2020-12-26,Germany,bronze,1950-05-30,true
+bdae501f-9c22-47e2-b81b-5db66a97a711,Thomas,Brown,customer124215@example.com,2024-01-22,Brazil,silver,1991-08-25,true
+9453e22c-44ea-419d-b8f3-282df2a51b8d,Mary,Miller,customer290854@example.com,2021-04-06,Canada,silver,1992-07-24,true
+a00e34f8-1417-424d-808d-2a543dd217d1,Sandra,Johnson,customer703695@example.com,2020-08-09,France,bronze,1988-12-30,false
+db132771-3141-4b7e-97fa-aa11a8ad94ff,Patricia,Johnson,customer46421@example.com,2021-12-21,Canada,gold,1993-07-08,true
+d90b33a1-47bf-4156-8d88-2185af58246a,Linda,Thomas,customer939558@example.com,2023-08-28,Japan,bronze,1979-03-22,true
+6629168c-ca50-4a2f-816e-ed08cd7da111,Linda,Brown,customer342974@example.com,2022-08-29,Japan,gold,1983-09-10,true
+1c5e035f-dc33-42cd-8cd8-e5ae5f41fa22,Charles,Taylor,customer494869@example.com,2020-08-10,Japan,bronze,2004-09-03,false
+7d9f9935-7679-4e99-be0e-8b3cc44a99e5,Robert,Thomas,customer392627@example.com,2022-03-06,France,platinum,1968-02-22,true
+99e942d6-3080-4b77-8a1d-de9218d43134,Charles,Johnson,customer726835@example.com,2023-02-23,Canada,bronze,1991-10-07,true
+c3e3f839-d8e1-4b31-b262-29286113c8fa,David,Davis,customer798273@example.com,2023-04-23,Mexico,bronze,2004-11-11,true
+711ed9be-2934-4d95-909d-b6c37c38a3d3,Susan,Moore,customer91674@example.com,2025-06-26,Australia,silver,1991-07-08,false
+ee2d851f-8296-4a39-81a5-e716d66bda9e,Margaret,Davis,customer772939@example.com,2022-10-12,France,silver,1969-12-14,true
+4fbf36e3-4bf6-4e4b-908b-d32fadda90a1,Charles,Smith,customer959141@example.com,2024-09-07,United States,bronze,1992-03-23,true
+3c986676-8ef3-4946-a9c9-c81b4ea2f9bb,Thomas,Wilson,customer447376@example.com,2025-05-17,United Kingdom,silver,1971-07-31,true
+81dc67f6-68b1-44ba-9747-b3236475172a,James,Anderson,customer790660@example.com,2022-06-11,Canada,bronze,1971-06-13,true
+731178af-c1a5-45c7-8b50-6417251800d7,Jessica,Martinez,customer17703@example.com,2021-10-24,India,gold,2002-05-13,true
+c1a2435d-1296-46a1-869d-0a98ebc03860,Joseph,Jones,customer477935@example.com,2024-07-18,Canada,gold,1983-03-26,true
+399a9800-58fb-4dac-b4c2-accad01d3e75,Christopher,Williams,customer903176@example.com,2024-04-25,France,silver,1976-08-10,false
+8e881caf-a7a2-47b0-ac55-cb6ef081876f,Karen,Jackson,customer732963@example.com,2022-04-28,United Kingdom,silver,1980-02-13,true
+e3abde46-b993-4e3b-88f4-312b6e6ce468,Sandra,Lopez,customer540740@example.com,2020-07-30,United Kingdom,bronze,1991-10-01,false
+fd3faf2d-9246-4865-8beb-d7e464f98de5,Jennifer,Jackson,customer385232@example.com,2020-10-01,Brazil,gold,1968-05-14,false
+fc1e74bf-8ddb-4aa0-8fb1-1557137ad0aa,Sarah,Brown,customer251224@example.com,2025-05-13,Mexico,gold,1968-10-27,true
+494ecde3-6e0d-47bf-ba77-7b133536128f,Barbara,Rodriguez,customer337030@example.com,2025-08-24,Japan,bronze,1955-09-08,false
+26a85d0d-2dd8-48f8-b4a1-c0459b6c1481,Thomas,Moore,customer510845@example.com,2021-05-17,India,gold,1997-10-21,false
+da1780de-6546-4cfe-a3c8-46454fd51fbf,Barbara,Williams,customer652114@example.com,2022-02-10,India,bronze,1985-01-18,false
+49410b49-7d45-4f97-90c4-8b5f4e418a3a,Patricia,Garcia,customer81685@example.com,2023-02-04,United Kingdom,silver,1994-07-12,true
+8d4399d1-f5fa-48a4-bf25-fe5f97ed0bb5,Christopher,Smith,customer546980@example.com,2023-04-15,Japan,platinum,1998-07-29,false
+91420957-48df-4198-a5be-8b83e6631bed,Susan,Thomas,customer364541@example.com,2020-03-28,Germany,bronze,1951-12-24,true
+250a98af-2508-4573-a8fa-d9317ebc70a2,Thomas,Hernandez,customer876505@example.com,2024-08-13,Mexico,bronze,1979-04-11,false
+9382068b-8da8-414a-8d39-704e28c613cb,Elizabeth,Martin,customer481255@example.com,2021-06-24,Germany,bronze,1973-04-29,false
+cdea0095-ad7b-4bf6-91f1-1cab728ee4d8,Matthew,Johnson,customer303143@example.com,2021-08-30,France,bronze,1964-12-04,true
+7dab3f13-866b-41c2-b9b2-671d98e9fbbc,Sarah,Martinez,customer747389@example.com,2022-01-16,Canada,gold,1963-10-09,true
+a1384fc7-9e4b-4ecc-a7bf-bb74b77f5fe0,David,Martin,customer44150@example.com,2021-06-02,India,bronze,1966-07-21,true
+b679fc22-0785-48fc-b8e6-55fcd2ee6eb9,David,Lopez,customer698883@example.com,2021-08-28,France,silver,1964-08-02,true
+2bb4295e-0b05-49df-b846-c91d26096d42,James,Wilson,customer966144@example.com,2025-08-07,Canada,platinum,1978-09-23,false
+f65a00b2-061b-47bb-82bd-cb59f2b28455,Daniel,Martinez,customer679684@example.com,2025-04-25,Germany,platinum,2001-06-21,false
+d518a2d9-79e1-4d47-b58a-f5d9deb2019b,Daniel,Brown,customer356136@example.com,2025-05-15,United States,bronze,1999-06-06,true
+ff2a749a-67cd-462b-a8a8-2808596a2d30,Karen,Davis,customer422139@example.com,2024-12-31,France,bronze,1954-12-09,true
+8fdeda46-9a77-4711-8ffe-e6943f2845b0,Thomas,Davis,customer612772@example.com,2023-02-12,Australia,bronze,1998-04-21,true
+b8c0989d-54fa-4ca1-848e-aec955cf9f0b,Richard,Miller,customer537648@example.com,2025-07-01,France,silver,1995-11-23,false
+ae0f2fec-01be-4504-b022-6730607fc109,Robert,Anderson,customer417869@example.com,2024-02-23,Japan,bronze,1975-07-16,false
+35cb77a5-9644-42e0-ac2e-3170ea5129e6,Margaret,Jackson,customer468220@example.com,2020-12-24,Australia,gold,1989-11-08,false
+a8cb3d1b-020b-41b3-bbee-dd25eab85b63,Joseph,Martinez,customer843725@example.com,2021-11-01,Japan,gold,1987-02-28,true
+d82dc49e-ff97-4d55-8321-a42497190cef,Michael,Martinez,customer151616@example.com,2025-04-28,Brazil,platinum,1955-12-07,false
+e438dd50-6fce-44cf-a51c-1f43b4530fde,James,Anderson,customer93744@example.com,2023-01-24,Japan,bronze,1991-06-17,true
+3cddacdf-6ad8-4968-b53e-5de3214f909d,Jennifer,Wilson,customer209936@example.com,2023-03-31,Brazil,silver,1977-02-03,false
+5b9caf02-cd47-4a37-804a-a661503c58a2,Sarah,Thomas,customer519101@example.com,2022-07-08,United States,gold,1963-10-27,false
+85faffd5-53ce-4351-a3e3-a582c5408f27,Christopher,Martinez,customer131208@example.com,2024-09-04,Canada,silver,1971-12-16,true
+264beaf0-93df-4935-bdaf-13dd8bf8fa67,William,Taylor,customer802865@example.com,2020-09-30,Mexico,gold,2002-02-17,false
+f3ef89f1-fe1b-4fb7-bac7-b8b87f22fa47,William,Taylor,customer911526@example.com,2021-05-04,France,silver,2001-08-11,true
+45e7a69c-2e9e-4679-95f0-2dc5e14eac82,Jennifer,Martin,customer273144@example.com,2020-08-27,Canada,bronze,1962-02-26,true
+ac6e29b9-7fe7-470b-98c8-6720bb5f8168,Barbara,Anderson,customer286915@example.com,2023-12-29,United States,bronze,1997-07-07,true
+3fb83d0f-b3ca-4c71-8efe-d514fda31f3c,Michael,Garcia,customer539828@example.com,2021-01-22,Mexico,gold,1998-10-12,false
+c13e0783-dcd8-48c1-bb34-d2f07cfa0dbc,Margaret,Martinez,customer867985@example.com,2023-01-16,France,bronze,2002-01-14,true
+43bad099-2a9d-4176-949c-6703bd6a43eb,Robert,Moore,customer14524@example.com,2023-02-26,France,gold,1986-12-18,true
+b1f5f465-7fa7-4cd9-a99d-f0ab7f369b04,Michael,Jones,customer108392@example.com,2025-08-23,Australia,gold,2000-02-14,true
+3b0bece6-f3b2-441e-8294-39786df13034,Joseph,Williams,customer438619@example.com,2021-04-22,Canada,platinum,1993-01-07,false
+98281acb-20c1-4b56-867a-cea4281ecc35,Anthony,Thomas,customer146766@example.com,2025-11-12,France,bronze,1977-05-02,true
+e5eba112-b2c0-4b73-8fb7-a46c704348b0,Patricia,Davis,customer855142@example.com,2021-06-11,Canada,silver,1977-07-31,true
+1cde8627-905f-42e3-94eb-55179d3850c5,Susan,Brown,customer83423@example.com,2020-11-14,United States,gold,1988-09-09,true
+e968a0f3-680b-4d7f-86dc-23f4c8944ca6,Mary,Moore,customer114054@example.com,2020-08-30,India,bronze,1972-09-12,true
+bdb4dd2e-d1f6-4b61-b2a1-de95ba928450,Nancy,Smith,customer317298@example.com,2021-01-30,United Kingdom,platinum,1968-06-05,true
+dc8e1d9f-88f9-4d5b-9057-904b512565d9,Nancy,Lopez,customer194757@example.com,2020-04-29,United Kingdom,bronze,1974-11-20,false
+13434d21-dd38-49c7-9a66-09681772bb4d,Jennifer,Moore,customer370311@example.com,2022-09-17,Brazil,silver,1958-11-22,true
+c77b6404-8d03-4b4d-a394-80e4087e2557,Michael,Miller,customer555527@example.com,2023-02-28,Canada,platinum,1998-03-10,true
+92903af1-4311-455e-8715-33c47f7bca22,Patricia,Miller,customer761583@example.com,2025-08-27,India,bronze,2002-11-16,true
+6505081c-90af-4627-9f33-f716f7020493,Anthony,Lopez,customer190633@example.com,2024-04-03,Japan,bronze,1970-06-01,false
+67d575dc-30ae-4ea2-8783-667a3da99fe3,Joseph,Brown,customer130620@example.com,2025-10-29,Canada,silver,1982-05-30,true
+fa69c8cb-e593-4fe8-ba2f-2ea4feefc6b3,David,Taylor,customer87243@example.com,2021-04-18,Japan,bronze,2003-11-12,false
+16bb57e5-27a0-4978-9942-0a43fa3ccf70,Sarah,Anderson,customer237845@example.com,2023-04-05,Japan,bronze,1956-03-30,false
+91afa83a-159a-44c2-ab7c-a92f8f916717,Nancy,Lopez,customer985698@example.com,2022-01-04,United States,platinum,1994-02-09,false
+7634694e-7e7e-409d-850a-9518de5d0453,Thomas,Williams,customer460337@example.com,2021-05-03,Canada,bronze,2002-12-25,true
+bef4aadd-e717-4a51-8790-21e7ce8a56ac,Barbara,Miller,customer68853@example.com,2023-10-19,Australia,silver,1986-04-09,false
+0e7926f1-a9b9-489e-ba7b-66848886d55f,Jessica,Rodriguez,customer761427@example.com,2023-01-23,Japan,bronze,2004-02-11,false
+3084d2d1-4699-420f-b9c7-6118a0e19d46,William,Jones,customer537256@example.com,2025-02-05,United Kingdom,bronze,1993-11-25,true
+6ed0bd75-8c78-42a1-b92b-39e7a1cf89b8,Patricia,Johnson,customer32167@example.com,2020-10-06,India,silver,1966-01-25,false
+7e7f0115-7e61-4538-b558-3d1db20e30e4,Elizabeth,Lee,customer161155@example.com,2021-01-29,United Kingdom,silver,1996-08-24,false
+bc3021ac-11cc-4a8a-8497-fe60c5475e69,Elizabeth,Taylor,customer212740@example.com,2025-07-01,Brazil,bronze,1980-10-29,true
+3b50aeae-cb32-4be2-b73b-6fc52cfacf25,Matthew,Johnson,customer999853@example.com,2024-10-28,United Kingdom,bronze,1978-03-22,false
+2be6b5f6-d5c0-4dad-8c5a-bb3217419e85,Mary,Johnson,customer482984@example.com,2021-12-25,Brazil,silver,1977-03-10,true
+d806f8b2-ff5a-4732-a28e-2f68aea069d2,Susan,Jones,customer516353@example.com,2023-07-03,Japan,silver,1959-10-25,false
+09db9e7e-3c15-4fc0-8b2f-aaf8c9762462,Sarah,Jackson,customer693142@example.com,2025-04-08,India,silver,1964-01-09,false
+3713ca75-686d-4e15-b7cd-e233c111ba50,Jessica,Martin,customer277185@example.com,2024-03-27,Mexico,silver,1975-07-09,true
+96e3625e-1176-4847-ac8c-f14337acacb6,Mary,Jones,customer620145@example.com,2024-02-09,France,gold,2002-05-23,true
+3bc6c0b1-73ce-40ce-b0ed-7555e9175aea,Christopher,Hernandez,customer935640@example.com,2024-04-07,United Kingdom,silver,1982-01-23,true
+52da141f-3e61-458b-89d7-6753a3d35207,Linda,Davis,customer694360@example.com,2022-08-19,Germany,silver,1955-11-17,true
+0ced6b16-c184-4453-a7fc-88faba46cf9e,Jennifer,Smith,customer354993@example.com,2023-08-28,United States,silver,1987-11-26,false
+db760af1-150d-4dc8-adcc-7721a8e89929,James,Taylor,customer280570@example.com,2020-04-01,France,bronze,1985-01-06,true
+7180e668-89f6-4d17-b7a7-9a3729456dd1,Jessica,Brown,customer848591@example.com,2022-04-23,France,silver,1980-06-18,false
+c25f6556-6ab0-4b0a-869d-665ab3d5a7e9,Susan,Miller,customer381983@example.com,2025-07-28,United Kingdom,gold,1998-01-27,false
+1ed0a403-9a3a-43ad-994f-355afa65d9d6,Elizabeth,Martin,customer50840@example.com,2024-07-04,Australia,silver,1958-04-02,true
+2adf7bb4-9d9f-48a9-80e7-b47c9d0e7106,David,Rodriguez,customer621615@example.com,2020-10-02,Mexico,gold,1992-08-21,false
+56a4faf7-7ab7-4b1e-8715-d9b774a516d6,John,Martinez,customer835301@example.com,2025-08-29,Germany,silver,1998-06-11,false
+8cc4c778-1dc2-4dbc-bfd7-749e93ee50f2,William,Lee,customer422843@example.com,2025-10-11,India,silver,1999-02-15,true
+ef78d0a7-cc48-4ee8-9fd1-0b996670406a,Daniel,Moore,customer659342@example.com,2022-02-03,Mexico,silver,1991-12-04,false
+2d2a74df-0f80-406e-9b15-17a35cb94507,Charles,Johnson,customer981036@example.com,2025-11-09,Australia,bronze,1963-04-04,false
+cb7e5d07-bbee-40a0-beb6-0eb5603814ab,Susan,Anderson,customer886126@example.com,2023-07-29,United Kingdom,silver,1987-01-01,false
+aa219ba8-e60c-40fa-a7d6-a63e9a16be5b,Jennifer,Rodriguez,customer678424@example.com,2022-08-25,Japan,bronze,1963-06-15,true
+b737282d-1f89-4a3d-9d56-71f50ee68a07,Anthony,Martinez,customer836762@example.com,2025-03-16,India,silver,1989-02-16,true
+da6b2961-1297-413c-954c-1daa4d4bfd32,Jennifer,Rodriguez,customer212802@example.com,2021-07-12,United States,bronze,1974-12-03,true
+aa3da766-7eb0-49ad-8924-530331c886ed,Margaret,Johnson,customer676591@example.com,2025-06-13,United States,bronze,1957-07-13,false
+9a4d1144-6de9-47d5-afcf-53e6bcd6c2c5,John,Anderson,customer910295@example.com,2024-01-28,United Kingdom,bronze,1962-08-11,true
+1065fd16-46fa-4728-9056-87f219e9f549,Nancy,Martin,customer548312@example.com,2022-10-28,India,gold,1971-05-12,false
+5ea521d8-dde3-4294-90cf-ffc2dd324cbe,Anthony,Martin,customer346281@example.com,2024-05-16,Australia,platinum,1969-07-23,true
+67c4dc44-c0d2-47c3-b28e-6943b923565b,William,Thomas,customer225509@example.com,2024-07-30,Germany,gold,1955-01-07,false
+c391e913-4549-40fa-9182-a32d4fbb8f40,Patricia,Hernandez,customer734602@example.com,2024-10-01,India,silver,1974-12-01,true
+49ce8bc7-fb03-4ac0-af1b-5bba7ef6fe17,Jessica,Lopez,customer381631@example.com,2023-06-16,United States,silver,2004-05-08,true
+9ac23518-77df-4683-a98c-99c6b9a377b3,Nancy,Johnson,customer776369@example.com,2022-09-08,Germany,silver,1977-09-30,false
+95903f28-67aa-42b1-bb71-959bb585a446,Betty,Brown,customer948028@example.com,2022-08-26,India,bronze,1985-04-04,false
+122f8f5e-18be-42e9-ae8b-3a7e5afd7190,John,Davis,customer316504@example.com,2023-05-03,Australia,gold,1964-05-17,false
+2ac30211-16b6-49e7-951f-30fa92f87428,Betty,Anderson,customer923188@example.com,2020-05-18,Germany,gold,1994-02-10,false
+1f3da355-063f-40ee-84ec-6adb591959c7,Anthony,Hernandez,customer972502@example.com,2024-09-26,United Kingdom,gold,1973-05-31,false
+80ec3837-ddc3-4053-bbfd-27b27c3a9481,Karen,Jackson,customer442314@example.com,2023-08-31,India,silver,1954-09-04,true
+7e50e251-7a31-48d7-8a2b-823ba3b86f39,Joseph,Jones,customer661766@example.com,2020-01-13,Japan,bronze,1977-05-31,true
+11762ec4-eae2-44c5-97b7-2b1324c2efff,Jennifer,Davis,customer117211@example.com,2025-10-16,Canada,gold,1986-10-24,false
+6a9d9fc1-b419-4207-a879-2c52da2a588f,Jessica,Jones,customer474421@example.com,2022-12-03,Canada,silver,1979-05-23,true
+fe42751b-b6db-40b1-a05e-867617697a6a,Susan,Lopez,customer89498@example.com,2022-01-15,Japan,gold,2001-03-04,true
+505058a5-c47f-4faf-a063-00e2ce0fed42,Sarah,Lee,customer968953@example.com,2022-07-25,United Kingdom,platinum,1967-10-15,true
+c14a5417-4db5-4c08-9e5f-afbfc642e178,Richard,Lee,customer53201@example.com,2024-10-22,Mexico,bronze,1957-12-28,true
+ca012f3f-659e-44d9-b098-4955c319828f,Charles,Brown,customer994256@example.com,2020-02-27,Brazil,silver,1990-09-15,false
+3b76c21e-982b-495b-81bc-2cd27eaf761e,Linda,Miller,customer125269@example.com,2022-02-19,Germany,bronze,1994-05-02,false
+34f04aaf-92a7-44ff-b218-311762f529f0,Michael,Lee,customer898935@example.com,2022-06-01,Germany,gold,1966-12-28,false
+94d52bd8-5d46-462c-afc4-cf9bc3341bbe,Robert,Smith,customer831958@example.com,2023-04-03,Germany,bronze,1990-06-17,false
+3237752b-dd45-4e4e-9665-7a40154cb11b,Nancy,Thomas,customer612218@example.com,2020-12-17,United States,silver,1979-01-01,false
+85ff57ae-9546-409d-9d8d-45f72934e2af,Michael,Wilson,customer721216@example.com,2024-09-29,Mexico,bronze,1958-07-20,true
+2058fa28-134d-43af-9d74-125659f80f49,Sandra,Davis,customer350031@example.com,2025-04-12,France,platinum,2003-09-02,true
+8fa45341-d603-418b-9d71-72a96030144c,William,Moore,customer6621@example.com,2024-04-09,Germany,platinum,1983-04-11,true
+6ca69258-cf68-4db7-88a5-c5125325ff63,Jennifer,Rodriguez,customer609684@example.com,2021-11-26,Brazil,silver,1980-06-06,true
+469bd400-296a-44ac-991b-c8caf12bb6a0,David,Moore,customer95002@example.com,2024-11-08,Canada,bronze,1978-02-08,true
+858b0a10-b36d-4349-9602-059c9951a6fd,Jessica,Rodriguez,customer135082@example.com,2024-01-16,Japan,bronze,1973-08-13,false
+bfc68a24-3222-4eab-9247-386317cc4ff8,David,Anderson,customer543085@example.com,2021-11-06,France,gold,1994-01-28,true
+31ff4fbc-f1ea-4881-a709-9c2556068a1a,Margaret,Thomas,customer583667@example.com,2020-08-05,Australia,bronze,1970-08-16,false
+34e2845c-53ef-4160-ae69-82a4312109f7,Jennifer,Thomas,customer273864@example.com,2024-11-22,United Kingdom,platinum,1994-05-27,true
+428df01e-98d1-4eee-98cd-835d515bba1e,Daniel,Jackson,customer374838@example.com,2025-06-10,India,silver,1963-04-14,true
+e7afe8d5-eac0-429c-854e-50f02a65ffa6,Margaret,Martinez,customer214630@example.com,2022-01-09,Canada,gold,1974-06-22,true
+3d776f65-92cd-4ab7-8eff-e6bbe16258bd,James,Moore,customer612893@example.com,2022-01-09,Japan,platinum,1972-02-01,true
+534eafbe-883b-4742-9d9d-d1a208aeead3,David,Smith,customer931472@example.com,2023-03-10,United Kingdom,bronze,2002-12-18,true
+b49cae34-2e42-4eca-a0e9-1ea6d0eab6d9,David,Jones,customer878634@example.com,2020-04-28,United Kingdom,silver,1993-01-18,false
+48c2d61f-84fa-45b1-b523-9f5702bebfb3,Nancy,Smith,customer624068@example.com,2023-09-11,United States,silver,1990-08-26,true
+c7c67592-2223-4222-b90a-0a67cde8d857,Margaret,Johnson,customer222634@example.com,2023-03-04,France,gold,1956-05-06,false
+a7c8605e-77ec-4744-96ca-97c7db7f90e7,Richard,Rodriguez,customer98046@example.com,2021-12-30,Australia,platinum,1985-10-15,true
+e81a148b-e1f6-48ad-9372-c4c4765fb55b,Michael,Garcia,customer894749@example.com,2024-05-10,Japan,bronze,1963-10-30,false
+04da8d8d-eddd-4baf-aaa0-8b05e7781571,Susan,Martinez,customer841014@example.com,2021-06-21,France,silver,1982-12-19,false
+b280f6d8-e069-4e3c-94e6-025dff661b31,Mark,Wilson,customer468080@example.com,2025-05-05,Germany,silver,1987-12-16,true
+ce5b0247-0bbb-496a-bf3c-c5532896611c,Betty,Lopez,customer444061@example.com,2022-02-02,Japan,silver,1958-05-04,true
+174a7dcd-0c37-485b-b3f7-50d05ca6a742,Joseph,Davis,customer359345@example.com,2021-09-27,India,silver,1997-01-26,true
+b89a6647-b3d1-4fab-8ddc-c9db079480fb,Susan,Williams,customer491963@example.com,2025-05-10,Germany,bronze,1961-06-19,false
+21a9cabe-bcb3-4f4d-b943-c804772e7aa3,Linda,Moore,customer883416@example.com,2024-10-17,Germany,silver,1999-06-07,true
+f6e4b7e3-bfd3-48d8-b23a-c9f8bd7f12be,Thomas,Brown,customer48285@example.com,2025-09-22,Japan,silver,1991-09-08,false
+88d1d586-039a-4d16-9c19-6ee0ac479e40,William,Martin,customer373724@example.com,2020-11-30,Brazil,bronze,1991-07-12,true
+c5ce0363-7bde-41fe-a202-71c4688fc5f7,Richard,Johnson,customer884855@example.com,2020-12-07,Japan,gold,1976-09-14,false
+0ad9e83c-5fb6-49a3-a03d-c0a414f9a907,Nancy,Thomas,customer795143@example.com,2022-12-21,France,platinum,1966-10-17,true
+927c8bc9-ce45-4a44-8f46-43cc1f70a7ab,Karen,Rodriguez,customer784317@example.com,2021-03-11,Japan,silver,1950-07-11,true
+e4d3e5b5-5bb7-44f0-bb56-179c163ef1fb,Christopher,Taylor,customer181077@example.com,2025-02-27,Japan,gold,2003-12-31,false
+4b9b972c-8c26-4b0d-8afc-fcc7711ef955,Anthony,Lee,customer649543@example.com,2024-01-17,Japan,gold,1957-11-11,true
+dc380783-2c0c-4680-997c-06f6ddc27663,Patricia,Smith,customer201070@example.com,2022-02-09,United States,bronze,1963-01-09,false
+2ae6e44f-5837-46ee-ba09-1de1b63edad6,Christopher,Jackson,customer883995@example.com,2022-02-20,United Kingdom,bronze,1991-07-30,false
+c757837a-0e7b-49a9-a76e-a627b48ea896,Patricia,Garcia,customer23876@example.com,2021-09-16,India,platinum,1992-04-19,true
+31859477-6505-4dba-9707-0527b9ac7930,Charles,Davis,customer472351@example.com,2022-04-04,Germany,silver,1985-02-22,true
+57eeba05-a066-4d82-ab67-7219ca0cd537,Patricia,Anderson,customer9256@example.com,2024-08-29,India,gold,2003-06-16,false
+a9c19457-bf1c-497a-b1d9-b9783d42fe39,Jessica,Wilson,customer39815@example.com,2025-06-14,Brazil,silver,2004-11-10,false
+568378a4-da10-4083-96f4-81d38da0448a,Daniel,Johnson,customer244170@example.com,2020-03-18,Japan,silver,1999-08-21,true
+0d1428a8-439a-4cbe-b432-007782ee7b7f,Christopher,Anderson,customer937249@example.com,2025-04-22,United Kingdom,silver,1981-02-09,false
+1f8f6cba-f911-41f9-a922-d3407842830b,Jennifer,Martinez,customer22817@example.com,2022-02-26,India,bronze,1970-10-28,false
+8dfc2cee-0616-4c11-82c5-03e2a22dbfb4,Karen,Thomas,customer967509@example.com,2021-06-21,Germany,gold,1985-01-08,false
+053f3cc6-cf9e-4939-be74-39b7c59256c7,Jessica,Garcia,customer835637@example.com,2022-04-28,Germany,silver,1957-09-25,true
+17591f80-d72c-43ee-9b02-5c4cfc32dced,Michael,Garcia,customer182708@example.com,2025-07-08,United Kingdom,gold,1994-04-18,true
+3b1c4376-417f-4a5f-bfe6-0a46e552d0ff,Mary,Smith,customer584879@example.com,2024-01-09,Germany,bronze,1964-03-25,true
+141a0944-02de-47bd-adc8-0d08b8c71199,John,Hernandez,customer847007@example.com,2024-10-29,United Kingdom,silver,1960-10-29,false
+7f484f75-0331-4c91-9483-d1ac039152a4,David,Lopez,customer271346@example.com,2020-07-10,Brazil,bronze,1963-07-25,true
+df55f3d1-2e55-4224-a134-942d71058672,Mary,Thomas,customer741719@example.com,2025-02-15,United Kingdom,platinum,2004-10-11,true
+e4f31b87-305b-477c-8363-3807e0c059f6,Sarah,Johnson,customer864617@example.com,2025-09-08,United Kingdom,bronze,1960-08-04,false
+e9c8d45d-6594-409c-adb1-19ebd33f13c4,Lisa,Martinez,customer165660@example.com,2024-12-13,Brazil,silver,1958-11-28,false
+83de9f1c-cf27-49ec-bb60-d8e3782390e3,Anthony,Jones,customer351861@example.com,2021-05-18,Australia,silver,1987-04-20,true
+31131a1e-1537-48f3-b902-ede9197bc405,Anthony,Taylor,customer258232@example.com,2023-10-30,Germany,silver,1957-08-24,false
+dd7efd15-a8bd-405e-86e9-f2924ee1830f,Christopher,Davis,customer379162@example.com,2021-09-12,Brazil,silver,1970-06-22,false
+3f027ced-bbb5-4461-b92a-d687e5449e9d,Sandra,Anderson,customer434491@example.com,2025-02-22,Brazil,gold,1982-06-16,false
+ddd53de6-4ecf-4cc6-b4d7-be22ce47b440,Matthew,Smith,customer153656@example.com,2025-10-20,United Kingdom,bronze,1978-03-30,true
+ea7d9de7-5b91-435f-9fb4-f066535ca22e,Mary,Wilson,customer456157@example.com,2020-05-31,Canada,platinum,1955-03-10,false
+086b3589-0bd0-4f34-914c-0bd4c48c1a65,Richard,Jackson,customer440673@example.com,2023-05-31,France,platinum,1950-09-16,true
+c583a870-ffa4-449b-9ede-e115c2745682,Richard,Thomas,customer735312@example.com,2022-04-20,Brazil,silver,2005-06-17,false
+586411de-1df8-4c6e-8b67-4730efd4cbd0,Betty,Wilson,customer931794@example.com,2022-03-19,Germany,bronze,1998-03-20,true
+1e3bf94d-487e-44ac-a9cf-89b35583856b,Sarah,Martinez,customer546752@example.com,2022-05-25,United Kingdom,silver,1978-01-05,true
+baa3439a-4322-4817-b427-20e37f492ac7,James,Jackson,customer25559@example.com,2022-11-25,Australia,gold,1977-04-08,true
+3be8c465-ed6b-4627-8136-ee69cea9ec48,Mary,Lopez,customer768543@example.com,2022-11-29,Brazil,bronze,1954-04-14,true
+fd2d37b6-59b3-4278-b6ce-c6314478e14e,Elizabeth,Martin,customer471534@example.com,2020-01-22,India,bronze,1971-03-08,true
+b0864b81-7732-4b52-acbb-b1830a17fb24,Elizabeth,Martinez,customer368355@example.com,2021-07-27,Japan,silver,1972-03-20,true
+51e80d16-fa77-4aff-9040-bc664302858c,Matthew,Lopez,customer863813@example.com,2025-02-03,United Kingdom,bronze,1988-03-11,true
+41b2202a-49de-4c6e-872c-6f0679923940,Mary,Anderson,customer97729@example.com,2021-06-16,India,bronze,1957-01-02,false
+bd4700d9-da31-4c59-9a87-07c2f30b4708,Sarah,Moore,customer617813@example.com,2024-06-05,Germany,silver,1987-12-27,false
+f01228c6-5343-4734-a60b-c8af36d77763,Susan,Garcia,customer768260@example.com,2021-08-14,Brazil,bronze,1991-01-24,true
+7392a661-7138-481d-8c61-4a7d9fcf62cc,Michael,Thomas,customer729205@example.com,2025-04-22,United States,gold,2000-02-26,true
+1eceaf65-f28e-415a-b319-b650d06b13f1,Margaret,Anderson,customer631823@example.com,2021-03-27,United Kingdom,bronze,1975-12-25,true
+ecfef3cb-f76c-4d61-96f6-cf21a5e502d6,Patricia,Lopez,customer161751@example.com,2023-06-02,France,bronze,1993-08-05,true
+d816f98f-241f-4d07-bea4-91fdb4a59424,Robert,Martin,customer150809@example.com,2024-09-23,United States,platinum,1977-05-18,true
+57c24c17-1bcd-4fcc-a2fc-f0c7fad5b01f,Anthony,Taylor,customer192970@example.com,2020-01-09,United Kingdom,silver,1956-01-23,false
+43cd6760-1165-4ea6-b12f-e6b5610e79c1,Charles,Martinez,customer505550@example.com,2025-01-26,France,gold,1992-08-20,true
+aa629b53-d5b6-4b41-9c8b-6f06e4d37228,Robert,Moore,customer799963@example.com,2025-03-02,India,silver,1963-05-14,false
+c6e9f966-a075-44cf-bdc1-13c2419d35b6,Betty,Lee,customer94653@example.com,2024-08-04,Japan,bronze,1985-06-22,true
+6c7c3df9-22a6-413b-9d64-67d564b5159e,Mark,Thomas,customer704011@example.com,2023-02-10,United Kingdom,gold,1952-03-23,false
+26176cef-9b51-4e36-b1f4-81b858f6d3ef,Christopher,Brown,customer589297@example.com,2020-12-14,Australia,platinum,1998-08-11,true
+0a141f63-e9ca-4f5c-be60-e39715c34a9d,Thomas,Miller,customer598944@example.com,2025-05-03,Brazil,gold,1960-10-16,true
+f92c1e26-0105-4a51-ad42-b9ba1af8f7f7,William,Miller,customer20895@example.com,2022-10-01,Mexico,silver,1997-11-13,false
+22dadb15-38d9-475f-9156-eff9c1aaf609,Mary,Taylor,customer618499@example.com,2020-04-05,France,silver,1987-03-24,true
+bab4e39f-4d27-4b42-8d31-4b22e5aaf57a,David,Wilson,customer554545@example.com,2022-11-19,United Kingdom,bronze,1958-11-29,false
+4b212bf9-974d-426b-855c-55dbb4a7241b,Jennifer,Rodriguez,customer152030@example.com,2021-01-02,Canada,bronze,1986-07-16,true
+19166a5e-50c4-47e9-9d35-cceffae95d27,David,Garcia,customer645324@example.com,2020-04-21,United States,bronze,1958-11-10,false
+5aac0151-27e0-468c-bdd4-129fa69f87f4,David,Rodriguez,customer937389@example.com,2024-03-18,United Kingdom,bronze,1971-07-01,true
+4877b9f0-4196-4a29-b2fb-9d4f0de81407,Thomas,Moore,customer517926@example.com,2024-04-26,United Kingdom,bronze,1978-07-24,false
+85a45b74-c1c7-4198-92ea-555a88c4476c,Jessica,Smith,customer69637@example.com,2024-07-27,Australia,platinum,1951-09-03,true
+56413c30-c3f4-4711-b99b-ea8f203ec461,Matthew,Jackson,customer259281@example.com,2021-05-29,Germany,silver,1990-01-04,true
+e44a0216-5c53-4942-915b-9d29050c8a20,Thomas,Miller,customer667683@example.com,2021-08-06,France,silver,1965-02-02,false
+7647a87a-35df-4b9a-a331-2b26c66a05e9,Sarah,Thomas,customer956769@example.com,2020-06-20,United States,gold,2005-09-09,true
+c4a04785-3e0f-4732-a4d0-dc8a3fb1769e,Mary,Taylor,customer1569@example.com,2023-01-24,Mexico,bronze,1984-02-08,true
+1826ea72-3d9d-4a12-bf06-f605a47e21ec,Anthony,Moore,customer614583@example.com,2023-02-26,United States,bronze,1997-12-01,false
+edbbe1a8-707f-413c-8d8f-6507f49b90d3,Richard,Brown,customer95073@example.com,2021-07-26,Brazil,platinum,1988-10-02,false
+5822700b-3b01-4d26-b52e-c906f8d3f974,Nancy,Hernandez,customer927869@example.com,2022-12-06,India,bronze,1978-11-09,false
+17863f21-11ba-4016-ae64-b18e8d7ca145,David,Smith,customer629635@example.com,2021-07-01,United States,silver,1950-05-21,true
+1348c2b4-31d0-44c6-921c-52416818cba0,Sarah,Taylor,customer434232@example.com,2024-05-27,Brazil,bronze,1956-12-15,false
+7f837ad7-94f0-4fce-98ac-e4ca82875147,Patricia,Lopez,customer705900@example.com,2024-03-21,Mexico,bronze,1965-11-24,true
+b6f507aa-649b-4ce2-b597-a9f9fe1f7fbe,Joseph,Lopez,customer131824@example.com,2022-03-01,India,bronze,1951-10-11,false
+d967df99-238b-4d98-9a23-9652a945830c,John,Lee,customer201814@example.com,2023-05-26,Australia,bronze,1994-04-21,true
+500d9541-b61e-4ef1-abee-eb2deabea3f0,Jessica,Lee,customer295394@example.com,2022-05-06,United States,bronze,1985-07-14,false
+62263e4b-8982-451d-9b12-f09c9238d000,Thomas,Taylor,customer597746@example.com,2021-11-29,Brazil,bronze,2000-10-02,true
+6e67ced5-02ae-4bc6-b8a9-e1c18018f707,Charles,Jones,customer69535@example.com,2020-09-23,Canada,bronze,2001-02-16,false
+f498240e-8e9b-4d4b-ac48-5425f2490d5a,Margaret,Smith,customer202170@example.com,2022-11-01,Brazil,gold,1950-03-06,true
+4399cc37-42dc-4696-b34e-75cf965d0e68,David,Anderson,customer896336@example.com,2024-07-24,Germany,bronze,1996-07-01,false
+2f47ad23-7c06-4b66-8233-d79408fa2af1,Matthew,Johnson,customer543383@example.com,2022-07-08,United States,bronze,1987-09-08,false
+33752358-01bd-4fcd-89c4-fe0da71ff959,Richard,Miller,customer6409@example.com,2023-10-02,United Kingdom,gold,1952-04-11,true
+7afb6698-b3b1-45ee-b93d-1cdf5abec3d3,Susan,Williams,customer724044@example.com,2022-10-20,Australia,bronze,1977-11-19,true
+790a3cea-5525-42b3-9f90-e6a1b2ed0159,Patricia,Smith,customer656669@example.com,2025-05-19,Japan,gold,2003-02-28,false
+824c90fe-16b1-4da6-84d8-d64627c83bd5,William,Davis,customer882336@example.com,2021-03-17,India,bronze,1980-07-29,false
+0b12bc0b-2606-45d8-ad03-eadf886393fa,Betty,Davis,customer545918@example.com,2020-10-25,Mexico,silver,1958-08-01,true
+de2fcfc9-1c5e-41b2-88af-b66c0bf7a0a5,Mary,Johnson,customer90689@example.com,2024-03-25,France,gold,1955-11-01,true
+4cb91f92-4306-4fcc-9430-9a8d8d76cc6b,Betty,Thomas,customer964762@example.com,2020-08-12,Germany,silver,1988-09-28,true
+1747bde7-5f57-46d3-862c-ee80308f8a24,Mary,Jackson,customer711477@example.com,2020-08-01,Germany,gold,1986-01-14,true
+eaec251f-54de-4b04-a664-8a81d60861c2,Susan,Davis,customer789490@example.com,2020-02-13,India,bronze,1988-05-29,true
+ef23d35a-36a0-491d-b2a2-299bd2fbb593,Christopher,Smith,customer357113@example.com,2025-02-02,Brazil,bronze,1967-04-09,true
+362be973-364e-4e42-8a45-0558e0e5853a,Daniel,Williams,customer625086@example.com,2022-03-04,Mexico,bronze,1995-08-28,false

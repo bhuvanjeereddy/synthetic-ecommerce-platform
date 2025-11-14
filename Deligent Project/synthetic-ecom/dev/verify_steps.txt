@@ -1,0 +1,17 @@
+# Git Initialization and Setup Commands
+
+# Initialize git repository
+git init
+
+# Add all files
+git add .
+
+# Initial commit
+git commit -m "Initial commit: scaffold synthetic-ecom project structure"
+
+# Add remote repository (replace with your actual remote URL)
+git remote add origin <your-remote-url>
+
+# Push to remote
+git push -u origin main
+
